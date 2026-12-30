@@ -5,6 +5,14 @@ versions are git tags (`vX.Y.Z`).
 
 ## [Unreleased]
 
+## v0.18.2 - 2026-12-30
+
+The program is the same as v0.18.0.
+
+### Fixed
+- The GitHub release has the binaries, `install.sh` and the container images. v0.18.1 came
+  out there without them.
+
 ## v0.18.1 - 2026-12-29
 
 The first version on GitHub. The program is the same as v0.18.0.

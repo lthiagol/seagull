@@ -1,7 +1,7 @@
 # A release tag publishes the container images (seagull and seagull-ssh, to
 # ghcr.io) and the binaries with the install script (as a GitHub release). Both
-# wait for the quick tests, the race tests, the real-Docker suite and a start of
-# both images: a tag that fails one publishes nothing. Run by hand it does the
+# wait for a start of both images: a tag that fails it publishes nothing. The
+# tests ran before the tag came here; the ci workflow runs them again. Run by hand it does the
 # same without publishing.
 name: release
 on:
@@ -20,12 +20,6 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
-      - name: make ci
-        run: make ci GOCACHE="$(go env GOCACHE)"
-      - name: make test-race
-        run: make test-race GOCACHE="$(go env GOCACHE)"
-      - name: real-Docker suite
-        run: make docker-suite
       # Before anything is published: a base image that changed shows here, not on a user's host.
       - name: start both images
         run: make image-check VERSION="$GITHUB_REF_NAME"

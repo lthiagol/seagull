@@ -212,10 +212,11 @@ func TestServeFirstStart(t *testing.T) {
 	}
 	dir := t.TempDir()
 	env := append(os.Environ(), "SEAGULL_CONTAINER=0", "SEAGULL_DIR="+dir, "SEAGULL_CONFIG=", "SEAGULL_STATE_DIR=", "SEAGULL_DATA_DIR=")
+	bin := binary(t) // before the time limits below: with an empty cache the build takes longer
 	serve := func(args ...string) string {
 		ctx, cancel := context.WithTimeout(context.Background(), 20*time.Second)
 		defer cancel()
-		cmd := exec.CommandContext(ctx, binary(t), append([]string{"serve"}, args...)...)
+		cmd := exec.CommandContext(ctx, bin, append([]string{"serve"}, args...)...)
 		cmd.Env = env
 		logs := &stopOnStart{cancel: cancel}
 		cmd.Stderr = logs

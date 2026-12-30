@@ -166,8 +166,9 @@ func TestLatestIsTheHighestStable(t *testing.T) {
 	}
 }
 
-// TestReleaseWaitsForTheChecks: both release workflows run the race tests and
-// start the images in the job that every job that publishes waits for.
+// TestReleaseWaitsForTheChecks: both release workflows start the images in the job that every
+// job that publishes waits for. The private one runs the quick tests there too, and the long
+// ones when it is started by hand.
 func TestReleaseWaitsForTheChecks(t *testing.T) {
 	for _, path := range []string{"../.gitea/workflows/release.yml", "../.github/workflows/release.yml"} {
 		data, err := os.ReadFile(path)
@@ -186,15 +187,21 @@ func TestReleaseWaitsForTheChecks(t *testing.T) {
 		if err := yaml.Unmarshal(data, &wf); err != nil {
 			t.Fatalf("%s: %v", path, err)
 		}
-		// step is the place of the first step of job that runs cmd, -1 for none.
-		step := func(job, cmd string) int {
+		// step is the place of the first step of job that runs cmd under the condition, -1 for none.
+		step := func(job, cmd, cond string) int {
 			return slices.IndexFunc(wf.Jobs[job].Steps, func(s struct{ If, Run string }) bool {
-				return s.If == "" && strings.HasPrefix(s.Run, cmd+" ")
+				return s.If == cond && strings.HasPrefix(s.Run, cmd+" ")
 			})
 		}
-		for _, cmd := range []string{"make test-race", "make image-check"} {
-			if step("tests", cmd) < 0 {
-				t.Errorf("%s: the tests job does not run %s", path, cmd)
+		checks := map[string]string{"make image-check": ""}
+		if strings.Contains(path, ".gitea") {
+			checks["make ci"] = ""
+			checks["make test-race"] = "github.event_name == 'workflow_dispatch'"
+			checks["make docker-suite"] = "github.event_name == 'workflow_dispatch'"
+		}
+		for cmd, cond := range checks {
+			if step("tests", cmd, cond) < 0 {
+				t.Errorf("%s: the tests job does not run %s (if: %q)", path, cmd, cond)
 			}
 		}
 		for _, job := range []string{"image", "binaries"} {
