@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Overview ─────────────────────────────────────────────────────────────────────────────╮
+│  ▾  demo               ││                                                                                          │
+│    blog               2 ││ NEEDS ATTENTION 1                                                                        │
+│    shop                 ││  blog  demo  2 changes to apply ·  create web  service not running · 1 more            │
+│    DRAFTS 1             ││                                                                                          │
+│    ledger         draft ││                                                                                          │
+│   ▾  seashore           ││ HOSTS 2                                                                                  │
+│    gitea                ││ host      in sync           containers   git every  last event                           │
+│                          ││ ──────────────────────────────────────────────────────────────────────────────────────── │
+│                       ╭─ New draft ──────────────────────────────────────────────────────────╮p                     │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀     │                                                                      │                       │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀      │  name        ▏                                                       │                       │
+│       ▀▀▀▀▀▀▀▀▀▀      │  host        demo  ←/→ seashore                                      │                       │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄      │  starter     empty  ←/→ minimal example                              │                       │
+│       ▀▀▀▀▀▀▀▀▀       │                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀        │  A folder on the host to edit. Nothing deploys until you seal it.    │                       │
+│       ▀▀▀▀▀▀▀▀▄       │                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀│                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ │  tab next field   enter create   esc cancel                          │                       │
+│        ▀▀▀▀▀▀▀▀▀▀▀    ╰──────────────────────────────────────────────────────────────────────╯                       │
+│           ▀ ▀            ││                                                                                          │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                          │
+│         seagull          ││                                                                                          │
+╰─── enter open  / filter ─╯╰────────────────────────────────────────────────────────────────────────────── o orphans ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                          tab pane   ←/→ screen   d docker   ^p palette   ? all keys   q quit                           

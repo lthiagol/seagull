@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Overview ─────────────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││                                                                                          │
+│    blog               2 ││ NEEDS ATTENTION 1                                                                        │
+│    shop                 ││  blog  demo  2 changes to apply ·  create web  service not running · 1 more            │
+│   ▾  seashore           ││                                                                                          │
+│    gitea                ││                                                                                          │
+│                          ││ HOSTS 2                                                                                  │
+│                          ││ host      in sync           containers   git every  last event                           │
+│                          ││ ──────────────────────────────────────────────────────────────────────────────────────── │
+│                          ││ demo      ━━━━━━╌╌╌╌╌╌ 1/2  1/1 running  30m        18:41 sync shop                     │
+│ ╭─ config · reload failed ─────────────────────────────────────────────────────────────────────────────────────────╮ │
+│ │                                                                                                                  │ │
+│ │  Dec 18 18:40:00 · reload                                                                                        │ │
+│ │                                                                                                                  │ │
+│ │  ┃ config reload failed: yaml: line 3: did not find expected node content                                        │ │
+│ │                                                                                                                  │ │
+│ │                                                                                                                  │ │
+│ │  p previous event   esc close                                                                                    │ │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││                                                                                          │
+│           ▀ ▀            ││                                                                                          │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                          │
+│         seagull          ││                                                                                          │
+╰───── / filter  f status ─╯╰────────────────────────────────────────────────────────────────────────────── o orphans ─╯
+╭─  EVENTS · all · 6 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+│ 18:39:00 reload  config       ok        config reloaded: 1 app(s) added, 0 removed, 0 changed; 0 host(s) changed     │
+│ 18:40:00 reload  config       Error     config reload failed: yaml: line 3: did not find expected node content       │
+╰─────────────────────────────────────────────────────────────────────────────────────────────── j/k move  enter open ─╯
+                                 tab pane   d docker   ^p palette   ? all keys   q quit                                 

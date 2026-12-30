@@ -1,0 +1,45 @@
+# seagull serve as a container, for hosts where a systemd unit does not fit
+# (a NAS). See README.md. SEAGULL_DIR is one folder with everything seagull
+# keeps; it must have the same path on the host and in the container. The first
+# start fills it, with a config that has no apps.
+name: seagull
+services:
+  seagull:
+    image: ${SEAGULL_IMAGE:-ghcr.io/lthiagol/seagull:latest}
+    container_name: seagull        # the attach target runs `docker exec seagull`
+    hostname: ${SEAGULL_HOSTNAME:-nas}   # names the host in the first config; keep it fixed
+    init: true                     # reaps the git and compose helpers left behind
+    stop_grace_period: 30s
+    restart: unless-stopped
+    network_mode: bridge           # no ports: attach goes over ssh
+    environment:
+      SEAGULL_DIR: ${SEAGULL_DIR:-/volume1/docker/seagull}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ${SEAGULL_DIR:-/volume1/docker/seagull}:${SEAGULL_DIR:-/volume1/docker/seagull}
+      - run:/run/seagull
+
+  # The way in for the TUI: ssh to port 2222 that reaches seagull's socket and
+  # nothing else. Remove this service when the host's own ssh can run docker.
+  ssh:
+    image: ${SEAGULL_SSH_IMAGE:-ghcr.io/lthiagol/seagull-ssh:latest}
+    container_name: seagull-ssh
+    restart: unless-stopped
+    network_mode: bridge
+    ports:
+      - "${SEAGULL_SSH_PORT:-2222}:2222"
+    environment:
+      # Public keys that may attach (README.md, Attach). Each can deploy apps.
+      # For more, add lines: SSH_PUBLIC_KEY_2, SSH_PUBLIC_KEY_LAPTOP, ...
+      SSH_PUBLIC_KEY: ${SSH_PUBLIC_KEY:-}
+      AUTHORIZED_KEYS: ${SEAGULL_SSH_KEYS:-}   # the name before v0.16
+    cap_drop: [ALL]
+    cap_add: [SETUID, SETGID, SYS_CHROOT]
+    security_opt: ["no-new-privileges:true"]
+    volumes:
+      - run:/run/seagull:ro
+      - ssh-keys:/keys             # the host key
+
+volumes:
+  run: {}
+  ssh-keys: {}

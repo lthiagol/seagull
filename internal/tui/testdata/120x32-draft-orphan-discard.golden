@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / ledger  draft ───────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││   Detail    Diff    Compose    Activity    Log    Host                             │
+│    blog               2 ││                                                                                          │
+│    shop                 ││  sync failed at 18:41     read-only      healthy                                       │
+│    DRAFTS 1             ││                                                                                          │
+│   … now app ledger err ││ folder      /srv/seagull/drafts/ledger                                                   │
+│   ▾  seashore           ││ published   ssh://git@git.example.net/ops/ledger.git · main · 9c2e7a1                    │
+│    gitea                ││ last seal   Dec 18 16:41, "first cut"                                                    │
+│                          ││ auto-sync   off                                                                          │
+│                       ╭─ Discard ledger on demo? ────────────────────────────────────────────╮                       │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀     │                                                                      │                       │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀  ▄▀▀▄│  Its app is no longer in the config, so nothing else runs these      │                       │
+│       ▀▀▀▀▀▀▀▀▀▀    ▄▀│  containers.                                                         │ it back, or discard   │
+│       ▀▀▀▀▀▀▀▀▀▄    ▀ │  Stops its containers and removes them (compose down), then deletes  │                       │
+│       ▀▀▀▀▀▀▀▀▀     ▀ │  its folder and its seals. Volumes are kept.                         │                       │
+│       ▀▀▀▀▀▀▀▀        │                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▄       │  type ledger  ▏                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀│                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ │                                                                      │                       │
+│        ▀▀▀▀▀▀▀▀▀▀▀    │  enter discard   esc cancel                                          │                       │
+│           ▀ ▀         ╰──────────────────────────────────────────────────────────────────────╯                       │
+│        ▄▄▄▀ ▀▄▄▄▄        ││ file            state      lines                                                         │
+│         seagull          ││ ──────────────────────────────────────────────────────────────────────────────────────── │
+╰─── enter open  / filter ─╯╰────────────────────────────────────────────────────────────────────────────── D discard ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys   q quit                   

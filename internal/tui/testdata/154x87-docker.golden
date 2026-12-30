@@ -1,0 +1,87 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                                                    live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Docker · 2 hosts ───────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││                                                                                                                            │
+│    blog               2 ││  Containers 8    Images 5    Volumes 3    Networks 3           ←/→ switches · f hides what seagull manages                 │
+│    shop                 ││                                                                                                                            │
+│   ▾  seashore           ││ host      container             owner           state    health     image              published       up                  │
+│    gitea                ││ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── │
+│                          ││ demo      blog-db-1             blog            exited   —          postgres:16        —               —                   │
+│                          ││           blog-feature-x-web-1  blog-feature-x  running  —          nginx:1.27-alpine  —               3h                  │
+│                          ││           blog-web-1            blog            running  unhealthy  nginx:1.27-alpine  127.0.0.1:8081  3h                  │
+│                          ││           cache-tmp             —               exited   —          redis:7            —               —                   │
+│                          ││           ledger-web-1          ledger          running  —          nginx:1.28         —               3h                  │
+│                          ││           ops-agent-1           compose ops     running  —          redis:7            —               3h                  │
+│                          ││           shop-web-1            shop            running  healthy    nginx:1.27-alpine  127.0.0.1:8080  3h                  │
+│                          ││ seashore  gitea                 gitea           running  —          gitea/gitea:1.22   —               3h                  │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ NOT USED BY ANY CONTAINER 3  images, volumes and networks · seagull never removes these by itself                          │
+│                          ││ host         kind         name                                                    size           project               age │
+│                          ││ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── │
+│                          ││ demo         image        <untagged> 7e2f0a9c1b3d                                 8.6 MiB        —                     90d │
+│                          ││              volume       old-cache                                               4.0 KiB        —                     31d │
+│                          ││              network      old_net                                                 —              old                   31d │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││                                                                                                                            │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀         ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀         ││                                                                                                                            │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀          ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀           ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▄          ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││                                                                                                                            │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││                                                                                                                            │
+│           ▀ ▀            ││                                                                                                                            │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                                                            │
+│         seagull          ││                                                                                                                            │
+╰──────────────────────────╯╰─────────────────────────────────────────────────────────────────────────────────── j/k move  ←/→ kind  f filter  / search ─╯
+╭─ ops-agent-1 · demo ──────────────────────────────────────────────────────╮╭─ LOGS · ops-agent-1 ────────────────────────────────────────── following ─╮
+│ owner       compose ops                                                   ││ 18:39:30   Server initialized                                             │
+│ state       running  3h                                                   ││ 18:39:45 ┃ WARNING Memory overcommit must be enabled! Without it, a back… │
+│ health      no healthcheck                                                ││ 18:40:40   DB saved on disk                                               │
+│ image       redis:7  c3d2e1f0a9b8                                         ││                                                                           │
+│ ports       —                                                             ││                                                                           │
+│ volumes     —                                                             ││                                                                           │
+│ networks    ops_default                                                   ││                                                                           │
+│                                                                           ││                                                                           │
+│ cpu         0.8%                                                          ││                                                                           │
+│ memory      7.0 MiB  no limit                                             ││                                                                           │
+│ pids        6                                                             ││                                                                           │
+│ net         ↓ 41.0 KiB  ↑ 8.9 KiB                                         ││                                                                           │
+│ block       r 0 B  w 4.0 MiB                                              ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+╰───────────────────────────────────────────────────────────────────────────╯╰───────────────────────────────────────────────────────────────────────────╯
+                                                   tab pane   d apps   ^p palette   ? all keys   q quit                                                   

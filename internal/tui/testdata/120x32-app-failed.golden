@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ────────────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││   Detail    Diff 2    Compose    Activity    Log    Host                           │
+│    blog           2 err ││                                                                                          │
+│    shop                 ││  sync failed at 18:36     unknown                                                       │
+│   ▾  seashore           ││                                                                                          │
+│    gitea                ││ repo        ssh://git@git.example/ops/demo.git                                           │
+│                          ││ commit      4e1c0d2  on main                                                             │
+│                          ││ git every   30m                                                                          │
+│                          ││ last sync   03:41:00, 15h ago                                                            │
+│                          ││ checked     18:36                                                                        │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││ auto-sync   on  tries again by itself                                                    │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀  ▄▀▀▄   ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀▀    ▄▀   ││ ERROR                                                                                    │
+│       ▀▀▀▀▀▀▀▀▀▄    ▀    ││ ┃ compose up: exit status 1 …                                                            │
+│       ▀▀▀▀▀▀▀▀▀     ▀    ││ ┃ pull nginx:1.27-alpine: timeout awaiting response headers                              │
+│       ▀▀▀▀▀▀▀▀           ││ ┃ pull nginx:1.27-alpine: timeout awaiting response headers                              │
+│       ▀▀▀▀▀▀▀▀▄          ││ ┃ pull nginx:1.27-alpine: timeout awaiting response headers                              │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││ ┃ pull nginx:1.27-alpine: timeout awaiting response headers                              │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││ ┃ pull nginx:1.27-alpine: timeout awaiting response headers                              │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││ ┃ 2 changes are still pending.                                                           │
+│           ▀ ▀            ││ ┃ s syncs again     enter full output                                                    │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                          │
+│         seagull          ││ PENDING CHANGES 2  live now → what git says                                              │
+╰───── / filter  f status ─╯╰──────────────────────────── j/k scroll  enter full output  s sync  r refresh  a actions ─╯
+╭─  EVENTS · all · 5 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+│ 03:41:00 sync    demo/blog    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                         tab pane   d docker   esc overview   ^p palette   ? all keys   q quit                          

@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ────────────────────────────────────╮
+│   ▾  demo               ││   Detail                                   │
+│    blog               2 ││                                                  │
+│    shop                 ││  2 changes to apply     missing     2/2 running │
+│   ╭─ Actions · demo / blog ──────────────────────────────────────────────╮   │
+│   │                                                                      │   │
+│   │  2 containers run now. Auto-sync is on: stop and pause also hold it  │   │
+│   │  until you press P.                                                  │   │
+│   │                                                                      │   │
+│   │  ▸ r restart   stops and starts both containers                      │   │
+│   │    s stop      stops both, keeps the containers                      │   │
+│   │    p pause     freezes both in memory                                │── │
+│   │                                                                      │r… │
+│   │    Not now: t start and u unpause (nothing is stopped or paused)     │r… │
+│   │                                                                      │   │
+│   │                                                                      │   │
+│   │  ↑/↓ move   enter run   esc cancel                                   │   │
+╰───╰──────────────────────────────────────────────────────────────────────╯s ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+     tab pane   d docker   esc overview   ^p palette   ? all keys   q quit      

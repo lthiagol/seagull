@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ────────────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││   Detail    Diff 2    Compose    Activity    Log    Host                           │
+│   blog               2 ││                                                                                          │
+│    shop                 ││  2 changes to apply     missing                                                         │
+│    DRAFTS 1             ││                                                                                          │
+│   ▾  seashore           ││ git every   30m                                                                          │
+│    gitea                ││ checked     18:40                                                                        │
+│                          ││ auto-sync   on                                                                           │
+│                       ╭─ Seal blog-draft · 2 clashes block it ───────────────────────────────╮                       │
+│                       │                                                                      │                       │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀     │  ✗ port 8080/tcp is also published by app shop: publish another      │                       │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀      │    host port                                                         │────────────────────── │
+│       ▀▀▀▀▀▀▀▀▀▀      │  ✗ container_name "shop-web" is also used by app shop on host demo:  │                       │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄      │    rename the container                                              │                       │
+│       ▀▀▀▀▀▀▀▀▀       │  · external network proxy is also used by app blog: shared on        │                       │
+│       ▀▀▀▀▀▀▀▀        │    purpose, not blocked                                              │                       │
+│       ▀▀▀▀▀▀▀▀▄       │                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀│  Rename what one marked ✗ names, or the seal is refused.             │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ │                                                                      │                       │
+│        ▀▀▀▀▀▀▀▀▀▀▀    │                                                                      │──────────────────────╮│
+│           ▀ ▀         │  enter close                                                         │t · create            ││
+│        ▄▄▄▀ ▀▄▄▄▄     ╰──────────────────────────────────────────────────────────────────────╯draft created from b… ││
+│         seagull          ││                                                      ╰──────────────────────────────────╯│
+╰─── enter open  / filter ─╯╰─────────────────────────────────────────────────────────── s sync  r refresh  a actions ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys   q quit                   

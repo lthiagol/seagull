@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Overview ─────────────────────────────────────╮
+│   ▾  demo               ││                                                  │
+│ ╭─ blog on demo · sync failed ─────────────────────────────────────────────╮ │
+│ │                                                                          │ │
+│ │  Dec 18 18:41:30 · sync                                                  │ │
+│ │                                                                          │ │
+│ │  ┃ compose up failed for blog: Bind for 0.0.0.0:8080 failed: port is     │ │
+│ │  ┃ already allocated. The port is held by another container on this      │ │
+│ │  ┃ host (shop-web-1 publishes 8080).                                     │ │
+│ │  ┃ The reconcile stopped before db and web were created, so nothing new  │ │
+│ │  ┃ is running for this pass. Free the port or change the published port  │ │
+│ │  ┃ in compose.yaml, then sync again.                                     │ │
+│ │  ┃ service db: dependency failed to start: container blog-db-1 is        │ │
+│ │  ┃ unhealthy (healthcheck pg_isready exited 2 three times in a row)      │ │
+│ │  ┃ stderr: FATAL: the database system is starting up                     │ │
+│ │                                                                          │ │
+│ │                                                                          │ │
+╰─│  s sync again   p previous event   enter open the app   esc close        │─╯
+╭─╰──────────────────────────────────────────────────────────────────────────╯─╮
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+│ 18:41:30 sync    demo/blog    Error     compose up failed for blog: Bind fo… │
+╰─────────────────────────────────────────────────────── j/k move  enter open ─╯
+             tab pane   d docker   ^p palette   ? all keys   q quit             

@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ────────────────────────────────────╮
+│   ▾  demo               ││   Detail                                   │
+│    blog           2 err ││                                                  │
+│    shop                 ││  sync failed at 18:36     unknown               │
+│   ▾  seashore           ││                                                  │
+│    gitea                ││ repo        ssh://git@git.example/ops/demo.git   │
+│                          ││ commit      4e1c0d2  on main                     │
+│                          ││ git every   30m                                  │
+│                          ││ last sync   03:41:00, 15h ago                    │
+│                          ││ checked     18:36                                │
+│                          ││ auto-sync   on  tries again by itself            │
+│         ▀▄▀▀▀▄▀          ││                                                  │
+│         ▀▀▀▀▀▀           ││ ERROR                                            │
+│         ▀▀▀▀▀▄           ││ ┃ compose up: exit status 1 …                    │
+│         ▀▀▀▀▀▀▀▀▀        ││ ┃ response headers                               │
+│          ▄▀ ▀▄▄          ││ ┃ pull nginx:1.27-alpine: timeout awaiting       │
+│         seagull          ││ ┃ response headers                               │
+╰───── / filter  f status ─╯╰─────── j/k scroll  s sync  r refresh  a actions ─╯
+╭─  EVENTS · all · 5 ────────────────────────────────────────────────── tail ─╮
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+│ 03:41:00 sync    demo/blog    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+     tab pane   d docker   esc overview   ^p palette   ? all keys   q quit      

@@ -1,0 +1,79 @@
+# A release tag publishes the container images (seagull and seagull-ssh, to
+# ghcr.io) and the binaries with the install script (as a GitHub release). Both
+# wait for the quick tests, the race tests, the real-Docker suite and a start of
+# both images: a tag that fails one publishes nothing. Run by hand it does the
+# same without publishing.
+name: release
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: make ci
+        run: make ci GOCACHE="$(go env GOCACHE)"
+      - name: make test-race
+        run: make test-race GOCACHE="$(go env GOCACHE)"
+      - name: real-Docker suite
+        run: make docker-suite
+      # Before anything is published: a base image that changed shows here, not on a user's host.
+      - name: start both images
+        run: make image-check VERSION="$GITHUB_REF_NAME"
+
+  image:
+    needs: tests
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    env:
+      IMAGE: ghcr.io/${{ github.repository }}
+      PUSH: ${{ github.event_name == 'push' && '1' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      # The default builder cannot build for two platforms.
+      - uses: docker/setup-buildx-action@v3
+      - name: log in to ghcr.io
+        if: env.PUSH == '1'
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: printf %s "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+      - name: build, and publish a tag
+        run: make image-multi IMAGE="$IMAGE" VERSION="$GITHUB_REF_NAME" PUSH="$PUSH"
+
+  binaries:
+    needs: tests
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: build
+        run: make dist VERSION="$GITHUB_REF_NAME" GOCACHE="$(go env GOCACHE)"
+      # The release is normally there already, with its notes. install.sh goes up last: until
+      # then the install command of the README finds no file, never half a release.
+      - name: publish
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pre=
+          case $GITHUB_REF_NAME in *-*) pre=--prerelease ;; esac
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 ||
+            gh release create "$GITHUB_REF_NAME" --verify-tag $pre \
+              --title "$GITHUB_REF_NAME" --notes "See CHANGELOG.md. Install: README.md."
+          gh release upload "$GITHUB_REF_NAME" --clobber dist/seagull-* dist/SHA256SUMS
+          gh release upload "$GITHUB_REF_NAME" --clobber dist/install.sh

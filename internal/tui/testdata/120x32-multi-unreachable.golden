@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    lakeside·ssh ● 1    seashore·ssh ○ unreachable 2m !         live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Overview ─────────────────────────────────────────────────────────────────────────────╮
+│  ▾  lakeside ●         ││                                                                                          │
+│    blog               1 ││ NEEDS ATTENTION 2                                                                        │
+│    shop                 ││  seashore  host      unreachable for 2m · 1 app, showing its last known state           │
+│   ▾  seashore ○ !       ││  blog      lakeside  1 change to apply ·  create web  service not running              │
+│    blog                 ││                                                                                          │
+│                          ││                                                                                          │
+│                          ││ HOSTS 2                                                                                  │
+│                          ││ host      in sync           containers   last event                                      │
+│                          ││ ──────────────────────────────────────────────────────────────────────────────────────── │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││ lakeside  ━━━━━━╌╌╌╌╌╌ 1/2  1/1 running  18:40 check blog                               │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀         ││ seashore  ━━━━━━━━━━━━ 1/1  none         last reached 18:39                              │
+│       ▀▀▀▀▀▀▀▀▀▀         ││                                                                                          │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀          ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀           ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▄          ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││                                                                                          │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││                                                                                          │
+│           ▀ ▀            ││                                                                                          │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                          │
+│         seagull          ││                                                                                          │
+╰─── enter open  / filter ─╯╰────────────────────────────────────────────────────────────────────────────── o orphans ─╯
+╭─  EVENTS · all · 2 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   lakeside/blog OutOfSync 1 pending change(s)                                                         │
+│ 18:39:00 sync    seashore/blog Synced    no changes                                                                  │
+│                                                                                                                      │
+│                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                          tab pane   ←/→ screen   d docker   ^p palette   ? all keys   q quit                           

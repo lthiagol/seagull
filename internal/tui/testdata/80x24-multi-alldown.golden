@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview  ›        disconnected   live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Overview ─────────────────────────────────────╮
+│  ▾  lakeside ○ !       ││                                                  │
+│    blog               1 ││ NEEDS ATTENTION 2                                │
+│    shop                 ││  lakeside  host  unreachable for 2m · 2 apps, … │
+│   ▾  seashore ○ !       ││  seashore  host  unreachable for 2m · 1 app, s… │
+│    blog                 ││                                                  │
+│                          ││                                                  │
+│                          ││ HOSTS 2                                          │
+│                          ││ host      in sync           containers           │
+│                          ││ ──────────────────────────────────────────────── │
+│                          ││ lakeside  ━━━━━━╌╌╌╌╌╌ 1/2  1/1 last known       │
+│        ▀▄▀▀▀▄▀           ││ seashore  ━━━━━━━━━━━━ 1/1  none                 │
+│       ▄▄▀▀▀▀▀▀           ││                                                  │
+│         ▀▀▀▀▀▄           ││                                                  │
+│         ▀▀▀▀▀▀▀▀▀        ││                                                  │
+│          ▄▀ ▀▄▄          ││                                                  │
+│         seagull          ││                                                  │
+╰─── enter open  / filter ─╯╰────────────────────────────────────── o orphans ─╯
+╭─  EVENTS · all · 2 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   lakeside/blog OutOfSync 1 pending change(s)                 │
+│ 18:39:00 sync    seashore/blog Synced    no changes                          │
+╰──────────────────────────────────────────────────────────────────────────────╯
+      tab pane   ←/→ screen   d docker   ^p palette   ? all keys   q quit       

@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ────────────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││   Detail    Diff 2    Compose    Activity    Log    Host                           │
+│    blog               2 ││                                                                                          │
+│    shop                 ││  2 changes to apply     missing     2/2 running                                         │
+│   ▾  seashore           ││                                                                                          │
+│    gitea                ││ git every   30m                                                                          │
+│                          ││ checked     18:40                                                                        │
+│                          ││ auto-sync   on                                                                           │
+│                          ││                                                                                          │
+│                          ││ PENDING CHANGES 2  live now → what git says                                              │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││           container  field    live now     in git                                        │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀      ╭─ Stop blog on demo? ─────────────────────────────────────────────────╮────────────────────── │
+│       ▀▀▀▀▀▀▀▀▀▀      │                                                                      │                       │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄      │  Stops blog-web-1 and blog-db-1.                                     │                       │
+│       ▀▀▀▀▀▀▀▀▀       │  Auto-sync is held until you press P.                                │                       │
+│       ▀▀▀▀▀▀▀▀        │                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▄       │                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀│  y stop it   esc keep it running                                     │────────────────────── │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ╰──────────────────────────────────────────────────────────────────────╯                       │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││ blog-db-1          running  —       —      —                                             │
+│           ▀ ▀            ││                                                                                          │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                          │
+│         seagull          ││                                                                                          │
+╰───── / filter  f status ─╯╰─────────────────────────── j/k move  enter open container  s sync  r refresh  a actions ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                         tab pane   d docker   esc overview   ^p palette   ? all keys   q quit                          

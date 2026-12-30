@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ────────────────────────────────────╮
+│   ▾  demo               ││   Detail                                   │
+│   blog               2 ││                                                  │
+│    shop                 ││  2 changes to apply     missing                 │
+│   ╭─ Preview a branch of blog ───────────────────────────────────────────╮   │
+│   │                                                                      │   │
+│   │  branch      ▏                                                       │   │
+│   │  name        <app>-<branch>                                          │   │
+│   │  host        demo  ←/→ seashore                                      │   │
+│   │  expires     never  ←/→ in 24h, in 7 days                            │   │
+│   │  app secret  not used  ←/→ read from the app                         │   │
+│   │                                                                      │── │
+│   │  Runs another branch of the app's repo beside it. Nothing deploys    │r… │
+│   │  until you sync it, and a blocking clash refuses the sync.           │r… │
+│   │                                                                      │   │
+│   │                                                                      │   │
+│   │  tab next field   enter create   esc cancel                          │   │
+╰───╰──────────────────────────────────────────────────────────────────────╯s ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys    

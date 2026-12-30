@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / ledger  draft ───────────────────────────╮
+│   ▾  demo               ││   Detail                                   │
+│    blog               2 ││                                                  │
+│    shop                 ││  sync failed at 18:41     read-only             │
+│    DRAFTS 1             ││  healthy                                        │
+│    … now app ledger err ││                                                  │
+│   ▾  seashore           ││ folder      /srv/seagull/drafts/ledger           │
+│    gitea                ││ published   ssh://git@git.example.net/ops/ledger │
+│                          ││             .git · main · 9c2e7a1                │
+│                          ││ last seal   Dec 18 16:41, "first cut"            │
+│                          ││ auto-sync   off                                  │
+│         ▀▄▀▀▀▄▀          ││ owner       app ledger left the config · D       │
+│         ▀▀▀▀▀▀           ││             discards the draft                   │
+│         ▀▀▀▀▀▄           ││                                                  │
+│         ▀▀▀▀▀▀▀▀▀        ││ ERROR                                            │
+│          ▄▀ ▀▄▄          ││ ┃ handed over to app ledger, which is no longer  │
+│         seagull          ││ ┃ in the config: add it back, or discard the     │
+╰───── / filter  f status ─╯╰────────────────────────────────────── D discard ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+     tab pane   d docker   esc overview   ^p palette   ? all keys   q quit      

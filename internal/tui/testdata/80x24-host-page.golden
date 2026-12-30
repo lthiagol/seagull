@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  demo ─────────────────────────────────────────╮
+│   ▾  demo               ││                  Host                      │
+│    blog               2 ││                                                  │
+│    shop                 ││ ● connected      1/2 in sync     1/1 running    │
+│   ▾  seashore           ││                                                  │
+│    gitea                ││ daemon      seagull v1.4.0                       │
+│                          ││ reached by  mem                                  │
+│                          ││ last answer 18:41:00, 0s ago                     │
+│                          ││ git every   30m                                  │
+│                          ││ notify      ntfy, webhook                        │
+│                          ││ drafts      0  previews 0                        │
+│        ▀▄▀▀▀▄▀           ││                                                  │
+│       ▄▄▀▀▀▀▀▀           ││ APPS 2                                           │
+│         ▀▀▀▀▀▄           ││ app   sync          health   containers          │
+│         ▀▀▀▀▀▀▀▀▀        ││ ──────────────────────────────────────────────── │
+│          ▄▀ ▀▄▄          ││ blog   2 to apply  missing  none                │
+│         seagull          ││ shop   synced      healthy  1/1 running         │
+╰───── / filter  f status ─╯╰──── j/k move  enter open app  s sync  r refresh ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+     tab pane   d docker   esc overview   ^p palette   ? all keys   q quit      

@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Overview ─────────────────────────────────────╮
+│ ╭─ blog on demo · synced ──────────────────────────────────────────────────╮ │
+│ │                                                                          │ │
+│ │  Dec 18 18:41:30 · sync                                                  │ │
+│ │                                                                          │ │
+│ │   synced  applied 7 change(s)                                           │ │
+│ │                                                                          │ │
+│ │  container  field    before                   after                      │ │
+│ │  ──────────────────────────────────────────────────────────────────────  │ │
+│ │  cache      created  —                        —                          │ │
+│ │  web        image    nginx:1.26               nginx:1.27                 │ │
+│ │             env      —                        ~ DB_PASSWORD              │ │
+│ │  db         command  postgres --password=***  postgres --password=***    │ │
+│ │                                               (secret changed)           │ │
+│ │  old        removed  —                        —                          │ │
+│ │  +2 more                                                                 │ │
+│ │                                                                          │ │
+╰─│                                                                          │─╯
+╭─│  p previous event   enter open the app   esc close                       │─╮
+│ ╰──────────────────────────────────────────────────────────────────────────╯ │
+│ 18:41:30 sync    demo/blog    Synced    applied 7 change(s)                  │
+╰─────────────────────────────────────────────────────── j/k move  enter open ─╯
+             tab pane   d docker   ^p palette   ? all keys   q quit             

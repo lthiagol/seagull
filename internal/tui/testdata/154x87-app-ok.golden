@@ -1,0 +1,87 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                                                    live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / shop ──────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││                                                                                                                            │
+│    blog               2 ││  synced      healthy     2/2 running      newer image 1.28-alpine                                                       │
+│    shop                ││                                                                                                                            │
+│   ▾  seashore           ││                                                                                                                            │
+│    gitea                ││ repo        ssh://git@git.example/ops/demo.git               last sync   18:41:00, 0s ago                                  │
+│                          ││ commit      4e1c0d2  on main                                 checked     18:41                                             │
+│                          ││ git every   30m                                              auto-sync   on                                                │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ PENDING CHANGES 0                                                                                                          │
+│                          ││                                                                                                                            │
+│                          ││  What runs is what git says                                                                                               │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ CONTAINERS 2                                                                                                               │
+│                          ││ container   image              state    health   ports                     up  newer image                                 │
+│                          ││ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── │
+│                          ││ shop-web-1  nginx:1.27-alpine  running  healthy  127.0.0.1:8080->80, 9090  3h   1.28-alpine                               │
+│                          ││ shop-db-1   postgres:16        running  healthy  5432                      6d                                              │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ COMPOSE  shop/compose.yaml · rendered · v raw · / search                                                                   │
+│                          ││                                                                                                                            │
+│                          ││   1   name: shop                                                                                                           │
+│                          ││   2   services:                                                                                                            │
+│                          ││   3     web:                                                                                                               │
+│                          ││   4       image: nginx:1.27-alpine                                                                                         │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││                                                                                                                            │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀         ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀         ││                                                                                                                            │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀          ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀           ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▄          ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││                                                                                                                            │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││                                                                                                                            │
+│           ▀ ▀            ││                                                                                                                            │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                                                            │
+│         seagull          ││                                                                                                                            │
+╰─────────────── f status ─╯╰───────────────────────────────────────────────────────────── j/k move  enter open container  s sync  r refresh  a actions ─╯
+╭─ ACTIVITY · shop · 1 ────────────────────────────────────── newest first ─╮╭─ LOGS · shop-web-1 ─────────────────────────────────────────── following ─╮
+│ time      action   result       took  what                                ││ 18:40:20   /docker-entrypoint.sh: Configuration complete; ready for star… │
+│ ───────────────────────────────────────────────────────────────────────── ││ 18:40:21   [notice] 1#1: using the "epoll" event method                   │
+│ 18:41:00  sync     Synced       2.1s  no changes                          ││ 18:40:22   [notice] 1#1: nginx/1.27.0                                     │
+│                                                                           ││ 18:40:48 ┃ 2026/12/18 18:40:29 [error] upstream timed out (110: Connecti… │
+│                                                                           ││ 18:40:58   10.0.0.5 - - "GET / HTTP/1.1" 200 615                          │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+╰───────────────────────────────────────────────────────────────────────────╯╰───────────────────────────────────────────────────────────────────────────╯
+                                          tab pane   d docker   esc overview   ^p palette   ? all keys   q quit                                           

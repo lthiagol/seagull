@@ -1,0 +1,18 @@
+# Keys only, one user, and one command whatever the client asks for.
+Port 2222
+HostKey /etc/ssh/host_key
+AllowUsers seagull
+PermitRootLogin no
+AuthenticationMethods publickey
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+AuthorizedKeysFile /etc/ssh/authorized_keys
+ForceCommand /usr/local/bin/relay
+DisableForwarding yes
+PermitTTY no
+PermitUserRC no
+PermitUserEnvironment no
+LoginGraceTime 20
+ClientAliveInterval 30
+ClientAliveCountMax 3
+PidFile none

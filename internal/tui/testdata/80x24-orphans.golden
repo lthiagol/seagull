@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  demo ─────────────────────────────────────────╮
+│  ▾  demo               ││                     Orphans               │
+│    blog               2 ││                                                  │
+│    shop                 ││ no orphaned resources                            │
+│   ▾  seashore           ││ scanned at 18:41                                 │
+│    gitea                ││                                                  │
+│                          ││                                                  │
+│                          ││                                                  │
+│                          ││                                                  │
+│                          ││                                                  │
+│                          ││                                                  │
+│        ▀▄▀▀▀▄▀           ││                                                  │
+│       ▄▄▀▀▀▀▀▀           ││                                                  │
+│         ▀▀▀▀▀▄           ││                                                  │
+│         ▀▀▀▀▀▀▀▀▀        ││                                                  │
+│          ▄▀ ▀▄▄          ││                                                  │
+│         seagull          ││                                                  │
+╰─── enter open  / filter ─╯╰──────────────────────────────────────────────────╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+     tab pane   ←/→ screen   d docker   esc back   ^p palette   ? all keys      

@@ -1,0 +1,24 @@
+  seagull     Overview                                    
+╭─  EVENTS · all · 4 ────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending chang… │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending chang… │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending chang… │
+│ 18:41:00 sync    demo/shop    Synced    no changes       │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+╰─────────────────────────────────── j/k move  enter open ─╯
+    tab pane   e events   esc back   ^p run   ? all keys    

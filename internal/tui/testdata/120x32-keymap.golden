@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ──╭─ Keys ───────────────────────────────────────────────────────────────────────────────────────╮───────────╮
+│  ▾  demo│  What works here is bright. The rest is dimmed.                                              │           │
+│    blog  │  MOVE                                          NEW                                           │           │
+│    shop  │  ↑/↓ j/k   up and down                         n         new draft                           │           │
+│   ▾  seas│  enter     open the selected row               F         draft a copy of this app            │           │
+│    gitea │  esc       back                                W         preview a branch                    │           │
+│           │  tab       next panel                          I         add an app from a repo              │           │
+│           │  ←/→       previous, next host                                                               │           │
+│           │  0         overview                            DRAFT OR PREVIEW                              │────────── │
+│           │  d         Docker page and back                E         change when it expires              │           │
+│    ▀▄ ▄▄▀▀│  pgup/pgdn a page up or down                   e         edit a file                         │           │
+│     ▀▀▀▀▀▀│  g/G       first, last line                    S         seal: keep a version                │           │
+│       ▀▀▀▀│  h/l       fold, unfold a host                 B         publish to a repo                   │           │
+│  ▄▀▀▀▀▀▀▀▀│  e         events, on a narrow screen          R         go back to a seal                   │           │
+│       ▀▀▀▀│                                                D         discard                             │           │
+│       ▀▀▀▀│  FIND                                                                                        │           │
+│       ▀▀▀▀│  ^p/:      go to an app or run a command       DOCKER VIEW                                   │           │
+│       ▀▀▀▀│  /         filter apps, search a file          ←/→ h/l   previous, next kind                 │           │
+│       ▀▀▀▀│  n/N       next, previous match                f         hide what seagull runs              │           │
+│        ▀▀▀│  f         only problems, updates, paused      /         search                              │           │
+│           │                                                L         follow the log                      │           │
+│        ▄▄▄│  THIS APP                                                                                    │           │
+│         se│  s         sync: apply the changes             SEAGULL                                       │           │
+╰─── enter o│  r         check it now                        U         check for newer images              │o orphans ─╯
+╭─  EVENTS │  a         restart, stop, pause …              o         scan for orphans                    │──── tail ─╮
+│ 18:38:00 c│  P         hold or resume reconciling          5         all operations (no app open)        │           │
+│ 18:39:00 c│  A         auto-sync on or off                 x         close the message                   │           │
+│ 18:40:00 c│  i         git interval                        C         git credentials                     │           │
+│ 18:41:00 s│  / search   esc close                                                                        │           │
+╰───────────╰──────────────────────────────────────────────────────────────────────────────────── 1-27/38 ─╯───────────╯
+                          tab pane   ←/→ screen   d docker   ^p palette   ? all keys   q quit                           

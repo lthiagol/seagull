@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Overview ─────────────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││                                                                                          │
+│    blog               2 ││ NEEDS ATTENTION 1                                                                        │
+│    shop                 ││  blog  demo  2 changes to apply ·  create web  service not running · 1 more            │
+│   ▾  seashore           ││                                                                                          │
+│    gitea                ││                                                                                          │
+│                          ││ HOSTS 2                                                                                  │
+│ ╭─ blog on demo · sync failed ─────────────────────────────────────────────────────────────────────────────────────╮ │
+│ │                                                                                                                  │ │
+│ │  Dec 18 18:41:30 · sync                                                                                          │ │
+│ │                                                                                                                  │ │
+│ │  ┃ compose up failed for blog: Bind for 0.0.0.0:8080 failed: port is already allocated. The port is held by      │ │
+│ │  ┃ another container on this host (shop-web-1 publishes 8080).                                                   │ │
+│ │  ┃ The reconcile stopped before db and web were created, so nothing new is running for this pass. Free the port  │ │
+│ │  ┃ or change the published port in compose.yaml, then sync again.                                                │ │
+│ │  ┃ service db: dependency failed to start: container blog-db-1 is unhealthy (healthcheck pg_isready exited 2     │ │
+│ │  ┃ three times in a row)                                                                                         │ │
+│ │  ┃ stderr: FATAL: the database system is starting up                                                             │ │
+│ │                                                                                                                  │ │
+│ │                                                                                                                  │ │
+│ │  s sync again   p previous event   enter open the app   esc close                                                │ │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│         seagull          ││                                                                                          │
+╰───── / filter  f status ─╯╰────────────────────────────────────────────────────────────────────────────── o orphans ─╯
+╭─  EVENTS · all · 5 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+│ 18:41:30 sync    demo/blog    Error     compose up failed for blog: Bind for 0.0.0.0:8080 failed: port is already a… │
+╰─────────────────────────────────────────────────────────────────────────────────────────────── j/k move  enter open ─╯
+                                 tab pane   d docker   ^p palette   ? all keys   q quit                                 

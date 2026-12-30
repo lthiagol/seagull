@@ -1,0 +1,54 @@
+[Unit]
+Description=seagull GitOps controller for docker hosts
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+# Dedicated system user, member of docker (no root). See README.md.
+User=seagull
+Group=seagull
+SupplementaryGroups=docker
+# The socket is in /run/seagull (created 0750, group seagull) at 0660, so the
+# seagull group can attach: sudo usermod -aG seagull <user>. The state dir
+# stays 0700.
+ExecStart=/usr/local/bin/seagull serve -config /etc/seagull/config.yaml -socket /run/seagull/seagull.sock -socket-mode 0660
+# SIGHUP reloads the config (systemctl reload seagull); a bad file keeps the running one.
+ExecReload=/bin/kill -HUP $MAINPID
+
+# /run/seagull (RUNTIME_DIRECTORY): seagull.sock only. Group-readable so the
+# seagull group can reach the socket; the state dir below stays private.
+RuntimeDirectory=seagull
+RuntimeDirectoryMode=0750
+
+# /var/lib/seagull (STATE_DIRECTORY): git cache, bind state, event history.
+# HOME is the same dir so git and ssh:// hosts find ~/.ssh there.
+StateDirectory=seagull
+StateDirectoryMode=0700
+Environment=HOME=/var/lib/seagull
+
+Restart=on-failure
+RestartSec=5
+# serve shuts its socket down within 5 s of SIGTERM and exits; compose and
+# git children are killed through their context. 30 s leaves margin before
+# systemd escalates to SIGKILL.
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+# Hardening. /etc stays readable (config, secretEnv files). The writable paths
+# are the StateDirectory, the drafts dir and /etc/seagull, so `seagull app add/rm`
+# can edit config.yaml in place (the dir is group seagull, 0770). seagull never
+# writes bind data under /srv/seagull (docker does). The "-" makes the drafts
+# path optional: systemd would refuse to start the unit if the dir did not exist.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=-/srv/seagull/drafts
+ReadWritePaths=/etc/seagull
+ProtectHome=yes
+PrivateTmp=yes
+# 0022, not 0077: checkout files are created under the umask and containers
+# that run as other uids must read bind-mounted files from them. Sensitive
+# files set their own 0600/0700 modes.
+UMask=0022
+
+[Install]
+WantedBy=multi-user.target

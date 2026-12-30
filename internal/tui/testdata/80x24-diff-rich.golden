@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 3  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ────────────────────────────────────╮
+│   ▾  demo               ││      Diff 3                                │
+│   blog               3 ││                                                  │
+│    shop                 ││ PENDING CHANGES 3                                │
+│   ▾  seashore           ││                                                  │
+│    gitea                ││  create 1                                       │
+│                          ││     cache            service not running         │
+│                          ││                                                  │
+│                          ││  update 2                                       │
+│                          ││     blog-db-1                                    │
+│                          ││       FIELD   CURRENT         → DESIRED          │
+│        ▀▄▀▀▀▄▀           ││       labels  ~ tier                             │
+│       ▄▄▀▀▀▀▀▀           ││     blog-web-1                                   │
+│         ▀▀▀▀▀▄           ││       FIELD           CURRENT     → DESIRED      │
+│         ▀▀▀▀▀▀▀▀▀        ││       image           nginx:1.26- → nginx:1.27-a │
+│          ▄▀ ▀▄▄          ││                       alpine        lpine        │
+│         seagull          ││       command         sleep       → sh -c 'until │
+╰─── enter open  / filter ─╯╰─────────────────── s sync  r refresh  a actions ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys    

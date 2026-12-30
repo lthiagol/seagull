@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem    seashore·ssh                                    live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ───────────────────────────────────────────────────────────── newest first ─╮
+│   ▾  demo               ││   Detail    Diff    Compose    Activity    Log    Host                             │
+│    blog                 ││                                                                                          │
+│    shop                 ││ time      action   result       took  what                                               │
+│   ▾  seashore           ││ ──────────────────────────────────────────────────────────────────────────────────────── │
+│    gitea                ││ 18:41:00  sync     OK            0ms  Synced / Missing                                   │
+│                          ││ 18:40:00  check    OutOfSync   500ms  2 pending change(s)                                │
+│                          ││ 18:39:00  check    OutOfSync   450ms  2 pending change(s)                                │
+│                          ││ 18:38:00  check    OutOfSync   400ms  2 pending change(s)                                │
+│                          ││                                                                                          │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││                                                                                          │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀         ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀▀         ││                                                                                          │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀          ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀           ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▄          ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││                                                                                          │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││                                                                                          │
+│           ▀ ▀            ││                                                                                          │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                          │
+│         seagull          ││                                                                                          │
+╰───── / filter  f status ─╯╰───────────────────────────────────── j/k move  enter open  s sync  r refresh  a actions ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                         tab pane   d docker   esc overview   ^p palette   ? all keys   q quit                          

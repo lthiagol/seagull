@@ -1,0 +1,87 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                                                    live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / ledger  draft ─────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││                                                                                                                            │
+│    blog               2 ││  2 files changed since the last seal      healthy                                                                        │
+│    shop                 ││                                                                                                                            │
+│    DRAFTS 1             ││                                                                                                                            │
+│   ledger         draft ││ folder      /srv/seagull/drafts/ledger                       last seal   Dec 18 16:41, "first cut"                         │
+│   ▾  seashore           ││ published   never                                            auto-sync   off                                               │
+│    gitea                ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ CHANGED SINCE THE LAST SEAL 2  S seals them, then s deploys                                                                │
+│                          ││                                                                                                                            │
+│                          ││ ~ changed  compose.yaml                                                                                                    │
+│                          ││                                                                                                                            │
+│                          ││     @@ -1,4 +1,4 @@                                                                                                        │
+│                          ││      services:                                                                                                             │
+│                          ││        web:                                                                                                                │
+│                          ││     -    image: nginx:1.27                                                                                                 │
+│                          ││     +    image: nginx:1.28                                                                                                 │
+│                          ││          ports: ["8080:80"]                                                                                                │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ + added    web/index.html                                                                                                  │
+│                          ││                                                                                                                            │
+│                          ││     @@ -0,0 +1,2 @@                                                                                                        │
+│                          ││     +<h1>ledger</h1>                                                                                                       │
+│                          ││     +<p>hello</p>                                                                                                          │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ FILES 2  e edits the selected one                                                                                          │
+│                          ││ file            state      lines                                                                                           │
+│                          ││ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── │
+│                ╭─ Seal ledger on demo ────────────────────────────────────────────────────────────────────────────────────────────────╮                │
+│                │                                                                                                                      │                │
+│                │  2 files change on demo. Sealing keeps them as a version. Auto-sync is off, so s deploys it.                         │                │
+│                │                                                                                                                      │                │
+│                │  ~ changed  compose.yaml                                                                                             │                │
+│                │    @@ -1,4 +1,4 @@                                                                                                   │                │
+│                │     services:                                                                                                        │─────────────── │
+│                │       web:                                                                                                           │                │
+│                │    -    image: nginx:1.27                                                                                            │                │
+│                │    +    image: nginx:1.28                                                                                            │                │
+│                │         ports: ["8080:80"]                                                                                           │                │
+│                │                                                                                                                      │                │
+│                │  + added    web/index.html                                                                                           │                │
+│                │    @@ -0,0 +1,2 @@                                                                                                   │                │
+│                │    +<h1>ledger</h1>                                                                                                  │                │
+│                │    +<p>hello</p>                                                                                                     │                │
+│                │                                                                                                                      │                │
+│                │  message     ▏                                                                                                       │                │
+│                │                                                                                                                      │                │
+│    ▀▄ ▄▄▀▀▀▀▄▄ │                                                                                                                      │                │
+│     ▀▀▀▀▀▀▀▀▀▀▀│  enter seal   pgup/pgdn scroll   esc cancel                                                                          │                │
+│       ▀▀▀▀▀▀▀▀▀╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀          ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀           ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▄          ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││                                                                                                                            │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││                                                                                                                            │
+│           ▀ ▀            ││                                                                                                                            │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                                                            │
+│         seagull          ││                                                                                                                            │
+╰─── enter open  / filter ─╯╰─────────────────────────────────────────────────── e edit  S seal  s sync  R roll back  B publish  A auto-sync  D discard ─╯
+╭─ ACTIVITY · ledger · 0 ──────────────────────────────────── newest first ─╮╭─ LOGS ────────────────────────────────────────────────────────────────────╮
+│ nothing happened to ledger yet                                            ││ no container to read from                                                 │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+╰───────────────────────────────────────────────────────────────────────────╯╰───────────────────────────────────────────────────────────────────────────╯
+                                    tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys   q quit                                    

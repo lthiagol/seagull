@@ -1,0 +1,39 @@
+#!/bin/sh
+# Prints the public keys that may log in, one per line: from AUTHORIZED_KEYS,
+# SSH_PUBLIC_KEY and every variable whose name starts with SSH_PUBLIC_KEY
+# (SSH_PUBLIC_KEY_2, SSH_PUBLIC_KEY_LAPTOP). Each may hold several, one per line.
+# A broken line is an error here, not a login refused later, and a private key
+# pasted by mistake never passes. No line is printed in an error.
+set -eu
+umask 077
+tmp=$(mktemp)
+trap 'rm -f "$tmp"' EXIT
+fail() {
+	echo "$*" >&2
+	exit 1
+}
+keys=0
+for name in $(env | sed -n 's/^\(AUTHORIZED_KEYS\|SSH_PUBLIC_KEY[A-Za-z0-9_]*\)=.*/\1/p' | sort -u); do
+	value=''
+	eval "value=\${$name-}"
+	n=0
+	while IFS= read -r line; do
+		n=$((n + 1))
+		case $line in
+		'' | '#'*) continue ;;
+		*' AAAA'*' AAAA'*) fail "$name: line $n has two keys: put each on its own line" ;;
+		ssh-* | ecdsa-* | sk-*) ;;
+		# The options sshd knows, before the key.
+		restrict[,\ ]* | from=* | command=* | expiry-time=* | verify-required[,\ ]* | no-*) ;;
+		*) fail "$name: line $n is not a public key" ;;
+		esac
+		printf '%s\n' "$line" >"$tmp"
+		shown=$(ssh-keygen -lf "$tmp" 2>/dev/null) || fail "$name: line $n is not a public key"
+		echo "$name: $shown" >&2
+		cat "$tmp"
+		keys=$((keys + 1))
+	done <<EOF
+$(printf '%s\n' "$value" | tr -d '\r')
+EOF
+done
+[ $keys -gt 0 ] || fail "no key: set SSH_PUBLIC_KEY to the public key of the machine with the TUI"

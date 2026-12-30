@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 4 ─────────────────╮╭─ demo / blog / feature/x  preview ───────────────────────────────────────────────────────╮
+│   ▾  demo               ││   Detail    Diff    Compose    Activity    Log    Host                             │
+│    blog               2 ││                                                                                          │
+│    feature/x 23h left ││  1 clash blocks the sync     not deployed yet     goes away in 23h                      │
+│    shop                 ││                                                                                          │
+│   ▾  seashore           ││ preview of  blog @ feature/x                                                             │
+│    gitea                ││ commit      9c2e7a1                                                                      │
+│                          ││ runs as     blog-feature-x                                                               │
+│                          ││ expires     Dec 19 17:41, 23h left  E changes it                                         │
+│                          ││ auto-sync   off                                                                          │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀     ╭─ Discard the preview feature/x? ─────────────────────────────────────╮                       │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀      │                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▀▀      │  Removes its containers (compose down), its checkout and its entry.  │                       │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄      │  Volumes are kept, and blog itself is not touched.                   │                       │
+│       ▀▀▀▀▀▀▀▀▀       │                                                                      │────────────────────── │
+│       ▀▀▀▀▀▀▀▀        │  type blog-feature-x  ▏                                              │                       │
+│       ▀▀▀▀▀▀▀▀▄       │                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀│                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ │  enter discard   esc cancel                                          │                       │
+│        ▀▀▀▀▀▀▀▀▀▀▀    ╰──────────────────────────────────────────────────────────────────────╯                       │
+│           ▀ ▀            ││ CONTAINERS 0                                                                             │
+│        ▄▄▄▀ ▀▄▄▄▄        ││ none                                                                                     │
+│         seagull          ││                                                                                          │
+╰─── enter open  / filter ─╯╰───────────────────────────────────────────────── s sync  r refresh  E expiry  D discard ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys   q quit                   

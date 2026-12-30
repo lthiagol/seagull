@@ -1,0 +1,4831 @@
+[
+ {
+  "request": "GET /containers/16d8395b58ea/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8",
+   "Created": "2026-12-26T09:48:04.828265751Z",
+   "Path": "/docker-entrypoint.sh",
+   "Args": [
+    "nginx",
+    "-g",
+    "daemon off;"
+   ],
+   "State": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 736,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-26T09:48:05.018025258Z",
+    "FinishedAt": "0001-01-01T00:00:00Z",
+    "Health": {
+     "Status": "healthy",
+     "FailingStreak": 0,
+     "Log": [
+      {
+       "Start": "2026-12-26T09:48:06.542519897Z",
+       "End": "2026-12-26T09:48:06.605458107Z",
+       "ExitCode": 0,
+       "Output": ""
+      }
+     ]
+    }
+   },
+   "Image": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+   "ResolvConfPath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/resolv.conf",
+   "HostnamePath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/hostname",
+   "HostsPath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/hosts",
+   "LogPath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8-json.log",
+   "Name": "/orc-recorded-web-1",
+   "RestartCount": 0,
+   "Driver": "overlay2",
+   "Platform": "linux",
+   "MountLabel": "",
+   "ProcessLabel": "",
+   "AppArmorProfile": "",
+   "ExecIDs": null,
+   "HostConfig": {
+    "Binds": null,
+    "ContainerIDFile": "",
+    "LogConfig": {
+     "Type": "json-file",
+     "Config": {}
+    },
+    "NetworkMode": "orc-recorded_back",
+    "PortBindings": {
+     "80/tcp": [
+      {
+       "HostIp": "127.0.0.1",
+       "HostPort": "20000"
+      }
+     ],
+     "81/tcp": [
+      {
+       "HostIp": "",
+       "HostPort": "20001"
+      }
+     ],
+     "82/tcp": [
+      {
+       "HostIp": "",
+       "HostPort": "20002"
+      }
+     ],
+     "83/udp": [
+      {
+       "HostIp": "",
+       "HostPort": "20003"
+      }
+     ]
+    },
+    "RestartPolicy": {
+     "Name": "on-failure",
+     "MaximumRetryCount": 3
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+     0,
+     0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "private",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 200,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "MaskedPaths": [
+     "/proc/asound",
+     "/proc/acpi",
+     "/proc/interrupts",
+     "/proc/kcore",
+     "/proc/keys",
+     "/proc/latency_stats",
+     "/proc/timer_list",
+     "/proc/timer_stats",
+     "/proc/sched_debug",
+     "/proc/scsi",
+     "/sys/firmware",
+     "/sys/devices/virtual/powercap",
+     "/sys/devices/system/cpu/cpu0/thermal_throttle",
+     "/sys/devices/system/cpu/cpu1/thermal_throttle",
+     "/sys/devices/system/cpu/cpu2/thermal_throttle",
+     "/sys/devices/system/cpu/cpu3/thermal_throttle"
+    ],
+    "ReadonlyPaths": [
+     "/proc/bus",
+     "/proc/fs",
+     "/proc/irq",
+     "/proc/sys",
+     "/proc/sysrq-trigger"
+    ]
+   },
+   "GraphDriver": {
+    "Data": {
+     "ID": "16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8",
+     "LowerDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af-init/diff:/var/lib/docker/overlay2/577257903b3f7d7dc78a42ca124a07303939bdaa4f6ae5a9298dff1ba92cf3b6/diff:/var/lib/docker/overlay2/5621ee6774a9092b5eec834cb7d5f83f458417a474dd345283aeaa6824a7ab3a/diff:/var/lib/docker/overlay2/700dde5f97d798200077f26dcf131c7cb551cf8872871b64be0c276bd67867ab/diff:/var/lib/docker/overlay2/9b0faaa2cbf7a8149924f9c081f9bc5466e5d406fdd352c3d137e6d11f8e2dd0/diff:/var/lib/docker/overlay2/89641aad3ade3522122f376a167085a9368b8064692d99368eb73dbb5bf97976/diff:/var/lib/docker/overlay2/f345101335bbf98fa9bdbfdb8ca0cb47b2a9bd6fb46a039e1d15c8cab0632a02/diff:/var/lib/docker/overlay2/b3616e385e7c5c6f0f5396c650ed730330765c6210347686818d50215911fbfe/diff:/var/lib/docker/overlay2/1ebecc11ebedbde5a4664ba1780d762e723fa783e84d8df277e0c3fa04622625/diff",
+     "MergedDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af/merged",
+     "UpperDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af/diff",
+     "WorkDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af/work"
+    },
+    "Name": "overlay2"
+   },
+   "Mounts": [],
+   "Config": {
+    "Hostname": "16d8395b58ea",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": false,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "ExposedPorts": {
+     "80/tcp": {},
+     "81/tcp": {},
+     "82/tcp": {},
+     "83/udp": {}
+    },
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+     "FOO=bar",
+     "EMPTY=",
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+     "NGINX_VERSION=1.27.5",
+     "PKG_RELEASE=1",
+     "DYNPKG_RELEASE=1",
+     "NJS_VERSION=0.8.10",
+     "NJS_RELEASE=1"
+    ],
+    "Cmd": [
+     "nginx",
+     "-g",
+     "daemon off;"
+    ],
+    "Healthcheck": {
+     "Test": [
+      "CMD",
+      "true"
+     ],
+     "Interval": 1000000000
+    },
+    "Image": "nginx:1.27-alpine",
+    "Volumes": null,
+    "WorkingDir": "/",
+    "Entrypoint": [
+     "/docker-entrypoint.sh"
+    ],
+    "OnBuild": null,
+    "Labels": {
+     "com.docker.compose.config-hash": "103648949faddb0d309e912db2ccd703c34701bd90cbd536c6578f38a47e963f",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "web",
+     "com.docker.compose.version": "2.40.3",
+     "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>",
+     "orc.empty": "",
+     "orc.recorded": "yes"
+    },
+    "StopSignal": "SIGQUIT"
+   },
+   "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "c660f2b5dd569d141eb721f66927e0ca3111cece7aabe7e1a5d18b7a0fb2a832",
+    "SandboxKey": "/var/run/docker/netns/c660f2b5dd56",
+    "Ports": {
+     "80/tcp": [
+      {
+       "HostIp": "127.0.0.1",
+       "HostPort": "20000"
+      }
+     ],
+     "81/tcp": [
+      {
+       "HostIp": "0.0.0.0",
+       "HostPort": "20001"
+      },
+      {
+       "HostIp": "::",
+       "HostPort": "20001"
+      }
+     ],
+     "82/tcp": [
+      {
+       "HostIp": "0.0.0.0",
+       "HostPort": "20002"
+      },
+      {
+       "HostIp": "::",
+       "HostPort": "20002"
+      }
+     ],
+     "83/udp": [
+      {
+       "HostIp": "0.0.0.0",
+       "HostPort": "20003"
+      },
+      {
+       "HostIp": "::",
+       "HostPort": "20003"
+      }
+     ]
+    },
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+     "orc-recorded_back": {
+      "IPAMConfig": {},
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-web-1",
+       "web"
+      ],
+      "MacAddress": "02:5f:f1:c7:7c:27",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+      "EndpointID": "2f54a6970f666ba0d0f7e7a3a95b149d863f02552193ad590dafb8b5f0f96e07",
+      "Gateway": "172.20.0.1",
+      "IPAddress": "172.20.0.2",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-web-1",
+       "web",
+       "16d8395b58ea"
+      ]
+     },
+     "orc-recorded_front": {
+      "IPAMConfig": {},
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-web-1",
+       "web",
+       "www"
+      ],
+      "MacAddress": "12:52:a2:81:a9:e6",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "2b76e8d6004f25773cf3ac28dbb828f6e07640d4fb08f0aa2d0732828b789624",
+      "EndpointID": "66f3a2830fb411e569be281e236456a7af3c9e701243acb08fdecaba205e8ad3",
+      "Gateway": "172.21.0.1",
+      "IPAddress": "172.21.0.2",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-web-1",
+       "web",
+       "www",
+       "16d8395b58ea"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8",
+   "Created": "2026-12-26T09:48:04.828265751Z",
+   "Path": "/docker-entrypoint.sh",
+   "Args": [
+    "nginx",
+    "-g",
+    "daemon off;"
+   ],
+   "State": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 736,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-26T09:48:05.018025258Z",
+    "FinishedAt": "0001-01-01T00:00:00Z",
+    "Health": {
+     "Status": "healthy",
+     "FailingStreak": 0,
+     "Log": [
+      {
+       "Start": "2026-12-26T09:48:06.542519897Z",
+       "End": "2026-12-26T09:48:06.605458107Z",
+       "ExitCode": 0,
+       "Output": ""
+      }
+     ]
+    }
+   },
+   "Image": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+   "ResolvConfPath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/resolv.conf",
+   "HostnamePath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/hostname",
+   "HostsPath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/hosts",
+   "LogPath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8-json.log",
+   "Name": "/orc-recorded-web-1",
+   "RestartCount": 0,
+   "Driver": "overlay2",
+   "Platform": "linux",
+   "MountLabel": "",
+   "ProcessLabel": "",
+   "AppArmorProfile": "",
+   "ExecIDs": null,
+   "HostConfig": {
+    "Binds": null,
+    "ContainerIDFile": "",
+    "LogConfig": {
+     "Type": "json-file",
+     "Config": {}
+    },
+    "NetworkMode": "orc-recorded_back",
+    "PortBindings": {
+     "80/tcp": [
+      {
+       "HostIp": "127.0.0.1",
+       "HostPort": "20000"
+      }
+     ],
+     "81/tcp": [
+      {
+       "HostIp": "",
+       "HostPort": "20001"
+      }
+     ],
+     "82/tcp": [
+      {
+       "HostIp": "",
+       "HostPort": "20002"
+      }
+     ],
+     "83/udp": [
+      {
+       "HostIp": "",
+       "HostPort": "20003"
+      }
+     ]
+    },
+    "RestartPolicy": {
+     "Name": "on-failure",
+     "MaximumRetryCount": 3
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+     0,
+     0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "private",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 200,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "MaskedPaths": [
+     "/proc/asound",
+     "/proc/acpi",
+     "/proc/interrupts",
+     "/proc/kcore",
+     "/proc/keys",
+     "/proc/latency_stats",
+     "/proc/timer_list",
+     "/proc/timer_stats",
+     "/proc/sched_debug",
+     "/proc/scsi",
+     "/sys/firmware",
+     "/sys/devices/virtual/powercap",
+     "/sys/devices/system/cpu/cpu0/thermal_throttle",
+     "/sys/devices/system/cpu/cpu1/thermal_throttle",
+     "/sys/devices/system/cpu/cpu2/thermal_throttle",
+     "/sys/devices/system/cpu/cpu3/thermal_throttle"
+    ],
+    "ReadonlyPaths": [
+     "/proc/bus",
+     "/proc/fs",
+     "/proc/irq",
+     "/proc/sys",
+     "/proc/sysrq-trigger"
+    ]
+   },
+   "GraphDriver": {
+    "Data": {
+     "ID": "16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8",
+     "LowerDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af-init/diff:/var/lib/docker/overlay2/577257903b3f7d7dc78a42ca124a07303939bdaa4f6ae5a9298dff1ba92cf3b6/diff:/var/lib/docker/overlay2/5621ee6774a9092b5eec834cb7d5f83f458417a474dd345283aeaa6824a7ab3a/diff:/var/lib/docker/overlay2/700dde5f97d798200077f26dcf131c7cb551cf8872871b64be0c276bd67867ab/diff:/var/lib/docker/overlay2/9b0faaa2cbf7a8149924f9c081f9bc5466e5d406fdd352c3d137e6d11f8e2dd0/diff:/var/lib/docker/overlay2/89641aad3ade3522122f376a167085a9368b8064692d99368eb73dbb5bf97976/diff:/var/lib/docker/overlay2/f345101335bbf98fa9bdbfdb8ca0cb47b2a9bd6fb46a039e1d15c8cab0632a02/diff:/var/lib/docker/overlay2/b3616e385e7c5c6f0f5396c650ed730330765c6210347686818d50215911fbfe/diff:/var/lib/docker/overlay2/1ebecc11ebedbde5a4664ba1780d762e723fa783e84d8df277e0c3fa04622625/diff",
+     "MergedDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af/merged",
+     "UpperDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af/diff",
+     "WorkDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af/work"
+    },
+    "Name": "overlay2"
+   },
+   "Mounts": [],
+   "Config": {
+    "Hostname": "16d8395b58ea",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": false,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "ExposedPorts": {
+     "80/tcp": {},
+     "81/tcp": {},
+     "82/tcp": {},
+     "83/udp": {}
+    },
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+     "FOO=bar",
+     "EMPTY=",
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+     "NGINX_VERSION=1.27.5",
+     "PKG_RELEASE=1",
+     "DYNPKG_RELEASE=1",
+     "NJS_VERSION=0.8.10",
+     "NJS_RELEASE=1"
+    ],
+    "Cmd": [
+     "nginx",
+     "-g",
+     "daemon off;"
+    ],
+    "Healthcheck": {
+     "Test": [
+      "CMD",
+      "true"
+     ],
+     "Interval": 1000000000
+    },
+    "Image": "nginx:1.27-alpine",
+    "Volumes": null,
+    "WorkingDir": "/",
+    "Entrypoint": [
+     "/docker-entrypoint.sh"
+    ],
+    "OnBuild": null,
+    "Labels": {
+     "com.docker.compose.config-hash": "103648949faddb0d309e912db2ccd703c34701bd90cbd536c6578f38a47e963f",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "web",
+     "com.docker.compose.version": "2.40.3",
+     "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>",
+     "orc.empty": "",
+     "orc.recorded": "yes"
+    },
+    "StopSignal": "SIGQUIT"
+   },
+   "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "c660f2b5dd569d141eb721f66927e0ca3111cece7aabe7e1a5d18b7a0fb2a832",
+    "SandboxKey": "/var/run/docker/netns/c660f2b5dd56",
+    "Ports": {
+     "80/tcp": [
+      {
+       "HostIp": "127.0.0.1",
+       "HostPort": "20000"
+      }
+     ],
+     "81/tcp": [
+      {
+       "HostIp": "0.0.0.0",
+       "HostPort": "20001"
+      },
+      {
+       "HostIp": "::",
+       "HostPort": "20001"
+      }
+     ],
+     "82/tcp": [
+      {
+       "HostIp": "0.0.0.0",
+       "HostPort": "20002"
+      },
+      {
+       "HostIp": "::",
+       "HostPort": "20002"
+      }
+     ],
+     "83/udp": [
+      {
+       "HostIp": "0.0.0.0",
+       "HostPort": "20003"
+      },
+      {
+       "HostIp": "::",
+       "HostPort": "20003"
+      }
+     ]
+    },
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+     "orc-recorded_back": {
+      "IPAMConfig": {},
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-web-1",
+       "web"
+      ],
+      "MacAddress": "02:5f:f1:c7:7c:27",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+      "EndpointID": "2f54a6970f666ba0d0f7e7a3a95b149d863f02552193ad590dafb8b5f0f96e07",
+      "Gateway": "172.20.0.1",
+      "IPAddress": "172.20.0.2",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-web-1",
+       "web",
+       "16d8395b58ea"
+      ]
+     },
+     "orc-recorded_front": {
+      "IPAMConfig": {},
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-web-1",
+       "web",
+       "www"
+      ],
+      "MacAddress": "12:52:a2:81:a9:e6",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "2b76e8d6004f25773cf3ac28dbb828f6e07640d4fb08f0aa2d0732828b789624",
+      "EndpointID": "66f3a2830fb411e569be281e236456a7af3c9e701243acb08fdecaba205e8ad3",
+      "Gateway": "172.21.0.1",
+      "IPAddress": "172.21.0.2",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-web-1",
+       "web",
+       "www",
+       "16d8395b58ea"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/stats?stream=0",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "name": "/orc-recorded-web-1",
+   "id": "16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8",
+   "read": "2026-12-26T09:48:07.889286683Z",
+   "preread": "2026-12-26T09:48:06.883145719Z",
+   "pids_stats": {
+    "current": 5,
+    "limit": 18446744073709551615
+   },
+   "blkio_stats": {
+    "io_service_bytes_recursive": null,
+    "io_serviced_recursive": null,
+    "io_queue_recursive": null,
+    "io_service_time_recursive": null,
+    "io_wait_time_recursive": null,
+    "io_merged_recursive": null,
+    "io_time_recursive": null,
+    "sectors_recursive": null
+   },
+   "num_procs": 0,
+   "storage_stats": {},
+   "cpu_stats": {
+    "cpu_usage": {
+     "total_usage": 147065000,
+     "usage_in_kernelmode": 65792000,
+     "usage_in_usermode": 81272000
+    },
+    "system_cpu_usage": 1026916870000000,
+    "online_cpus": 4,
+    "throttling_data": {
+     "periods": 0,
+     "throttled_periods": 0,
+     "throttled_time": 0
+    }
+   },
+   "precpu_stats": {
+    "cpu_usage": {
+     "total_usage": 123208000,
+     "usage_in_kernelmode": 61604000,
+     "usage_in_usermode": 61604000
+    },
+    "system_cpu_usage": 1026912930000000,
+    "online_cpus": 4,
+    "throttling_data": {
+     "periods": 0,
+     "throttled_periods": 0,
+     "throttled_time": 0
+    }
+   },
+   "memory_stats": {
+    "usage": 4632576,
+    "stats": {
+     "active_anon": 3584000,
+     "active_file": 16384,
+     "anon": 3579904,
+     "anon_thp": 0,
+     "file": 102400,
+     "file_dirty": 4096,
+     "file_mapped": 4096,
+     "file_writeback": 0,
+     "inactive_anon": 0,
+     "inactive_file": 81920,
+     "kernel_stack": 81920,
+     "pgactivate": 0,
+     "pgdeactivate": 0,
+     "pgfault": 4817,
+     "pglazyfree": 0,
+     "pglazyfreed": 0,
+     "pgmajfault": 0,
+     "pgrefill": 0,
+     "pgscan": 0,
+     "pgsteal": 0,
+     "shmem": 4096,
+     "slab": 533960,
+     "slab_reclaimable": 242760,
+     "slab_unreclaimable": 291200,
+     "sock": 0,
+     "thp_collapse_alloc": 0,
+     "thp_fault_alloc": 1,
+     "unevictable": 0,
+     "workingset_activate": 0,
+     "workingset_nodereclaim": 0,
+     "workingset_refault": 0
+    },
+    "limit": 16497340416
+   },
+   "networks": {
+    "eth0": {
+     "rx_bytes": 1168,
+     "rx_packets": 14,
+     "rx_errors": 0,
+     "rx_dropped": 0,
+     "tx_bytes": 126,
+     "tx_packets": 3,
+     "tx_errors": 0,
+     "tx_dropped": 0
+    },
+    "eth1": {
+     "rx_bytes": 1096,
+     "rx_packets": 12,
+     "rx_errors": 0,
+     "rx_dropped": 0,
+     "tx_bytes": 126,
+     "tx_packets": 3,
+     "tx_errors": 0,
+     "tx_dropped": 0
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /containers/427b0d565901/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08",
+   "Created": "2026-12-26T09:48:04.820340142Z",
+   "Path": "sh",
+   "Args": [
+    "-c",
+    "echo out; echo err >&2; exec sleep infinity"
+   ],
+   "State": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 740,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-26T09:48:05.014339618Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+   },
+   "Image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+   "ResolvConfPath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/resolv.conf",
+   "HostnamePath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/hostname",
+   "HostsPath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/hosts",
+   "LogPath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08-json.log",
+   "Name": "/orc-recorded-db-1",
+   "RestartCount": 0,
+   "Driver": "overlay2",
+   "Platform": "linux",
+   "MountLabel": "",
+   "ProcessLabel": "",
+   "AppArmorProfile": "",
+   "ExecIDs": null,
+   "HostConfig": {
+    "Binds": [
+     "orc-recorded_data:/data:rw",
+     "/orc-recorded/bind.txt:/etc/bind.txt:ro"
+    ],
+    "ContainerIDFile": "",
+    "LogConfig": {
+     "Type": "json-file",
+     "Config": {}
+    },
+    "NetworkMode": "orc-recorded_back",
+    "PortBindings": {},
+    "RestartPolicy": {
+     "Name": "unless-stopped",
+     "MaximumRetryCount": 0
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+     0,
+     0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "private",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 200,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "Tmpfs": {
+     "/run/scratch": ""
+    },
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "Mounts": [
+     {
+      "Type": "tmpfs",
+      "Target": "/scratch"
+     },
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/token.txt",
+      "Target": "/run/secrets/token",
+      "ReadOnly": true,
+      "BindOptions": {}
+     },
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/app.conf",
+      "Target": "/etc/app.conf",
+      "ReadOnly": true
+     }
+    ],
+    "MaskedPaths": [
+     "/proc/asound",
+     "/proc/acpi",
+     "/proc/interrupts",
+     "/proc/kcore",
+     "/proc/keys",
+     "/proc/latency_stats",
+     "/proc/timer_list",
+     "/proc/timer_stats",
+     "/proc/sched_debug",
+     "/proc/scsi",
+     "/sys/firmware",
+     "/sys/devices/virtual/powercap",
+     "/sys/devices/system/cpu/cpu0/thermal_throttle",
+     "/sys/devices/system/cpu/cpu1/thermal_throttle",
+     "/sys/devices/system/cpu/cpu2/thermal_throttle",
+     "/sys/devices/system/cpu/cpu3/thermal_throttle"
+    ],
+    "ReadonlyPaths": [
+     "/proc/bus",
+     "/proc/fs",
+     "/proc/irq",
+     "/proc/sys",
+     "/proc/sysrq-trigger"
+    ]
+   },
+   "GraphDriver": {
+    "Data": {
+     "ID": "427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08",
+     "LowerDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f-init/diff:/var/lib/docker/overlay2/da6e2b9978f4c811264f135c4906a11c756fd7662c3f43f13603504cf12abdd5/diff",
+     "MergedDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f/merged",
+     "UpperDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f/diff",
+     "WorkDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f/work"
+    },
+    "Name": "overlay2"
+   },
+   "Mounts": [
+    {
+     "Type": "tmpfs",
+     "Source": "",
+     "Destination": "/scratch",
+     "Mode": "",
+     "RW": true,
+     "Propagation": ""
+    },
+    {
+     "Type": "bind",
+     "Source": "/orc-recorded/token.txt",
+     "Destination": "/run/secrets/token",
+     "Mode": "",
+     "RW": false,
+     "Propagation": "rprivate"
+    },
+    {
+     "Type": "bind",
+     "Source": "/orc-recorded/app.conf",
+     "Destination": "/etc/app.conf",
+     "Mode": "",
+     "RW": false,
+     "Propagation": "rprivate"
+    },
+    {
+     "Type": "volume",
+     "Name": "orc-recorded_data",
+     "Source": "/var/lib/docker/volumes/orc-recorded_data/_data",
+     "Destination": "/data",
+     "Driver": "local",
+     "Mode": "rw",
+     "RW": true,
+     "Propagation": ""
+    },
+    {
+     "Type": "bind",
+     "Source": "/orc-recorded/bind.txt",
+     "Destination": "/etc/bind.txt",
+     "Mode": "ro",
+     "RW": false,
+     "Propagation": "rprivate"
+    }
+   ],
+   "Config": {
+    "Hostname": "427b0d565901",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": false,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    ],
+    "Cmd": [
+     "echo out; echo err >&2; exec sleep infinity"
+    ],
+    "Image": "busybox:1.37",
+    "Volumes": null,
+    "WorkingDir": "",
+    "Entrypoint": [
+     "sh",
+     "-c"
+    ],
+    "OnBuild": null,
+    "Labels": {
+     "com.docker.compose.config-hash": "ae1955f6d30ba4a0b3867eba0dbfd3e1e483208f33e839eea93a76b13496ec66",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "db",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "StopSignal": "SIGKILL"
+   },
+   "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "414611abc9aca81054d6c03a3037189dfb522e34b2115ebeb89a40d530b1af72",
+    "SandboxKey": "/var/run/docker/netns/414611abc9ac",
+    "Ports": {},
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+     "orc-recorded_back": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-db-1",
+       "db"
+      ],
+      "MacAddress": "1e:2f:60:a7:2a:0b",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+      "EndpointID": "649a80cb015f654f9a7cedaeb95bcadbbed579176679312b590d0d6b11d9c37c",
+      "Gateway": "172.20.0.1",
+      "IPAddress": "172.20.0.3",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-db-1",
+       "db",
+       "427b0d565901"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08",
+   "Created": "2026-12-26T09:48:04.820340142Z",
+   "Path": "sh",
+   "Args": [
+    "-c",
+    "echo out; echo err >&2; exec sleep infinity"
+   ],
+   "State": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 740,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-26T09:48:05.014339618Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+   },
+   "Image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+   "ResolvConfPath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/resolv.conf",
+   "HostnamePath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/hostname",
+   "HostsPath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/hosts",
+   "LogPath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08-json.log",
+   "Name": "/orc-recorded-db-1",
+   "RestartCount": 0,
+   "Driver": "overlay2",
+   "Platform": "linux",
+   "MountLabel": "",
+   "ProcessLabel": "",
+   "AppArmorProfile": "",
+   "ExecIDs": null,
+   "HostConfig": {
+    "Binds": [
+     "orc-recorded_data:/data:rw",
+     "/orc-recorded/bind.txt:/etc/bind.txt:ro"
+    ],
+    "ContainerIDFile": "",
+    "LogConfig": {
+     "Type": "json-file",
+     "Config": {}
+    },
+    "NetworkMode": "orc-recorded_back",
+    "PortBindings": {},
+    "RestartPolicy": {
+     "Name": "unless-stopped",
+     "MaximumRetryCount": 0
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+     0,
+     0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "private",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 200,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "Tmpfs": {
+     "/run/scratch": ""
+    },
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "Mounts": [
+     {
+      "Type": "tmpfs",
+      "Target": "/scratch"
+     },
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/token.txt",
+      "Target": "/run/secrets/token",
+      "ReadOnly": true,
+      "BindOptions": {}
+     },
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/app.conf",
+      "Target": "/etc/app.conf",
+      "ReadOnly": true
+     }
+    ],
+    "MaskedPaths": [
+     "/proc/asound",
+     "/proc/acpi",
+     "/proc/interrupts",
+     "/proc/kcore",
+     "/proc/keys",
+     "/proc/latency_stats",
+     "/proc/timer_list",
+     "/proc/timer_stats",
+     "/proc/sched_debug",
+     "/proc/scsi",
+     "/sys/firmware",
+     "/sys/devices/virtual/powercap",
+     "/sys/devices/system/cpu/cpu0/thermal_throttle",
+     "/sys/devices/system/cpu/cpu1/thermal_throttle",
+     "/sys/devices/system/cpu/cpu2/thermal_throttle",
+     "/sys/devices/system/cpu/cpu3/thermal_throttle"
+    ],
+    "ReadonlyPaths": [
+     "/proc/bus",
+     "/proc/fs",
+     "/proc/irq",
+     "/proc/sys",
+     "/proc/sysrq-trigger"
+    ]
+   },
+   "GraphDriver": {
+    "Data": {
+     "ID": "427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08",
+     "LowerDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f-init/diff:/var/lib/docker/overlay2/da6e2b9978f4c811264f135c4906a11c756fd7662c3f43f13603504cf12abdd5/diff",
+     "MergedDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f/merged",
+     "UpperDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f/diff",
+     "WorkDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f/work"
+    },
+    "Name": "overlay2"
+   },
+   "Mounts": [
+    {
+     "Type": "volume",
+     "Name": "orc-recorded_data",
+     "Source": "/var/lib/docker/volumes/orc-recorded_data/_data",
+     "Destination": "/data",
+     "Driver": "local",
+     "Mode": "rw",
+     "RW": true,
+     "Propagation": ""
+    },
+    {
+     "Type": "bind",
+     "Source": "/orc-recorded/bind.txt",
+     "Destination": "/etc/bind.txt",
+     "Mode": "ro",
+     "RW": false,
+     "Propagation": "rprivate"
+    },
+    {
+     "Type": "tmpfs",
+     "Source": "",
+     "Destination": "/scratch",
+     "Mode": "",
+     "RW": true,
+     "Propagation": ""
+    },
+    {
+     "Type": "bind",
+     "Source": "/orc-recorded/token.txt",
+     "Destination": "/run/secrets/token",
+     "Mode": "",
+     "RW": false,
+     "Propagation": "rprivate"
+    },
+    {
+     "Type": "bind",
+     "Source": "/orc-recorded/app.conf",
+     "Destination": "/etc/app.conf",
+     "Mode": "",
+     "RW": false,
+     "Propagation": "rprivate"
+    }
+   ],
+   "Config": {
+    "Hostname": "427b0d565901",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": false,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    ],
+    "Cmd": [
+     "echo out; echo err >&2; exec sleep infinity"
+    ],
+    "Image": "busybox:1.37",
+    "Volumes": null,
+    "WorkingDir": "",
+    "Entrypoint": [
+     "sh",
+     "-c"
+    ],
+    "OnBuild": null,
+    "Labels": {
+     "com.docker.compose.config-hash": "ae1955f6d30ba4a0b3867eba0dbfd3e1e483208f33e839eea93a76b13496ec66",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "db",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "StopSignal": "SIGKILL"
+   },
+   "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "414611abc9aca81054d6c03a3037189dfb522e34b2115ebeb89a40d530b1af72",
+    "SandboxKey": "/var/run/docker/netns/414611abc9ac",
+    "Ports": {},
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+     "orc-recorded_back": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-db-1",
+       "db"
+      ],
+      "MacAddress": "1e:2f:60:a7:2a:0b",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+      "EndpointID": "649a80cb015f654f9a7cedaeb95bcadbbed579176679312b590d0d6b11d9c37c",
+      "Gateway": "172.20.0.1",
+      "IPAddress": "172.20.0.3",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-db-1",
+       "db",
+       "427b0d565901"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/logs?stderr=1&stdout=1&tail=10&timestamps=1",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/vnd.docker.multiplexed-stream"
+  },
+  "raw": "\"\\x01\\x00\\x00\\x00\\x00\\x00\\x00#2026-12-26T09:48:05.524002073Z out\\n\\x02\\x00\\x00\\x00\\x00\\x00\\x00#2026-12-26T09:48:05.524739348Z err\\n\""
+ },
+ {
+  "request": "GET /containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/logs?stderr=1&stdout=1&tail=200&timestamps=1",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/vnd.docker.multiplexed-stream"
+  },
+  "raw": "\"\\x01\\x00\\x00\\x00\\x00\\x00\\x00#2026-12-26T09:48:05.524002073Z out\\n\\x02\\x00\\x00\\x00\\x00\\x00\\x00#2026-12-26T09:48:05.524739348Z err\\n\""
+ },
+ {
+  "request": "GET /containers/5e5652cb4767bdd8a886f0f78c36aca3b881a2621970332fd1f369820faac241/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "5e5652cb4767bdd8a886f0f78c36aca3b881a2621970332fd1f369820faac241",
+   "Created": "2026-12-26T09:48:06.01214346Z",
+   "Path": "true",
+   "Args": [],
+   "State": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-26T09:48:06.056220108Z",
+    "FinishedAt": "2026-12-26T09:48:06.183087546Z"
+   },
+   "Image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+   "ResolvConfPath": "/var/lib/docker/containers/5e5652cb4767bdd8a886f0f78c36aca3b881a2621970332fd1f369820faac241/resolv.conf",
+   "HostnamePath": "/var/lib/docker/containers/5e5652cb4767bdd8a886f0f78c36aca3b881a2621970332fd1f369820faac241/hostname",
+   "HostsPath": "/var/lib/docker/containers/5e5652cb4767bdd8a886f0f78c36aca3b881a2621970332fd1f369820faac241/hosts",
+   "LogPath": "/var/lib/docker/containers/5e5652cb4767bdd8a886f0f78c36aca3b881a2621970332fd1f369820faac241/5e5652cb4767bdd8a886f0f78c36aca3b881a2621970332fd1f369820faac241-json.log",
+   "Name": "/orc-recorded-oneoff",
+   "RestartCount": 0,
+   "Driver": "overlay2",
+   "Platform": "linux",
+   "MountLabel": "",
+   "ProcessLabel": "",
+   "AppArmorProfile": "",
+   "ExecIDs": null,
+   "HostConfig": {
+    "Binds": null,
+    "ContainerIDFile": "",
+    "LogConfig": {
+     "Type": "json-file",
+     "Config": {}
+    },
+    "NetworkMode": "orc-recorded_default",
+    "PortBindings": {},
+    "RestartPolicy": {
+     "Name": "no",
+     "MaximumRetryCount": 0
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+     0,
+     0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "private",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 200,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "MaskedPaths": [
+     "/proc/asound",
+     "/proc/acpi",
+     "/proc/interrupts",
+     "/proc/kcore",
+     "/proc/keys",
+     "/proc/latency_stats",
+     "/proc/timer_list",
+     "/proc/timer_stats",
+     "/proc/sched_debug",
+     "/proc/scsi",
+     "/sys/firmware",
+     "/sys/devices/virtual/powercap",
+     "/sys/devices/system/cpu/cpu0/thermal_throttle",
+     "/sys/devices/system/cpu/cpu1/thermal_throttle",
+     "/sys/devices/system/cpu/cpu2/thermal_throttle",
+     "/sys/devices/system/cpu/cpu3/thermal_throttle"
+    ],
+    "ReadonlyPaths": [
+     "/proc/bus",
+     "/proc/fs",
+     "/proc/irq",
+     "/proc/sys",
+     "/proc/sysrq-trigger"
+    ],
+    "Init": true
+   },
+   "GraphDriver": {
+    "Data": {
+     "ID": "5e5652cb4767bdd8a886f0f78c36aca3b881a2621970332fd1f369820faac241",
+     "LowerDir": "/var/lib/docker/overlay2/472cbe95d2923e2743474878e39f4ab4fd6b73d0b9fcedeb4f5c9c0951be5ccb-init/diff:/var/lib/docker/overlay2/da6e2b9978f4c811264f135c4906a11c756fd7662c3f43f13603504cf12abdd5/diff",
+     "MergedDir": "/var/lib/docker/overlay2/472cbe95d2923e2743474878e39f4ab4fd6b73d0b9fcedeb4f5c9c0951be5ccb/merged",
+     "UpperDir": "/var/lib/docker/overlay2/472cbe95d2923e2743474878e39f4ab4fd6b73d0b9fcedeb4f5c9c0951be5ccb/diff",
+     "WorkDir": "/var/lib/docker/overlay2/472cbe95d2923e2743474878e39f4ab4fd6b73d0b9fcedeb4f5c9c0951be5ccb/work"
+    },
+    "Name": "overlay2"
+   },
+   "Mounts": [],
+   "Config": {
+    "Hostname": "5e5652cb4767",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": true,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "Tty": false,
+    "OpenStdin": true,
+    "StdinOnce": true,
+    "Env": [
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    ],
+    "Cmd": [
+     "true"
+    ],
+    "Image": "busybox:1.37",
+    "Volumes": null,
+    "WorkingDir": "",
+    "Entrypoint": null,
+    "OnBuild": null,
+    "Labels": {
+     "com.docker.compose.config-hash": "ec4efe731f0381c9df8295e326394a5b69de766dc91ad1a9764a4ad9c89a7867",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "True",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "workers",
+     "com.docker.compose.slug": "7b0d2ebe80bfd442726f635dc497d39533d1090c64e18be974281d87cdd2aa74",
+     "com.docker.compose.version": "2.40.3"
+    }
+   },
+   "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "",
+    "SandboxKey": "",
+    "Ports": {},
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+     "orc-recorded_default": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-oneoff"
+      ],
+      "MacAddress": "",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+      "EndpointID": "",
+      "Gateway": "",
+      "IPAddress": "",
+      "IPPrefixLen": 0,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-oneoff",
+       "5e5652cb4767"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /containers/9efc7f1faec3/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99",
+   "Created": "2026-12-26T09:48:04.820269868Z",
+   "Path": "sleep",
+   "Args": [
+    "infinity"
+   ],
+   "State": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 137,
+    "Error": "",
+    "StartedAt": "2026-12-26T09:48:05.02210893Z",
+    "FinishedAt": "2026-12-26T09:48:05.666823614Z"
+   },
+   "Image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+   "ResolvConfPath": "/var/lib/docker/containers/9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99/resolv.conf",
+   "HostnamePath": "/var/lib/docker/containers/9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99/hostname",
+   "HostsPath": "/var/lib/docker/containers/9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99/hosts",
+   "LogPath": "/var/lib/docker/containers/9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99/9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99-json.log",
+   "Name": "/orc-recorded-job-1",
+   "RestartCount": 0,
+   "Driver": "overlay2",
+   "Platform": "linux",
+   "MountLabel": "",
+   "ProcessLabel": "",
+   "AppArmorProfile": "",
+   "ExecIDs": null,
+   "HostConfig": {
+    "Binds": null,
+    "ContainerIDFile": "",
+    "LogConfig": {
+     "Type": "json-file",
+     "Config": {}
+    },
+    "NetworkMode": "orc-recorded_default",
+    "PortBindings": {
+     "80/tcp": [
+      {
+       "HostIp": "127.0.0.1",
+       "HostPort": "20004"
+      }
+     ]
+    },
+    "RestartPolicy": {
+     "Name": "no",
+     "MaximumRetryCount": 0
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+     0,
+     0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "private",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 200,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "MaskedPaths": [
+     "/proc/asound",
+     "/proc/acpi",
+     "/proc/interrupts",
+     "/proc/kcore",
+     "/proc/keys",
+     "/proc/latency_stats",
+     "/proc/timer_list",
+     "/proc/timer_stats",
+     "/proc/sched_debug",
+     "/proc/scsi",
+     "/sys/firmware",
+     "/sys/devices/virtual/powercap",
+     "/sys/devices/system/cpu/cpu0/thermal_throttle",
+     "/sys/devices/system/cpu/cpu1/thermal_throttle",
+     "/sys/devices/system/cpu/cpu2/thermal_throttle",
+     "/sys/devices/system/cpu/cpu3/thermal_throttle"
+    ],
+    "ReadonlyPaths": [
+     "/proc/bus",
+     "/proc/fs",
+     "/proc/irq",
+     "/proc/sys",
+     "/proc/sysrq-trigger"
+    ]
+   },
+   "GraphDriver": {
+    "Data": {
+     "ID": "9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99",
+     "LowerDir": "/var/lib/docker/overlay2/f22346ca5e139d6dc635d71eccd374548b152b3e3946bd97939a8c2f9a5f845a-init/diff:/var/lib/docker/overlay2/da6e2b9978f4c811264f135c4906a11c756fd7662c3f43f13603504cf12abdd5/diff",
+     "MergedDir": "/var/lib/docker/overlay2/f22346ca5e139d6dc635d71eccd374548b152b3e3946bd97939a8c2f9a5f845a/merged",
+     "UpperDir": "/var/lib/docker/overlay2/f22346ca5e139d6dc635d71eccd374548b152b3e3946bd97939a8c2f9a5f845a/diff",
+     "WorkDir": "/var/lib/docker/overlay2/f22346ca5e139d6dc635d71eccd374548b152b3e3946bd97939a8c2f9a5f845a/work"
+    },
+    "Name": "overlay2"
+   },
+   "Mounts": [],
+   "Config": {
+    "Hostname": "9efc7f1faec3",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": false,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "ExposedPorts": {
+     "80/tcp": {}
+    },
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    ],
+    "Cmd": [
+     "sleep",
+     "infinity"
+    ],
+    "Image": "busybox:1.37",
+    "Volumes": null,
+    "WorkingDir": "",
+    "Entrypoint": null,
+    "OnBuild": null,
+    "Labels": {
+     "com.docker.compose.config-hash": "e832afe71738d6224da714c18b52f3ed9bb63037f82432ec7e66d36a3f46c9ca",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "job",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "StopSignal": "SIGKILL"
+   },
+   "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "",
+    "SandboxKey": "",
+    "Ports": {},
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+     "orc-recorded_default": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-job-1",
+       "job"
+      ],
+      "MacAddress": "",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+      "EndpointID": "",
+      "Gateway": "",
+      "IPAddress": "",
+      "IPPrefixLen": 0,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-job-1",
+       "job",
+       "9efc7f1faec3"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /containers/9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99",
+   "Created": "2026-12-26T09:48:04.820269868Z",
+   "Path": "sleep",
+   "Args": [
+    "infinity"
+   ],
+   "State": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 137,
+    "Error": "",
+    "StartedAt": "2026-12-26T09:48:05.02210893Z",
+    "FinishedAt": "2026-12-26T09:48:05.666823614Z"
+   },
+   "Image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+   "ResolvConfPath": "/var/lib/docker/containers/9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99/resolv.conf",
+   "HostnamePath": "/var/lib/docker/containers/9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99/hostname",
+   "HostsPath": "/var/lib/docker/containers/9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99/hosts",
+   "LogPath": "/var/lib/docker/containers/9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99/9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99-json.log",
+   "Name": "/orc-recorded-job-1",
+   "RestartCount": 0,
+   "Driver": "overlay2",
+   "Platform": "linux",
+   "MountLabel": "",
+   "ProcessLabel": "",
+   "AppArmorProfile": "",
+   "ExecIDs": null,
+   "HostConfig": {
+    "Binds": null,
+    "ContainerIDFile": "",
+    "LogConfig": {
+     "Type": "json-file",
+     "Config": {}
+    },
+    "NetworkMode": "orc-recorded_default",
+    "PortBindings": {
+     "80/tcp": [
+      {
+       "HostIp": "127.0.0.1",
+       "HostPort": "20004"
+      }
+     ]
+    },
+    "RestartPolicy": {
+     "Name": "no",
+     "MaximumRetryCount": 0
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+     0,
+     0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "private",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 200,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "MaskedPaths": [
+     "/proc/asound",
+     "/proc/acpi",
+     "/proc/interrupts",
+     "/proc/kcore",
+     "/proc/keys",
+     "/proc/latency_stats",
+     "/proc/timer_list",
+     "/proc/timer_stats",
+     "/proc/sched_debug",
+     "/proc/scsi",
+     "/sys/firmware",
+     "/sys/devices/virtual/powercap",
+     "/sys/devices/system/cpu/cpu0/thermal_throttle",
+     "/sys/devices/system/cpu/cpu1/thermal_throttle",
+     "/sys/devices/system/cpu/cpu2/thermal_throttle",
+     "/sys/devices/system/cpu/cpu3/thermal_throttle"
+    ],
+    "ReadonlyPaths": [
+     "/proc/bus",
+     "/proc/fs",
+     "/proc/irq",
+     "/proc/sys",
+     "/proc/sysrq-trigger"
+    ]
+   },
+   "GraphDriver": {
+    "Data": {
+     "ID": "9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99",
+     "LowerDir": "/var/lib/docker/overlay2/f22346ca5e139d6dc635d71eccd374548b152b3e3946bd97939a8c2f9a5f845a-init/diff:/var/lib/docker/overlay2/da6e2b9978f4c811264f135c4906a11c756fd7662c3f43f13603504cf12abdd5/diff",
+     "MergedDir": "/var/lib/docker/overlay2/f22346ca5e139d6dc635d71eccd374548b152b3e3946bd97939a8c2f9a5f845a/merged",
+     "UpperDir": "/var/lib/docker/overlay2/f22346ca5e139d6dc635d71eccd374548b152b3e3946bd97939a8c2f9a5f845a/diff",
+     "WorkDir": "/var/lib/docker/overlay2/f22346ca5e139d6dc635d71eccd374548b152b3e3946bd97939a8c2f9a5f845a/work"
+    },
+    "Name": "overlay2"
+   },
+   "Mounts": [],
+   "Config": {
+    "Hostname": "9efc7f1faec3",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": false,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "ExposedPorts": {
+     "80/tcp": {}
+    },
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    ],
+    "Cmd": [
+     "sleep",
+     "infinity"
+    ],
+    "Image": "busybox:1.37",
+    "Volumes": null,
+    "WorkingDir": "",
+    "Entrypoint": null,
+    "OnBuild": null,
+    "Labels": {
+     "com.docker.compose.config-hash": "e832afe71738d6224da714c18b52f3ed9bb63037f82432ec7e66d36a3f46c9ca",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "job",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "StopSignal": "SIGKILL"
+   },
+   "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "",
+    "SandboxKey": "",
+    "Ports": {},
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+     "orc-recorded_default": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-job-1",
+       "job"
+      ],
+      "MacAddress": "",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+      "EndpointID": "",
+      "Gateway": "",
+      "IPAddress": "",
+      "IPPrefixLen": 0,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-job-1",
+       "job",
+       "9efc7f1faec3"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /containers/de56794d90dadbf83239ce9a5d0ed351cad819d0edcab2a754f3d9c5027c232a/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "de56794d90dadbf83239ce9a5d0ed351cad819d0edcab2a754f3d9c5027c232a",
+   "Created": "2026-12-26T09:48:04.820258875Z",
+   "Path": "sleep",
+   "Args": [
+    "infinity"
+   ],
+   "State": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 922,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-26T09:48:05.396064473Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+   },
+   "Image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+   "ResolvConfPath": "/var/lib/docker/containers/de56794d90dadbf83239ce9a5d0ed351cad819d0edcab2a754f3d9c5027c232a/resolv.conf",
+   "HostnamePath": "/var/lib/docker/containers/de56794d90dadbf83239ce9a5d0ed351cad819d0edcab2a754f3d9c5027c232a/hostname",
+   "HostsPath": "/var/lib/docker/containers/de56794d90dadbf83239ce9a5d0ed351cad819d0edcab2a754f3d9c5027c232a/hosts",
+   "LogPath": "/var/lib/docker/containers/de56794d90dadbf83239ce9a5d0ed351cad819d0edcab2a754f3d9c5027c232a/de56794d90dadbf83239ce9a5d0ed351cad819d0edcab2a754f3d9c5027c232a-json.log",
+   "Name": "/orc-recorded-workers-2",
+   "RestartCount": 0,
+   "Driver": "overlay2",
+   "Platform": "linux",
+   "MountLabel": "",
+   "ProcessLabel": "",
+   "AppArmorProfile": "",
+   "ExecIDs": null,
+   "HostConfig": {
+    "Binds": null,
+    "ContainerIDFile": "",
+    "LogConfig": {
+     "Type": "json-file",
+     "Config": {}
+    },
+    "NetworkMode": "orc-recorded_default",
+    "PortBindings": {},
+    "RestartPolicy": {
+     "Name": "no",
+     "MaximumRetryCount": 0
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+     0,
+     0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "private",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 200,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "MaskedPaths": [
+     "/proc/asound",
+     "/proc/acpi",
+     "/proc/interrupts",
+     "/proc/kcore",
+     "/proc/keys",
+     "/proc/latency_stats",
+     "/proc/timer_list",
+     "/proc/timer_stats",
+     "/proc/sched_debug",
+     "/proc/scsi",
+     "/sys/firmware",
+     "/sys/devices/virtual/powercap",
+     "/sys/devices/system/cpu/cpu0/thermal_throttle",
+     "/sys/devices/system/cpu/cpu1/thermal_throttle",
+     "/sys/devices/system/cpu/cpu2/thermal_throttle",
+     "/sys/devices/system/cpu/cpu3/thermal_throttle"
+    ],
+    "ReadonlyPaths": [
+     "/proc/bus",
+     "/proc/fs",
+     "/proc/irq",
+     "/proc/sys",
+     "/proc/sysrq-trigger"
+    ],
+    "Init": true
+   },
+   "GraphDriver": {
+    "Data": {
+     "ID": "de56794d90dadbf83239ce9a5d0ed351cad819d0edcab2a754f3d9c5027c232a",
+     "LowerDir": "/var/lib/docker/overlay2/4cae4c70c45d0db16bac9f891fc635f55240a1f5d2ddb9a001fbe0d2a93f93d8-init/diff:/var/lib/docker/overlay2/da6e2b9978f4c811264f135c4906a11c756fd7662c3f43f13603504cf12abdd5/diff",
+     "MergedDir": "/var/lib/docker/overlay2/4cae4c70c45d0db16bac9f891fc635f55240a1f5d2ddb9a001fbe0d2a93f93d8/merged",
+     "UpperDir": "/var/lib/docker/overlay2/4cae4c70c45d0db16bac9f891fc635f55240a1f5d2ddb9a001fbe0d2a93f93d8/diff",
+     "WorkDir": "/var/lib/docker/overlay2/4cae4c70c45d0db16bac9f891fc635f55240a1f5d2ddb9a001fbe0d2a93f93d8/work"
+    },
+    "Name": "overlay2"
+   },
+   "Mounts": [],
+   "Config": {
+    "Hostname": "de56794d90da",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": false,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    ],
+    "Cmd": [
+     "sleep",
+     "infinity"
+    ],
+    "Image": "busybox:1.37",
+    "Volumes": null,
+    "WorkingDir": "",
+    "Entrypoint": null,
+    "OnBuild": null,
+    "Labels": {
+     "com.docker.compose.config-hash": "d193240b396fd479cd33af05e0373b00aa81fa64689a3e16a344db82084a58f7",
+     "com.docker.compose.container-number": "2",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "workers",
+     "com.docker.compose.version": "2.40.3"
+    }
+   },
+   "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "a0f9d19e29cf364c7380a9c6615d13ead63322d881fdf5247619f2d8645917e1",
+    "SandboxKey": "/var/run/docker/netns/a0f9d19e29cf",
+    "Ports": {},
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+     "orc-recorded_default": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-workers-2",
+       "workers"
+      ],
+      "MacAddress": "0a:d2:31:93:45:69",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+      "EndpointID": "04c403a8ea5360c41feeef453854c0dbdf8fbcf35b71f992755d756d126956f4",
+      "Gateway": "172.19.0.1",
+      "IPAddress": "172.19.0.4",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-workers-2",
+       "workers",
+       "de56794d90da"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /containers/e01c217de498e087a8c73e406f8fea0355c53e76d954a33858a0de31a4279816/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "e01c217de498e087a8c73e406f8fea0355c53e76d954a33858a0de31a4279816",
+   "Created": "2026-12-26T09:48:04.820266424Z",
+   "Path": "sleep",
+   "Args": [
+    "infinity"
+   ],
+   "State": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 749,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-26T09:48:05.016206613Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+   },
+   "Image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+   "ResolvConfPath": "/var/lib/docker/containers/e01c217de498e087a8c73e406f8fea0355c53e76d954a33858a0de31a4279816/resolv.conf",
+   "HostnamePath": "/var/lib/docker/containers/e01c217de498e087a8c73e406f8fea0355c53e76d954a33858a0de31a4279816/hostname",
+   "HostsPath": "/var/lib/docker/containers/e01c217de498e087a8c73e406f8fea0355c53e76d954a33858a0de31a4279816/hosts",
+   "LogPath": "/var/lib/docker/containers/e01c217de498e087a8c73e406f8fea0355c53e76d954a33858a0de31a4279816/e01c217de498e087a8c73e406f8fea0355c53e76d954a33858a0de31a4279816-json.log",
+   "Name": "/orc-recorded-workers-1",
+   "RestartCount": 0,
+   "Driver": "overlay2",
+   "Platform": "linux",
+   "MountLabel": "",
+   "ProcessLabel": "",
+   "AppArmorProfile": "",
+   "ExecIDs": null,
+   "HostConfig": {
+    "Binds": null,
+    "ContainerIDFile": "",
+    "LogConfig": {
+     "Type": "json-file",
+     "Config": {}
+    },
+    "NetworkMode": "orc-recorded_default",
+    "PortBindings": {},
+    "RestartPolicy": {
+     "Name": "no",
+     "MaximumRetryCount": 0
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+     0,
+     0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "private",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 200,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "MaskedPaths": [
+     "/proc/asound",
+     "/proc/acpi",
+     "/proc/interrupts",
+     "/proc/kcore",
+     "/proc/keys",
+     "/proc/latency_stats",
+     "/proc/timer_list",
+     "/proc/timer_stats",
+     "/proc/sched_debug",
+     "/proc/scsi",
+     "/sys/firmware",
+     "/sys/devices/virtual/powercap",
+     "/sys/devices/system/cpu/cpu0/thermal_throttle",
+     "/sys/devices/system/cpu/cpu1/thermal_throttle",
+     "/sys/devices/system/cpu/cpu2/thermal_throttle",
+     "/sys/devices/system/cpu/cpu3/thermal_throttle"
+    ],
+    "ReadonlyPaths": [
+     "/proc/bus",
+     "/proc/fs",
+     "/proc/irq",
+     "/proc/sys",
+     "/proc/sysrq-trigger"
+    ],
+    "Init": true
+   },
+   "GraphDriver": {
+    "Data": {
+     "ID": "e01c217de498e087a8c73e406f8fea0355c53e76d954a33858a0de31a4279816",
+     "LowerDir": "/var/lib/docker/overlay2/b3e22699d287bf5ec931a121ccf124b51a3ea2e12cd66b0bc4b54fb2fb3bae70-init/diff:/var/lib/docker/overlay2/da6e2b9978f4c811264f135c4906a11c756fd7662c3f43f13603504cf12abdd5/diff",
+     "MergedDir": "/var/lib/docker/overlay2/b3e22699d287bf5ec931a121ccf124b51a3ea2e12cd66b0bc4b54fb2fb3bae70/merged",
+     "UpperDir": "/var/lib/docker/overlay2/b3e22699d287bf5ec931a121ccf124b51a3ea2e12cd66b0bc4b54fb2fb3bae70/diff",
+     "WorkDir": "/var/lib/docker/overlay2/b3e22699d287bf5ec931a121ccf124b51a3ea2e12cd66b0bc4b54fb2fb3bae70/work"
+    },
+    "Name": "overlay2"
+   },
+   "Mounts": [],
+   "Config": {
+    "Hostname": "e01c217de498",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": false,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    ],
+    "Cmd": [
+     "sleep",
+     "infinity"
+    ],
+    "Image": "busybox:1.37",
+    "Volumes": null,
+    "WorkingDir": "",
+    "Entrypoint": null,
+    "OnBuild": null,
+    "Labels": {
+     "com.docker.compose.config-hash": "d193240b396fd479cd33af05e0373b00aa81fa64689a3e16a344db82084a58f7",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "workers",
+     "com.docker.compose.version": "2.40.3"
+    }
+   },
+   "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "2bae4a9936f64f9d598cc8c8a52184678aef944c674a2e2b562424b5c1a0b8d2",
+    "SandboxKey": "/var/run/docker/netns/2bae4a9936f6",
+    "Ports": {},
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+     "orc-recorded_default": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-workers-1",
+       "workers"
+      ],
+      "MacAddress": "f6:6d:cc:3c:b5:c5",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+      "EndpointID": "8d54a8ce6016270d886eb00c7915971c2daa4b3521d6125f46cc0133b5331bd1",
+      "Gateway": "172.19.0.1",
+      "IPAddress": "172.19.0.2",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-workers-1",
+       "workers",
+       "e01c217de498"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /containers/json?all=1",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": [
+   {
+    "Id": "5e5652cb4767bdd8a886f0f78c36aca3b881a2621970332fd1f369820faac241",
+    "Names": [
+     "/orc-recorded-oneoff"
+    ],
+    "Image": "busybox:1.37",
+    "ImageID": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+    "Command": "true",
+    "Created": 1798278486,
+    "Ports": [],
+    "Labels": {
+     "com.docker.compose.config-hash": "ec4efe731f0381c9df8295e326394a5b69de766dc91ad1a9764a4ad9c89a7867",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "True",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "workers",
+     "com.docker.compose.slug": "7b0d2ebe80bfd442726f635dc497d39533d1090c64e18be974281d87cdd2aa74",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "State": "exited",
+    "Status": "Exited (0) Less than a second ago",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_default"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_default": {
+       "IPAMConfig": null,
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+       "EndpointID": "",
+       "Gateway": "",
+       "IPAddress": "",
+       "IPPrefixLen": 0,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": []
+   },
+   {
+    "Id": "16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8",
+    "Names": [
+     "/orc-recorded-web-1"
+    ],
+    "Image": "nginx:1.27-alpine",
+    "ImageID": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+    "Command": "/docker-entrypoint.sh nginx -g 'daemon off;'",
+    "Created": 1798278484,
+    "Ports": [
+     {
+      "IP": "127.0.0.1",
+      "PrivatePort": 80,
+      "PublicPort": 20000,
+      "Type": "tcp"
+     },
+     {
+      "IP": "0.0.0.0",
+      "PrivatePort": 81,
+      "PublicPort": 20001,
+      "Type": "tcp"
+     },
+     {
+      "IP": "::",
+      "PrivatePort": 81,
+      "PublicPort": 20001,
+      "Type": "tcp"
+     },
+     {
+      "IP": "0.0.0.0",
+      "PrivatePort": 82,
+      "PublicPort": 20002,
+      "Type": "tcp"
+     },
+     {
+      "IP": "::",
+      "PrivatePort": 82,
+      "PublicPort": 20002,
+      "Type": "tcp"
+     },
+     {
+      "IP": "0.0.0.0",
+      "PrivatePort": 83,
+      "PublicPort": 20003,
+      "Type": "udp"
+     },
+     {
+      "IP": "::",
+      "PrivatePort": 83,
+      "PublicPort": 20003,
+      "Type": "udp"
+     }
+    ],
+    "Labels": {
+     "com.docker.compose.config-hash": "103648949faddb0d309e912db2ccd703c34701bd90cbd536c6578f38a47e963f",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "web",
+     "com.docker.compose.version": "2.40.3",
+     "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>",
+     "orc.empty": "",
+     "orc.recorded": "yes"
+    },
+    "State": "running",
+    "Status": "Up 1 second (healthy)",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_back"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_back": {
+       "IPAMConfig": {},
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "02:5f:f1:c7:7c:27",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+       "EndpointID": "2f54a6970f666ba0d0f7e7a3a95b149d863f02552193ad590dafb8b5f0f96e07",
+       "Gateway": "172.20.0.1",
+       "IPAddress": "172.20.0.2",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      },
+      "orc-recorded_front": {
+       "IPAMConfig": {},
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "12:52:a2:81:a9:e6",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "2b76e8d6004f25773cf3ac28dbb828f6e07640d4fb08f0aa2d0732828b789624",
+       "EndpointID": "66f3a2830fb411e569be281e236456a7af3c9e701243acb08fdecaba205e8ad3",
+       "Gateway": "172.21.0.1",
+       "IPAddress": "172.21.0.2",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": []
+   },
+   {
+    "Id": "427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08",
+    "Names": [
+     "/orc-recorded-db-1"
+    ],
+    "Image": "busybox:1.37",
+    "ImageID": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+    "Command": "sh -c 'echo out; echo err >&2; exec sleep infinity'",
+    "Created": 1798278484,
+    "Ports": [],
+    "Labels": {
+     "com.docker.compose.config-hash": "ae1955f6d30ba4a0b3867eba0dbfd3e1e483208f33e839eea93a76b13496ec66",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "db",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "State": "running",
+    "Status": "Up 1 second",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_back"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_back": {
+       "IPAMConfig": null,
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "1e:2f:60:a7:2a:0b",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+       "EndpointID": "649a80cb015f654f9a7cedaeb95bcadbbed579176679312b590d0d6b11d9c37c",
+       "Gateway": "172.20.0.1",
+       "IPAddress": "172.20.0.3",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": [
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/bind.txt",
+      "Destination": "/etc/bind.txt",
+      "Mode": "ro",
+      "RW": false,
+      "Propagation": "rprivate"
+     },
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/token.txt",
+      "Destination": "/run/secrets/token",
+      "Mode": "",
+      "RW": false,
+      "Propagation": "rprivate"
+     },
+     {
+      "Type": "tmpfs",
+      "Source": "",
+      "Destination": "/scratch",
+      "Mode": "",
+      "RW": true,
+      "Propagation": ""
+     },
+     {
+      "Type": "volume",
+      "Name": "orc-recorded_data",
+      "Source": "/var/lib/docker/volumes/orc-recorded_data/_data",
+      "Destination": "/data",
+      "Driver": "local",
+      "Mode": "rw",
+      "RW": true,
+      "Propagation": ""
+     },
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/app.conf",
+      "Destination": "/etc/app.conf",
+      "Mode": "",
+      "RW": false,
+      "Propagation": "rprivate"
+     }
+    ]
+   },
+   {
+    "Id": "9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99",
+    "Names": [
+     "/orc-recorded-job-1"
+    ],
+    "Image": "busybox:1.37",
+    "ImageID": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+    "Command": "sleep infinity",
+    "Created": 1798278484,
+    "Ports": [],
+    "Labels": {
+     "com.docker.compose.config-hash": "e832afe71738d6224da714c18b52f3ed9bb63037f82432ec7e66d36a3f46c9ca",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "job",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "State": "exited",
+    "Status": "Exited (137) 1 second ago",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_default"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_default": {
+       "IPAMConfig": null,
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+       "EndpointID": "",
+       "Gateway": "",
+       "IPAddress": "",
+       "IPPrefixLen": 0,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": []
+   },
+   {
+    "Id": "e01c217de498e087a8c73e406f8fea0355c53e76d954a33858a0de31a4279816",
+    "Names": [
+     "/orc-recorded-workers-1"
+    ],
+    "Image": "busybox:1.37",
+    "ImageID": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+    "Command": "sleep infinity",
+    "Created": 1798278484,
+    "Ports": [],
+    "Labels": {
+     "com.docker.compose.config-hash": "d193240b396fd479cd33af05e0373b00aa81fa64689a3e16a344db82084a58f7",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "workers",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "State": "running",
+    "Status": "Up 1 second",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_default"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_default": {
+       "IPAMConfig": null,
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "f6:6d:cc:3c:b5:c5",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+       "EndpointID": "8d54a8ce6016270d886eb00c7915971c2daa4b3521d6125f46cc0133b5331bd1",
+       "Gateway": "172.19.0.1",
+       "IPAddress": "172.19.0.2",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": []
+   },
+   {
+    "Id": "de56794d90dadbf83239ce9a5d0ed351cad819d0edcab2a754f3d9c5027c232a",
+    "Names": [
+     "/orc-recorded-workers-2"
+    ],
+    "Image": "busybox:1.37",
+    "ImageID": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+    "Command": "sleep infinity",
+    "Created": 1798278484,
+    "Ports": [],
+    "Labels": {
+     "com.docker.compose.config-hash": "d193240b396fd479cd33af05e0373b00aa81fa64689a3e16a344db82084a58f7",
+     "com.docker.compose.container-number": "2",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "workers",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "State": "running",
+    "Status": "Up 1 second",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_default"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_default": {
+       "IPAMConfig": null,
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "0a:d2:31:93:45:69",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+       "EndpointID": "04c403a8ea5360c41feeef453854c0dbdf8fbcf35b71f992755d756d126956f4",
+       "Gateway": "172.19.0.1",
+       "IPAddress": "172.19.0.4",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": []
+   }
+  ]
+ },
+ {
+  "request": "GET /containers/json?all=1&filters={\"label\":{\"com.docker.compose.project=orc-recorded\":true}}",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": [
+   {
+    "Id": "5e5652cb4767bdd8a886f0f78c36aca3b881a2621970332fd1f369820faac241",
+    "Names": [
+     "/orc-recorded-oneoff"
+    ],
+    "Image": "busybox:1.37",
+    "ImageID": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+    "Command": "true",
+    "Created": 1798278486,
+    "Ports": [],
+    "Labels": {
+     "com.docker.compose.config-hash": "ec4efe731f0381c9df8295e326394a5b69de766dc91ad1a9764a4ad9c89a7867",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "True",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "workers",
+     "com.docker.compose.slug": "7b0d2ebe80bfd442726f635dc497d39533d1090c64e18be974281d87cdd2aa74",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "State": "exited",
+    "Status": "Exited (0) Less than a second ago",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_default"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_default": {
+       "IPAMConfig": null,
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+       "EndpointID": "",
+       "Gateway": "",
+       "IPAddress": "",
+       "IPPrefixLen": 0,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": []
+   },
+   {
+    "Id": "16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8",
+    "Names": [
+     "/orc-recorded-web-1"
+    ],
+    "Image": "nginx:1.27-alpine",
+    "ImageID": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+    "Command": "/docker-entrypoint.sh nginx -g 'daemon off;'",
+    "Created": 1798278484,
+    "Ports": [
+     {
+      "IP": "0.0.0.0",
+      "PrivatePort": 83,
+      "PublicPort": 20003,
+      "Type": "udp"
+     },
+     {
+      "IP": "::",
+      "PrivatePort": 83,
+      "PublicPort": 20003,
+      "Type": "udp"
+     },
+     {
+      "IP": "127.0.0.1",
+      "PrivatePort": 80,
+      "PublicPort": 20000,
+      "Type": "tcp"
+     },
+     {
+      "IP": "0.0.0.0",
+      "PrivatePort": 81,
+      "PublicPort": 20001,
+      "Type": "tcp"
+     },
+     {
+      "IP": "::",
+      "PrivatePort": 81,
+      "PublicPort": 20001,
+      "Type": "tcp"
+     },
+     {
+      "IP": "0.0.0.0",
+      "PrivatePort": 82,
+      "PublicPort": 20002,
+      "Type": "tcp"
+     },
+     {
+      "IP": "::",
+      "PrivatePort": 82,
+      "PublicPort": 20002,
+      "Type": "tcp"
+     }
+    ],
+    "Labels": {
+     "com.docker.compose.config-hash": "103648949faddb0d309e912db2ccd703c34701bd90cbd536c6578f38a47e963f",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "web",
+     "com.docker.compose.version": "2.40.3",
+     "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>",
+     "orc.empty": "",
+     "orc.recorded": "yes"
+    },
+    "State": "running",
+    "Status": "Up 1 second (healthy)",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_back"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_back": {
+       "IPAMConfig": {},
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "02:5f:f1:c7:7c:27",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+       "EndpointID": "2f54a6970f666ba0d0f7e7a3a95b149d863f02552193ad590dafb8b5f0f96e07",
+       "Gateway": "172.20.0.1",
+       "IPAddress": "172.20.0.2",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      },
+      "orc-recorded_front": {
+       "IPAMConfig": {},
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "12:52:a2:81:a9:e6",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "2b76e8d6004f25773cf3ac28dbb828f6e07640d4fb08f0aa2d0732828b789624",
+       "EndpointID": "66f3a2830fb411e569be281e236456a7af3c9e701243acb08fdecaba205e8ad3",
+       "Gateway": "172.21.0.1",
+       "IPAddress": "172.21.0.2",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": []
+   },
+   {
+    "Id": "427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08",
+    "Names": [
+     "/orc-recorded-db-1"
+    ],
+    "Image": "busybox:1.37",
+    "ImageID": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+    "Command": "sh -c 'echo out; echo err >&2; exec sleep infinity'",
+    "Created": 1798278484,
+    "Ports": [],
+    "Labels": {
+     "com.docker.compose.config-hash": "ae1955f6d30ba4a0b3867eba0dbfd3e1e483208f33e839eea93a76b13496ec66",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "db",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "State": "running",
+    "Status": "Up 1 second",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_back"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_back": {
+       "IPAMConfig": null,
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "1e:2f:60:a7:2a:0b",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+       "EndpointID": "649a80cb015f654f9a7cedaeb95bcadbbed579176679312b590d0d6b11d9c37c",
+       "Gateway": "172.20.0.1",
+       "IPAddress": "172.20.0.3",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": [
+     {
+      "Type": "volume",
+      "Name": "orc-recorded_data",
+      "Source": "/var/lib/docker/volumes/orc-recorded_data/_data",
+      "Destination": "/data",
+      "Driver": "local",
+      "Mode": "rw",
+      "RW": true,
+      "Propagation": ""
+     },
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/app.conf",
+      "Destination": "/etc/app.conf",
+      "Mode": "",
+      "RW": false,
+      "Propagation": "rprivate"
+     },
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/bind.txt",
+      "Destination": "/etc/bind.txt",
+      "Mode": "ro",
+      "RW": false,
+      "Propagation": "rprivate"
+     },
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/token.txt",
+      "Destination": "/run/secrets/token",
+      "Mode": "",
+      "RW": false,
+      "Propagation": "rprivate"
+     },
+     {
+      "Type": "tmpfs",
+      "Source": "",
+      "Destination": "/scratch",
+      "Mode": "",
+      "RW": true,
+      "Propagation": ""
+     }
+    ]
+   },
+   {
+    "Id": "9efc7f1faec3cd0cbb81d482fe956165f87b3007a532f73d756c194bb03eed99",
+    "Names": [
+     "/orc-recorded-job-1"
+    ],
+    "Image": "busybox:1.37",
+    "ImageID": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+    "Command": "sleep infinity",
+    "Created": 1798278484,
+    "Ports": [],
+    "Labels": {
+     "com.docker.compose.config-hash": "e832afe71738d6224da714c18b52f3ed9bb63037f82432ec7e66d36a3f46c9ca",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "job",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "State": "exited",
+    "Status": "Exited (137) 1 second ago",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_default"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_default": {
+       "IPAMConfig": null,
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+       "EndpointID": "",
+       "Gateway": "",
+       "IPAddress": "",
+       "IPPrefixLen": 0,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": []
+   },
+   {
+    "Id": "e01c217de498e087a8c73e406f8fea0355c53e76d954a33858a0de31a4279816",
+    "Names": [
+     "/orc-recorded-workers-1"
+    ],
+    "Image": "busybox:1.37",
+    "ImageID": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+    "Command": "sleep infinity",
+    "Created": 1798278484,
+    "Ports": [],
+    "Labels": {
+     "com.docker.compose.config-hash": "d193240b396fd479cd33af05e0373b00aa81fa64689a3e16a344db82084a58f7",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "workers",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "State": "running",
+    "Status": "Up 1 second",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_default"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_default": {
+       "IPAMConfig": null,
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "f6:6d:cc:3c:b5:c5",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+       "EndpointID": "8d54a8ce6016270d886eb00c7915971c2daa4b3521d6125f46cc0133b5331bd1",
+       "Gateway": "172.19.0.1",
+       "IPAddress": "172.19.0.2",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": []
+   },
+   {
+    "Id": "de56794d90dadbf83239ce9a5d0ed351cad819d0edcab2a754f3d9c5027c232a",
+    "Names": [
+     "/orc-recorded-workers-2"
+    ],
+    "Image": "busybox:1.37",
+    "ImageID": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+    "Command": "sleep infinity",
+    "Created": 1798278484,
+    "Ports": [],
+    "Labels": {
+     "com.docker.compose.config-hash": "d193240b396fd479cd33af05e0373b00aa81fa64689a3e16a344db82084a58f7",
+     "com.docker.compose.container-number": "2",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "workers",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "State": "running",
+    "Status": "Up 1 second",
+    "HostConfig": {
+     "NetworkMode": "orc-recorded_default"
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "orc-recorded_default": {
+       "IPAMConfig": null,
+       "Links": null,
+       "Aliases": null,
+       "MacAddress": "0a:d2:31:93:45:69",
+       "DriverOpts": null,
+       "GwPriority": 0,
+       "NetworkID": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+       "EndpointID": "04c403a8ea5360c41feeef453854c0dbdf8fbcf35b71f992755d756d126956f4",
+       "Gateway": "172.19.0.1",
+       "IPAddress": "172.19.0.4",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "DNSNames": null
+      }
+     }
+    },
+    "Mounts": []
+   }
+  ]
+ },
+ {
+  "request": "GET /containers/orc-no-such/json",
+  "status": 404,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "message": "No such container: orc-no-such"
+  }
+ },
+ {
+  "request": "GET /containers/orc-recorded-db-1/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08",
+   "Created": "2026-12-26T09:48:04.820340142Z",
+   "Path": "sh",
+   "Args": [
+    "-c",
+    "echo out; echo err >&2; exec sleep infinity"
+   ],
+   "State": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 740,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-26T09:48:05.014339618Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+   },
+   "Image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+   "ResolvConfPath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/resolv.conf",
+   "HostnamePath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/hostname",
+   "HostsPath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/hosts",
+   "LogPath": "/var/lib/docker/containers/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08/427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08-json.log",
+   "Name": "/orc-recorded-db-1",
+   "RestartCount": 0,
+   "Driver": "overlay2",
+   "Platform": "linux",
+   "MountLabel": "",
+   "ProcessLabel": "",
+   "AppArmorProfile": "",
+   "ExecIDs": null,
+   "HostConfig": {
+    "Binds": [
+     "orc-recorded_data:/data:rw",
+     "/orc-recorded/bind.txt:/etc/bind.txt:ro"
+    ],
+    "ContainerIDFile": "",
+    "LogConfig": {
+     "Type": "json-file",
+     "Config": {}
+    },
+    "NetworkMode": "orc-recorded_back",
+    "PortBindings": {},
+    "RestartPolicy": {
+     "Name": "unless-stopped",
+     "MaximumRetryCount": 0
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+     0,
+     0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "private",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 200,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "Tmpfs": {
+     "/run/scratch": ""
+    },
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "Mounts": [
+     {
+      "Type": "tmpfs",
+      "Target": "/scratch"
+     },
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/token.txt",
+      "Target": "/run/secrets/token",
+      "ReadOnly": true,
+      "BindOptions": {}
+     },
+     {
+      "Type": "bind",
+      "Source": "/orc-recorded/app.conf",
+      "Target": "/etc/app.conf",
+      "ReadOnly": true
+     }
+    ],
+    "MaskedPaths": [
+     "/proc/asound",
+     "/proc/acpi",
+     "/proc/interrupts",
+     "/proc/kcore",
+     "/proc/keys",
+     "/proc/latency_stats",
+     "/proc/timer_list",
+     "/proc/timer_stats",
+     "/proc/sched_debug",
+     "/proc/scsi",
+     "/sys/firmware",
+     "/sys/devices/virtual/powercap",
+     "/sys/devices/system/cpu/cpu0/thermal_throttle",
+     "/sys/devices/system/cpu/cpu1/thermal_throttle",
+     "/sys/devices/system/cpu/cpu2/thermal_throttle",
+     "/sys/devices/system/cpu/cpu3/thermal_throttle"
+    ],
+    "ReadonlyPaths": [
+     "/proc/bus",
+     "/proc/fs",
+     "/proc/irq",
+     "/proc/sys",
+     "/proc/sysrq-trigger"
+    ]
+   },
+   "GraphDriver": {
+    "Data": {
+     "ID": "427b0d565901c79626b68cee50f4cce31aff41eda6c169d03cd4de3024627c08",
+     "LowerDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f-init/diff:/var/lib/docker/overlay2/da6e2b9978f4c811264f135c4906a11c756fd7662c3f43f13603504cf12abdd5/diff",
+     "MergedDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f/merged",
+     "UpperDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f/diff",
+     "WorkDir": "/var/lib/docker/overlay2/15ea5f4656eb5d9d798757b70b5fc413e84c089bba804021510f78c32ff44a3f/work"
+    },
+    "Name": "overlay2"
+   },
+   "Mounts": [
+    {
+     "Type": "tmpfs",
+     "Source": "",
+     "Destination": "/scratch",
+     "Mode": "",
+     "RW": true,
+     "Propagation": ""
+    },
+    {
+     "Type": "bind",
+     "Source": "/orc-recorded/token.txt",
+     "Destination": "/run/secrets/token",
+     "Mode": "",
+     "RW": false,
+     "Propagation": "rprivate"
+    },
+    {
+     "Type": "bind",
+     "Source": "/orc-recorded/app.conf",
+     "Destination": "/etc/app.conf",
+     "Mode": "",
+     "RW": false,
+     "Propagation": "rprivate"
+    },
+    {
+     "Type": "volume",
+     "Name": "orc-recorded_data",
+     "Source": "/var/lib/docker/volumes/orc-recorded_data/_data",
+     "Destination": "/data",
+     "Driver": "local",
+     "Mode": "rw",
+     "RW": true,
+     "Propagation": ""
+    },
+    {
+     "Type": "bind",
+     "Source": "/orc-recorded/bind.txt",
+     "Destination": "/etc/bind.txt",
+     "Mode": "ro",
+     "RW": false,
+     "Propagation": "rprivate"
+    }
+   ],
+   "Config": {
+    "Hostname": "427b0d565901",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": false,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    ],
+    "Cmd": [
+     "echo out; echo err >&2; exec sleep infinity"
+    ],
+    "Image": "busybox:1.37",
+    "Volumes": null,
+    "WorkingDir": "",
+    "Entrypoint": [
+     "sh",
+     "-c"
+    ],
+    "OnBuild": null,
+    "Labels": {
+     "com.docker.compose.config-hash": "ae1955f6d30ba4a0b3867eba0dbfd3e1e483208f33e839eea93a76b13496ec66",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "db",
+     "com.docker.compose.version": "2.40.3"
+    },
+    "StopSignal": "SIGKILL"
+   },
+   "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "414611abc9aca81054d6c03a3037189dfb522e34b2115ebeb89a40d530b1af72",
+    "SandboxKey": "/var/run/docker/netns/414611abc9ac",
+    "Ports": {},
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+     "orc-recorded_back": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-db-1",
+       "db"
+      ],
+      "MacAddress": "1e:2f:60:a7:2a:0b",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+      "EndpointID": "649a80cb015f654f9a7cedaeb95bcadbbed579176679312b590d0d6b11d9c37c",
+      "Gateway": "172.20.0.1",
+      "IPAddress": "172.20.0.3",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-db-1",
+       "db",
+       "427b0d565901"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /containers/orc-recorded-web-1/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8",
+   "Created": "2026-12-26T09:48:04.828265751Z",
+   "Path": "/docker-entrypoint.sh",
+   "Args": [
+    "nginx",
+    "-g",
+    "daemon off;"
+   ],
+   "State": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 736,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-26T09:48:05.018025258Z",
+    "FinishedAt": "0001-01-01T00:00:00Z",
+    "Health": {
+     "Status": "healthy",
+     "FailingStreak": 0,
+     "Log": [
+      {
+       "Start": "2026-12-26T09:48:06.542519897Z",
+       "End": "2026-12-26T09:48:06.605458107Z",
+       "ExitCode": 0,
+       "Output": ""
+      }
+     ]
+    }
+   },
+   "Image": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+   "ResolvConfPath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/resolv.conf",
+   "HostnamePath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/hostname",
+   "HostsPath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/hosts",
+   "LogPath": "/var/lib/docker/containers/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8/16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8-json.log",
+   "Name": "/orc-recorded-web-1",
+   "RestartCount": 0,
+   "Driver": "overlay2",
+   "Platform": "linux",
+   "MountLabel": "",
+   "ProcessLabel": "",
+   "AppArmorProfile": "",
+   "ExecIDs": null,
+   "HostConfig": {
+    "Binds": null,
+    "ContainerIDFile": "",
+    "LogConfig": {
+     "Type": "json-file",
+     "Config": {}
+    },
+    "NetworkMode": "orc-recorded_back",
+    "PortBindings": {
+     "80/tcp": [
+      {
+       "HostIp": "127.0.0.1",
+       "HostPort": "20000"
+      }
+     ],
+     "81/tcp": [
+      {
+       "HostIp": "",
+       "HostPort": "20001"
+      }
+     ],
+     "82/tcp": [
+      {
+       "HostIp": "",
+       "HostPort": "20002"
+      }
+     ],
+     "83/udp": [
+      {
+       "HostIp": "",
+       "HostPort": "20003"
+      }
+     ]
+    },
+    "RestartPolicy": {
+     "Name": "on-failure",
+     "MaximumRetryCount": 3
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+     0,
+     0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "private",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 200,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "MaskedPaths": [
+     "/proc/asound",
+     "/proc/acpi",
+     "/proc/interrupts",
+     "/proc/kcore",
+     "/proc/keys",
+     "/proc/latency_stats",
+     "/proc/timer_list",
+     "/proc/timer_stats",
+     "/proc/sched_debug",
+     "/proc/scsi",
+     "/sys/firmware",
+     "/sys/devices/virtual/powercap",
+     "/sys/devices/system/cpu/cpu0/thermal_throttle",
+     "/sys/devices/system/cpu/cpu1/thermal_throttle",
+     "/sys/devices/system/cpu/cpu2/thermal_throttle",
+     "/sys/devices/system/cpu/cpu3/thermal_throttle"
+    ],
+    "ReadonlyPaths": [
+     "/proc/bus",
+     "/proc/fs",
+     "/proc/irq",
+     "/proc/sys",
+     "/proc/sysrq-trigger"
+    ]
+   },
+   "GraphDriver": {
+    "Data": {
+     "ID": "16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8",
+     "LowerDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af-init/diff:/var/lib/docker/overlay2/577257903b3f7d7dc78a42ca124a07303939bdaa4f6ae5a9298dff1ba92cf3b6/diff:/var/lib/docker/overlay2/5621ee6774a9092b5eec834cb7d5f83f458417a474dd345283aeaa6824a7ab3a/diff:/var/lib/docker/overlay2/700dde5f97d798200077f26dcf131c7cb551cf8872871b64be0c276bd67867ab/diff:/var/lib/docker/overlay2/9b0faaa2cbf7a8149924f9c081f9bc5466e5d406fdd352c3d137e6d11f8e2dd0/diff:/var/lib/docker/overlay2/89641aad3ade3522122f376a167085a9368b8064692d99368eb73dbb5bf97976/diff:/var/lib/docker/overlay2/f345101335bbf98fa9bdbfdb8ca0cb47b2a9bd6fb46a039e1d15c8cab0632a02/diff:/var/lib/docker/overlay2/b3616e385e7c5c6f0f5396c650ed730330765c6210347686818d50215911fbfe/diff:/var/lib/docker/overlay2/1ebecc11ebedbde5a4664ba1780d762e723fa783e84d8df277e0c3fa04622625/diff",
+     "MergedDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af/merged",
+     "UpperDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af/diff",
+     "WorkDir": "/var/lib/docker/overlay2/7ba6c6c18bbfd88f6fe72143698ba5d4b0e6f5972177b96f4782ade4f08198af/work"
+    },
+    "Name": "overlay2"
+   },
+   "Mounts": [],
+   "Config": {
+    "Hostname": "16d8395b58ea",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": false,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "ExposedPorts": {
+     "80/tcp": {},
+     "81/tcp": {},
+     "82/tcp": {},
+     "83/udp": {}
+    },
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+     "FOO=bar",
+     "EMPTY=",
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+     "NGINX_VERSION=1.27.5",
+     "PKG_RELEASE=1",
+     "DYNPKG_RELEASE=1",
+     "NJS_VERSION=0.8.10",
+     "NJS_RELEASE=1"
+    ],
+    "Cmd": [
+     "nginx",
+     "-g",
+     "daemon off;"
+    ],
+    "Healthcheck": {
+     "Test": [
+      "CMD",
+      "true"
+     ],
+     "Interval": 1000000000
+    },
+    "Image": "nginx:1.27-alpine",
+    "Volumes": null,
+    "WorkingDir": "/",
+    "Entrypoint": [
+     "/docker-entrypoint.sh"
+    ],
+    "OnBuild": null,
+    "Labels": {
+     "com.docker.compose.config-hash": "103648949faddb0d309e912db2ccd703c34701bd90cbd536c6578f38a47e963f",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.project.config_files": "/orc-recorded/compose.yml",
+     "com.docker.compose.project.working_dir": "/orc-recorded",
+     "com.docker.compose.service": "web",
+     "com.docker.compose.version": "2.40.3",
+     "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>",
+     "orc.empty": "",
+     "orc.recorded": "yes"
+    },
+    "StopSignal": "SIGQUIT"
+   },
+   "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "c660f2b5dd569d141eb721f66927e0ca3111cece7aabe7e1a5d18b7a0fb2a832",
+    "SandboxKey": "/var/run/docker/netns/c660f2b5dd56",
+    "Ports": {
+     "80/tcp": [
+      {
+       "HostIp": "127.0.0.1",
+       "HostPort": "20000"
+      }
+     ],
+     "81/tcp": [
+      {
+       "HostIp": "0.0.0.0",
+       "HostPort": "20001"
+      },
+      {
+       "HostIp": "::",
+       "HostPort": "20001"
+      }
+     ],
+     "82/tcp": [
+      {
+       "HostIp": "0.0.0.0",
+       "HostPort": "20002"
+      },
+      {
+       "HostIp": "::",
+       "HostPort": "20002"
+      }
+     ],
+     "83/udp": [
+      {
+       "HostIp": "0.0.0.0",
+       "HostPort": "20003"
+      },
+      {
+       "HostIp": "::",
+       "HostPort": "20003"
+      }
+     ]
+    },
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+     "orc-recorded_back": {
+      "IPAMConfig": {},
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-web-1",
+       "web"
+      ],
+      "MacAddress": "02:5f:f1:c7:7c:27",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+      "EndpointID": "2f54a6970f666ba0d0f7e7a3a95b149d863f02552193ad590dafb8b5f0f96e07",
+      "Gateway": "172.20.0.1",
+      "IPAddress": "172.20.0.2",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-web-1",
+       "web",
+       "16d8395b58ea"
+      ]
+     },
+     "orc-recorded_front": {
+      "IPAMConfig": {},
+      "Links": null,
+      "Aliases": [
+       "orc-recorded-web-1",
+       "web",
+       "www"
+      ],
+      "MacAddress": "12:52:a2:81:a9:e6",
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "2b76e8d6004f25773cf3ac28dbb828f6e07640d4fb08f0aa2d0732828b789624",
+      "EndpointID": "66f3a2830fb411e569be281e236456a7af3c9e701243acb08fdecaba205e8ad3",
+      "Gateway": "172.21.0.1",
+      "IPAddress": "172.21.0.2",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+       "orc-recorded-web-1",
+       "web",
+       "www",
+       "16d8395b58ea"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "request": "GET /images/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": [
+   {
+    "Containers": 1,
+    "Created": 1744815031,
+    "Id": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+    "Labels": {
+     "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>"
+    },
+    "ParentId": "",
+    "RepoDigests": [
+     "nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10"
+    ],
+    "RepoTags": [
+     "nginx:1.27-alpine"
+    ],
+    "SharedSize": -1,
+    "Size": 48239342
+   },
+   {
+    "Containers": 5,
+    "Created": 1727386302,
+    "Id": "sha256:6829467b9c16a1c6e24da47133fdfd63f0a297a39d39e3d642c3454b2d03ceb2",
+    "Labels": null,
+    "ParentId": "",
+    "RepoDigests": [
+     "busybox@sha256:5b0da975d434fb4475a57a353c505122dffbe8b066b7414a3a4391e20bc41028"
+    ],
+    "RepoTags": [
+     "busybox:1.37"
+    ],
+    "SharedSize": -1,
+    "Size": 4417166
+   }
+  ]
+ },
+ {
+  "request": "GET /images/sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea/json",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Id": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea",
+   "RepoTags": [
+    "nginx:1.27-alpine"
+   ],
+   "RepoDigests": [
+    "nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10"
+   ],
+   "Parent": "",
+   "Comment": "buildkit.dockerfile.v0",
+   "Created": "2025-04-16T14:50:31Z",
+   "DockerVersion": "",
+   "Author": "",
+   "Architecture": "amd64",
+   "Os": "linux",
+   "Size": 48239342,
+   "GraphDriver": {
+    "Data": {
+     "LowerDir": "/var/lib/docker/overlay2/5621ee6774a9092b5eec834cb7d5f83f458417a474dd345283aeaa6824a7ab3a/diff:/var/lib/docker/overlay2/700dde5f97d798200077f26dcf131c7cb551cf8872871b64be0c276bd67867ab/diff:/var/lib/docker/overlay2/9b0faaa2cbf7a8149924f9c081f9bc5466e5d406fdd352c3d137e6d11f8e2dd0/diff:/var/lib/docker/overlay2/89641aad3ade3522122f376a167085a9368b8064692d99368eb73dbb5bf97976/diff:/var/lib/docker/overlay2/f345101335bbf98fa9bdbfdb8ca0cb47b2a9bd6fb46a039e1d15c8cab0632a02/diff:/var/lib/docker/overlay2/b3616e385e7c5c6f0f5396c650ed730330765c6210347686818d50215911fbfe/diff:/var/lib/docker/overlay2/1ebecc11ebedbde5a4664ba1780d762e723fa783e84d8df277e0c3fa04622625/diff",
+     "MergedDir": "/var/lib/docker/overlay2/577257903b3f7d7dc78a42ca124a07303939bdaa4f6ae5a9298dff1ba92cf3b6/merged",
+     "UpperDir": "/var/lib/docker/overlay2/577257903b3f7d7dc78a42ca124a07303939bdaa4f6ae5a9298dff1ba92cf3b6/diff",
+     "WorkDir": "/var/lib/docker/overlay2/577257903b3f7d7dc78a42ca124a07303939bdaa4f6ae5a9298dff1ba92cf3b6/work"
+    },
+    "Name": "overlay2"
+   },
+   "RootFS": {
+    "Type": "layers",
+    "Layers": [
+     "sha256:08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350",
+     "sha256:d71eae0084c1aa823dd8fb2ecf8604d5c0f4911226c042bb1f8297e819f4b192",
+     "sha256:c56f134d380585340a68d0db2f2c170641a1c0ff72ccf2438cf2f693df756a85",
+     "sha256:e244aa659f612a80c40dd8645812301e3def6b15ec67b9e486ed2201172b51d1",
+     "sha256:b8d7d1d2263425d6044e059b2810017d062d659b9b755241f3747eda77726250",
+     "sha256:811a4dbbf4a5309e4390cf655c12db92e1a4304fb9d9731f83e7b02e95a617c6",
+     "sha256:947e805a4ac71f68e6703550c0b36c2aa2e554c4fa670ca2da6a25c6d7dccb66",
+     "sha256:0d853d50b128aa460b47e7121849463a14b18d4fd976caf5014744aae24d28aa"
+    ]
+   },
+   "Metadata": {
+    "LastTagTime": "0001-01-01T00:00:00Z"
+   },
+   "Config": {
+    "Cmd": [
+     "nginx",
+     "-g",
+     "daemon off;"
+    ],
+    "Entrypoint": [
+     "/docker-entrypoint.sh"
+    ],
+    "Env": [
+     "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+     "NGINX_VERSION=1.27.5",
+     "PKG_RELEASE=1",
+     "DYNPKG_RELEASE=1",
+     "NJS_VERSION=0.8.10",
+     "NJS_RELEASE=1"
+    ],
+    "ExposedPorts": {
+     "80/tcp": {}
+    },
+    "Labels": {
+     "maintainer": "NGINX Docker Maintainers \u003cdocker-maint@nginx.com\u003e"
+    },
+    "OnBuild": null,
+    "StopSignal": "SIGQUIT",
+    "User": "",
+    "Volumes": null,
+    "WorkingDir": "/"
+   }
+  }
+ },
+ {
+  "request": "GET /networks",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": [
+   {
+    "Name": "none",
+    "Id": "40dce752be83383432ff141f0194f628b9339437525fb9e05820f6f67b8d461c",
+    "Created": "2026-12-26T09:47:58.890922824Z",
+    "Scope": "local",
+    "Driver": "null",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": null
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {},
+    "Labels": {}
+   },
+   {
+    "Name": "host",
+    "Id": "9c71752607979fe3ce2214c5de29f8f0026d55af8c7ffb62e0952be04353d0ba",
+    "Created": "2026-12-26T09:47:58.895715226Z",
+    "Scope": "local",
+    "Driver": "host",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": null
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {},
+    "Labels": {}
+   },
+   {
+    "Name": "bridge",
+    "Id": "ac8ef357647096e28d89fe31ed31a3159c899c6dc5875cc08d85d7c13ef0064c",
+    "Created": "2026-12-26T09:47:58.899322818Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": [
+      {
+       "Subnet": "172.18.0.0/16",
+       "Gateway": "172.18.0.1"
+      }
+     ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {
+     "com.docker.network.bridge.default_bridge": "true",
+     "com.docker.network.bridge.enable_icc": "true",
+     "com.docker.network.bridge.enable_ip_masquerade": "true",
+     "com.docker.network.bridge.host_binding_ipv4": "0.0.0.0",
+     "com.docker.network.bridge.name": "docker0",
+     "com.docker.network.driver.mtu": "1500"
+    },
+    "Labels": {}
+   },
+   {
+    "Name": "orc-recorded_default",
+    "Id": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+    "Created": "2026-12-26T09:48:04.615266766Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": [
+      {
+       "Subnet": "172.19.0.0/16",
+       "Gateway": "172.19.0.1"
+      }
+     ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {},
+    "Labels": {
+     "com.docker.compose.config-hash": "e2ab9445b28a9939c78ca5bc5c05f626531f274542238d67347b50dbd54bb8e0",
+     "com.docker.compose.network": "default",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.version": "2.40.3"
+    }
+   },
+   {
+    "Name": "orc-recorded_back",
+    "Id": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+    "Created": "2026-12-26T09:48:04.680209677Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": [
+      {
+       "Subnet": "172.20.0.0/16",
+       "Gateway": "172.20.0.1"
+      }
+     ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {},
+    "Labels": {
+     "com.docker.compose.config-hash": "09f5e59803c2a13cf0c264d33860d6beb4b0d1c6fd42e5b2f41340b04d9c4357",
+     "com.docker.compose.network": "back",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.version": "2.40.3"
+    }
+   },
+   {
+    "Name": "orc-recorded_front",
+    "Id": "2b76e8d6004f25773cf3ac28dbb828f6e07640d4fb08f0aa2d0732828b789624",
+    "Created": "2026-12-26T09:48:04.730206243Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": [
+      {
+       "Subnet": "172.21.0.0/16",
+       "Gateway": "172.21.0.1"
+      }
+     ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {},
+    "Labels": {
+     "com.docker.compose.config-hash": "308637759d8b67cdb5fb23a0e24ac5a1fd3d92a2a68edbab7e44c5ca9b4e62ce",
+     "com.docker.compose.network": "front",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.version": "2.40.3"
+    }
+   }
+  ]
+ },
+ {
+  "request": "GET /networks/orc-recorded_front",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Name": "orc-recorded_front",
+   "Id": "2b76e8d6004f25773cf3ac28dbb828f6e07640d4fb08f0aa2d0732828b789624",
+   "Created": "2026-12-26T09:48:04.730206243Z",
+   "Scope": "local",
+   "Driver": "bridge",
+   "EnableIPv4": true,
+   "EnableIPv6": false,
+   "IPAM": {
+    "Driver": "default",
+    "Options": null,
+    "Config": [
+     {
+      "Subnet": "172.21.0.0/16",
+      "Gateway": "172.21.0.1"
+     }
+    ]
+   },
+   "Internal": false,
+   "Attachable": false,
+   "Ingress": false,
+   "ConfigFrom": {
+    "Network": ""
+   },
+   "ConfigOnly": false,
+   "Containers": {
+    "16d8395b58ea9d23a9a9e7bcc1abc3590cc001b00b55555746557a4efe2a1aa8": {
+     "Name": "orc-recorded-web-1",
+     "EndpointID": "66f3a2830fb411e569be281e236456a7af3c9e701243acb08fdecaba205e8ad3",
+     "MacAddress": "12:52:a2:81:a9:e6",
+     "IPv4Address": "172.21.0.2/16",
+     "IPv6Address": ""
+    }
+   },
+   "Options": {},
+   "Labels": {
+    "com.docker.compose.config-hash": "308637759d8b67cdb5fb23a0e24ac5a1fd3d92a2a68edbab7e44c5ca9b4e62ce",
+    "com.docker.compose.network": "front",
+    "com.docker.compose.project": "orc-recorded",
+    "com.docker.compose.version": "2.40.3"
+   }
+  }
+ },
+ {
+  "request": "GET /networks/orc-recorded_none",
+  "status": 404,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "message": "network orc-recorded_none not found"
+  }
+ },
+ {
+  "request": "GET /networks?filters={\"label\":{\"com.docker.compose.project\":true}}",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": [
+   {
+    "Name": "orc-recorded_default",
+    "Id": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+    "Created": "2026-12-26T09:48:04.615266766Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": [
+      {
+       "Subnet": "172.19.0.0/16",
+       "Gateway": "172.19.0.1"
+      }
+     ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {},
+    "Labels": {
+     "com.docker.compose.config-hash": "e2ab9445b28a9939c78ca5bc5c05f626531f274542238d67347b50dbd54bb8e0",
+     "com.docker.compose.network": "default",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.version": "2.40.3"
+    }
+   },
+   {
+    "Name": "orc-recorded_back",
+    "Id": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+    "Created": "2026-12-26T09:48:04.680209677Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": [
+      {
+       "Subnet": "172.20.0.0/16",
+       "Gateway": "172.20.0.1"
+      }
+     ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {},
+    "Labels": {
+     "com.docker.compose.config-hash": "09f5e59803c2a13cf0c264d33860d6beb4b0d1c6fd42e5b2f41340b04d9c4357",
+     "com.docker.compose.network": "back",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.version": "2.40.3"
+    }
+   },
+   {
+    "Name": "orc-recorded_front",
+    "Id": "2b76e8d6004f25773cf3ac28dbb828f6e07640d4fb08f0aa2d0732828b789624",
+    "Created": "2026-12-26T09:48:04.730206243Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": [
+      {
+       "Subnet": "172.21.0.0/16",
+       "Gateway": "172.21.0.1"
+      }
+     ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {},
+    "Labels": {
+     "com.docker.compose.config-hash": "308637759d8b67cdb5fb23a0e24ac5a1fd3d92a2a68edbab7e44c5ca9b4e62ce",
+     "com.docker.compose.network": "front",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.version": "2.40.3"
+    }
+   }
+  ]
+ },
+ {
+  "request": "GET /networks?filters={\"label\":{\"com.docker.compose.project=orc-recorded\":true}}",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": [
+   {
+    "Name": "orc-recorded_default",
+    "Id": "e6282bf6a1b26ec2e0574fed2db22a6e011e4f0d5a488107a64d7a8cd96d651e",
+    "Created": "2026-12-26T09:48:04.615266766Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": [
+      {
+       "Subnet": "172.19.0.0/16",
+       "Gateway": "172.19.0.1"
+      }
+     ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {},
+    "Labels": {
+     "com.docker.compose.config-hash": "e2ab9445b28a9939c78ca5bc5c05f626531f274542238d67347b50dbd54bb8e0",
+     "com.docker.compose.network": "default",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.version": "2.40.3"
+    }
+   },
+   {
+    "Name": "orc-recorded_back",
+    "Id": "69269091f52ea7bbea9722ddb08ddc5d312e9860927a9e5bd0334fe338e171e4",
+    "Created": "2026-12-26T09:48:04.680209677Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": [
+      {
+       "Subnet": "172.20.0.0/16",
+       "Gateway": "172.20.0.1"
+      }
+     ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {},
+    "Labels": {
+     "com.docker.compose.config-hash": "09f5e59803c2a13cf0c264d33860d6beb4b0d1c6fd42e5b2f41340b04d9c4357",
+     "com.docker.compose.network": "back",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.version": "2.40.3"
+    }
+   },
+   {
+    "Name": "orc-recorded_front",
+    "Id": "2b76e8d6004f25773cf3ac28dbb828f6e07640d4fb08f0aa2d0732828b789624",
+    "Created": "2026-12-26T09:48:04.730206243Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+     "Driver": "default",
+     "Options": null,
+     "Config": [
+      {
+       "Subnet": "172.21.0.0/16",
+       "Gateway": "172.21.0.1"
+      }
+     ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+     "Network": ""
+    },
+    "ConfigOnly": false,
+    "Containers": {},
+    "Options": {},
+    "Labels": {
+     "com.docker.compose.config-hash": "308637759d8b67cdb5fb23a0e24ac5a1fd3d92a2a68edbab7e44c5ca9b4e62ce",
+     "com.docker.compose.network": "front",
+     "com.docker.compose.project": "orc-recorded",
+     "com.docker.compose.version": "2.40.3"
+    }
+   }
+  ]
+ },
+ {
+  "request": "GET /system/df?type=volume",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "LayersSize": 0,
+   "Images": null,
+   "Containers": null,
+   "Volumes": [
+    {
+     "CreatedAt": "2026-12-26T09:48:04Z",
+     "Driver": "local",
+     "Labels": {
+      "com.docker.compose.config-hash": "fbe5f44138834d727ffcbee49c2651db08ecbce4f811ccd5e2f58ed4995b784e",
+      "com.docker.compose.project": "orc-recorded",
+      "com.docker.compose.version": "2.40.3",
+      "com.docker.compose.volume": "data"
+     },
+     "Mountpoint": "/var/lib/docker/volumes/orc-recorded_data/_data",
+     "Name": "orc-recorded_data",
+     "Options": null,
+     "Scope": "local",
+     "UsageData": {
+      "RefCount": 1,
+      "Size": 0
+     }
+    }
+   ],
+   "BuildCache": null
+  }
+ },
+ {
+  "request": "GET /volumes",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Volumes": [
+    {
+     "CreatedAt": "2026-12-26T09:48:04Z",
+     "Driver": "local",
+     "Labels": {
+      "com.docker.compose.config-hash": "fbe5f44138834d727ffcbee49c2651db08ecbce4f811ccd5e2f58ed4995b784e",
+      "com.docker.compose.project": "orc-recorded",
+      "com.docker.compose.version": "2.40.3",
+      "com.docker.compose.volume": "data"
+     },
+     "Mountpoint": "/var/lib/docker/volumes/orc-recorded_data/_data",
+     "Name": "orc-recorded_data",
+     "Options": null,
+     "Scope": "local"
+    }
+   ],
+   "Warnings": null
+  }
+ },
+ {
+  "request": "GET /volumes?filters={\"label\":{\"com.docker.compose.project\":true}}",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "application/json"
+  },
+  "json": {
+   "Volumes": [
+    {
+     "CreatedAt": "2026-12-26T09:48:04Z",
+     "Driver": "local",
+     "Labels": {
+      "com.docker.compose.config-hash": "fbe5f44138834d727ffcbee49c2651db08ecbce4f811ccd5e2f58ed4995b784e",
+      "com.docker.compose.project": "orc-recorded",
+      "com.docker.compose.version": "2.40.3",
+      "com.docker.compose.volume": "data"
+     },
+     "Mountpoint": "/var/lib/docker/volumes/orc-recorded_data/_data",
+     "Name": "orc-recorded_data",
+     "Options": null,
+     "Scope": "local"
+    }
+   ],
+   "Warnings": null
+  }
+ },
+ {
+  "request": "HEAD /_ping",
+  "status": 200,
+  "headers": {
+   "Api-Version": "1.51",
+   "Content-Type": "text/plain; charset=utf-8"
+  }
+ }
+]

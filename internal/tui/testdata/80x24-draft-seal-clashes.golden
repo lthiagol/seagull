@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─╭─ Seal ledger on demo ────────────────────────────────────────────────────╮─╮
+│ │  cannot seal: 6 clash(es) block the seal: see CLASHES                    │ │
+│ │  CLASHES 7                                                               │ │
+│ │  blocks the seal  port 8080/tcp is also published by app shop: publish…  │ │
+│ │  blocks the seal  container_name "shop-web" is also used by app shop o…  │ │
+│ │  listed  external network proxy is also used by app blog: shared on pu…  │ │
+│ │  +4 more: press c to list them all                                       │ │
+│ │  ~ changed  compose.yaml                                                 │ │
+│ │    @@ -1,12 +1,12 @@                                                     │ │
+│ │    +    ports: ["8081:80"]                                               │ │
+│ │    +    ports: ["8081:80"]                                               │ │
+│ │    +    ports: ["8081:80"]                                               │ │
+│ │    +    ports: ["8081:80"]                                               │ │
+│ │    +    ports: ["8081:80"]                                               │ │
+│ │    +    ports: ["8081:80"]                                               │ │
+│ │    +    ports: ["8081:80"]                                               │ │
+│ │    +    ports: ["8081:80"]                                               │ │
+╰─│    +    ports: ["8081:80"]                                               │─╯
+╭─│    +    ports: ["8081:80"]                                               │─╮
+│ │    +    ports: ["8081:80"]                                               │ │
+│ │  j/k scroll   c clashes   esc cancel                                     │ │
+╰─╰──────────────────────────────────────────────────────────────── 1-19/20 ─╯─╯
+   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys    

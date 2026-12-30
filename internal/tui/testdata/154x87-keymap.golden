@@ -1,0 +1,87 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                                                    live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Overview ───────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│  ▾  demo               ││                                                                                                                            │
+│    blog               2 ││ NEEDS ATTENTION 1                                                                                                          │
+│    shop                 ││                                                                                                                            │
+│   ▾  seashore           ││  blog  demo  2 changes to apply                                                                                           │
+│    gitea                ││                create web  service not running · 1 more                                                                   │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ HOSTS 2                                                                                                                    │
+│                          ││ host      in sync           containers   git every  last event                                                             │
+│                          ││ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── │
+│                          ││ demo      ━━━━━━╌╌╌╌╌╌ 1/2  1/1 running  30m        18:41 sync shop                                                       │
+│                          ││ seashore  ━━━━━━━━━━━━ 1/1  none         30m        —                                                                      │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ APPS 3                                                                                                                     │
+│                          ││ host      app    sync          health   containers   last sync  auto-sync                                                  │
+│                          ││ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── │
+│                          ││ demo      blog    2 to apply  missing  none         —          on                                                         │
+│                          ││           shop    synced      healthy  1/1 running  18:41      on                                                         │
+│                          ││ seashore  gitea   synced      healthy  none         Dec 16     off · by hand                                              │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│     ╭─ Keys ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮     │
+│     │                                                                                                                                            │     │
+│     │  What works here is bright. The rest is dimmed.                                                                                            │     │
+│     │                                                                                                                                            │     │
+│     │  MOVE                                          ON ITS PAGE                                   DOCKER VIEW                                   │     │
+│     │                                                                                                                                            │     │
+│     │  ↑/↓ j/k   up and down                         1         the top of the page                 ←/→ h/l   previous, next kind                 │     │
+│     │  enter     open the selected row               2         activity                            f         hide what seagull runs              │     │
+│     │  esc       back                                3         pending changes                     /         search                              │     │
+│     │  tab       next panel                          4         its host                            L         follow the log                      │     │
+│     │  ←/→       previous, next host                 5         log                                                                               │     │
+│     │  0         overview                            6         compose file                        SEAGULL                                       │     │
+│     │  d         Docker page and back                v         rendered or raw file                                                              │     │
+│     │  pgup/pgdn a page up or down                   L         follow the log                      U         check for newer images              │     │
+│     │  g/G       first, last line                                                                  o         scan for orphans                    │     │
+│     │  h/l       fold, unfold a host                 NEW                                           5         all operations (no app open)        │     │
+│     │  e         events, on a narrow screen                                                        x         close the message                   │     │
+│     │                                                n         new draft                           C         git credentials                     │     │
+│     │  FIND                                          F         draft a copy of this app            ,         setup checklist                     │     │
+│     │                                                W         preview a branch                                                                  │     │
+│     │  ^p/:      go to an app or run a command       I         add an app from a repo              SCREEN                                        │     │
+│     │  /         filter apps, search a file                                                                                                      │     │
+│     │  n/N       next, previous match                DRAFT OR PREVIEW                              -/+       height of the panels below          │     │
+│     │  f         only problems, updates, paused                                                    [ ]       sidebar width                       │     │
+│     │                                                E         change when it expires              m         mouse on or off                     │     │
+│     │  THIS APP                                      e         edit a file                         T         next colour theme                   │     │
+│     │                                                S         seal: keep a version                ?         this list                           │     │
+│    ▀│  s         sync: apply the changes             B         publish to a repo                   q         quit                                │     │
+│     │  r         check it now                        R         go back to a seal                                                                 │     │
+│     │  a         restart, stop, pause …              D         discard                                                                           │     │
+│  ▄▀▀│  P         hold or resume reconciling                                                                                                      │     │
+│     │  A         auto-sync on or off                                                                                                             │     │
+│     │  i         git interval                                                                                                                    │     │
+│     │  X         remove from seagull                                                                                                             │     │
+│     │                                                                                                                                            │     │
+│     │                                                                                                                                            │     │
+│     │  / search   esc close                                                                                                                      │     │
+│     ╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯     │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                                                            │
+│         seagull          ││                                                                                                                            │
+╰─── enter open  / filter ─╯╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────── o orphans ─╯
+╭─  EVENTS · all · 4 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                                                            │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                                                            │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                                                            │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                                                     │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+│                                                                                                                                                        │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                                           tab pane   ←/→ screen   d docker   ^p palette   ? all keys   q quit                                            

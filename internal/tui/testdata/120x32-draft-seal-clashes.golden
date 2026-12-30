@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─╭─ Seal ledger on demo ────────────────────────────────────────────────────────────────────────────────────────────╮─╮
+│ │                                                                                                                  │ │
+│ │  cannot seal: 6 clash(es) block the seal: see CLASHES                                                            │ │
+│ │                                                                                                                  │ │
+│ │  CLASHES 7                                                                                                       │ │
+│ │                   what                       also used by  how to fix it                                         │ │
+│ │  blocks the seal  port 8080/tcp              shop          publish another host port                             │ │
+│ │  blocks the seal  container name "shop-web"  shop          rename the container                                  │ │
+│ │  listed           network proxy              blog          nothing to fix: shared on purpose                     │ │
+│ │  +4 more: press c to list them all                                                                               │ │
+│ │                                                                                                                  │ │
+│ │  ~ changed  compose.yaml                                                                                         │ │
+│ │    @@ -1,12 +1,12 @@                                                                                             │ │
+│ │    +    ports: ["8081:80"]                                                                                       │ │
+│ │    +    ports: ["8081:80"]                                                                                       │ │
+│ │    +    ports: ["8081:80"]                                                                                       │ │
+│ │    +    ports: ["8081:80"]                                                                                       │ │
+│ │    +    ports: ["8081:80"]                                                                                       │ │
+│ │    +    ports: ["8081:80"]                                                                                       │ │
+│ │    +    ports: ["8081:80"]                                                                                       │ │
+│ │    +    ports: ["8081:80"]                                                                                       │ │
+│ │    +    ports: ["8081:80"]                                                                                       │ │
+│ │    +    ports: ["8081:80"]                                                                                       │ │
+╰─│    +    ports: ["8081:80"]                                                                                       │─╯
+╭─│    +    ports: ["8081:80"]                                                                                       │─╮
+│ │                                                                                                                  │ │
+│ │                                                                                                                  │ │
+│ │  j/k scroll   c clashes   esc cancel                                                                             │ │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys   q quit                   

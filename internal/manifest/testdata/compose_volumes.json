@@ -1,0 +1,495 @@
+{
+ "alias": {
+  "volumes": [
+   {
+    "source": "$P/al",
+    "target": "/al",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - *b\nvolumes:\n  data: {}\n"
+ },
+ "bad type": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: nfs\n        source: ./f\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "bind": {
+  "volumes": [
+   {
+    "source": "$P/f",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: ./f\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "bind abs slash": {
+  "volumes": [
+   {
+    "source": "/srv/x/",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /srv/x/\n        target: /f/\nvolumes:\n  data: {}\n"
+ },
+ "bind bare rel": {
+  "volumes": [
+   {
+    "source": "$P/conf/f",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: conf/f\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "bind bare word": {
+  "volumes": [
+   {
+    "source": "$P/conf",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: conf\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "bind colon": {
+  "volumes": [
+   {
+    "source": "/a:b",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /a:b\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "bind dot": {
+  "volumes": [
+   {
+    "source": "$P",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: .\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "bind empty source": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: \"\"\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "bind home": {
+  "volumes": [
+   {
+    "source": "/home/u/x",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: ~/x\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "bind no source": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "bind no target": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /a\nvolumes:\n  data: {}\n"
+ },
+ "bind parent": {
+  "volumes": [
+   {
+    "source": "$P/../x",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: ../x\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "bind ro": {
+  "volumes": [
+   {
+    "read_only": true,
+    "source": "/a",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /a\n        target: /f\n        read_only: true\nvolumes:\n  data: {}\n"
+ },
+ "bind ro bad": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /a\n        target: /f\n        read_only: maybe\nvolumes:\n  data: {}\n"
+ },
+ "bind ro caps": {
+  "volumes": [
+   {
+    "read_only": true,
+    "source": "/a",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /a\n        target: /f\n        read_only: ${CAPS}\nvolumes:\n  data: {}\n"
+ },
+ "bind ro empty": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /a\n        target: /f\n        read_only: ${EMPTY}\nvolumes:\n  data: {}\n"
+ },
+ "bind ro num": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /a\n        target: /f\n        read_only: 1\nvolumes:\n  data: {}\n"
+ },
+ "bind ro str": {
+  "volumes": [
+   {
+    "read_only": true,
+    "source": "/a",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /a\n        target: /f\n        read_only: \"true\"\nvolumes:\n  data: {}\n"
+ },
+ "bind ro var": {
+  "volumes": [
+   {
+    "read_only": true,
+    "source": "/a",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /a\n        target: /f\n        read_only: ${RO}\nvolumes:\n  data: {}\n"
+ },
+ "bind ro var 1": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /a\n        target: /f\n        read_only: ${ONE}\nvolumes:\n  data: {}\n"
+ },
+ "bind ro yes": {
+  "volumes": [
+   {
+    "read_only": true,
+    "source": "/a",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: /a\n        target: /f\n        read_only: yes\nvolumes:\n  data: {}\n"
+ },
+ "bind var": {
+  "volumes": [
+   {
+    "source": "/dd",
+    "target": "/dd/t",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: ${DIR}\n        target: ${DIR}/t\nvolumes:\n  data: {}\n"
+ },
+ "caps type": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: BIND\n        source: ./f\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "cluster": {
+  "volumes": [
+   {
+    "source": "data",
+    "target": "/c",
+    "type": "cluster"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: cluster\n        source: data\n        target: /c\nvolumes:\n  data: {}\n"
+ },
+ "create": {
+  "volumes": [
+   {
+    "source": "$P/f",
+    "target": "/f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: ./f\n        target: /f\n        bind:\n          create_host_path: false\n          propagation: rshared\n          selinux: Z\nvolumes:\n  data: {}\n"
+ },
+ "dup": {
+  "volumes": [
+   {
+    "source": "$P/a",
+    "target": "/a",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - ./a:/a\n      - type: bind\n        source: ./a\n        target: /a\nvolumes:\n  data: {}\n"
+ },
+ "image": {
+  "volumes": [
+   {
+    "source": "busybox",
+    "target": "/i",
+    "type": "image"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: image\n        source: busybox\n        target: /i\nvolumes:\n  data: {}\n"
+ },
+ "image registry digest": {
+  "volumes": [
+   {
+    "source": "reg.example:5000/x/y@sha256:0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a",
+    "target": "/i",
+    "type": "image"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: image\n        source: 'reg.example:5000/x/y@sha256:0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a'\n        target: /i\nvolumes:\n  data: {}\n"
+ },
+ "image tag": {
+  "volumes": [
+   {
+    "source": "busybox:1.37",
+    "target": "/i",
+    "type": "image"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: image\n        source: 'busybox:1.37'\n        target: /i\nvolumes:\n  data: {}\n"
+ },
+ "merge": {
+  "volumes": [
+   {
+    "source": "$P/al",
+    "target": "/m",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - <<: *b\n        target: /m\nvolumes:\n  data: {}\n"
+ },
+ "mixed": {
+  "volumes": [
+   {
+    "source": "$P/a",
+    "target": "/a",
+    "type": "bind"
+   },
+   {
+    "source": "$P/b",
+    "target": "/b",
+    "type": "bind"
+   },
+   {
+    "read_only": true,
+    "source": "data",
+    "target": "/c",
+    "type": "volume"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - ./a:/a\n      - type: bind\n        source: ./b\n        target: /b\n      - data:/c:ro\nvolumes:\n  data: {}\n"
+ },
+ "no type": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - source: ./f\n        target: /f\nvolumes:\n  data: {}\n"
+ },
+ "not list": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes: hello\nvolumes:\n  data: {}\n"
+ },
+ "npipe": {
+  "volumes": [
+   {
+    "source": "x",
+    "target": "/i",
+    "type": "npipe"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: npipe\n        source: x\n        target: /i\nvolumes:\n  data: {}\n"
+ },
+ "rel target": {
+  "volumes": [
+   {
+    "source": "$P/f",
+    "target": "f",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: ./f\n        target: f\nvolumes:\n  data: {}\n"
+ },
+ "s abs slash": {
+  "volumes": [
+   {
+    "source": "/srv/x/",
+    "target": "/a/b",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - /srv/x/:/a//b/\nvolumes:\n  data: {}\n"
+ },
+ "s anon": {
+  "volumes": [
+   {
+    "target": "/d",
+    "type": "volume"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - /d/\nvolumes:\n  data: {}\n"
+ },
+ "s bare rel": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - conf/f:/f\nvolumes:\n  data: {}\n"
+ },
+ "s dotdot": {
+  "volumes": [
+   {
+    "source": "$P/b",
+    "target": "/c",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - ./a/../b:/a/../c\nvolumes:\n  data: {}\n"
+ },
+ "s dup": {
+  "volumes": [
+   {
+    "source": "$P/a",
+    "target": "/a",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - ./a:/a\n      - ./a:/a\nvolumes:\n  data: {}\n"
+ },
+ "s empty": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - \"\"\nvolumes:\n  data: {}\n"
+ },
+ "s mode": {
+  "volumes": [
+   {
+    "read_only": true,
+    "source": "$P/a",
+    "target": "/a",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - ./a:/a:ro,z\nvolumes:\n  data: {}\n"
+ },
+ "s mode rprivate": {
+  "volumes": [
+   {
+    "source": "$P/a",
+    "target": "/a",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - ./a:/a:rprivate\nvolumes:\n  data: {}\n"
+ },
+ "s num": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - 5\nvolumes:\n  data: {}\n"
+ },
+ "s same target": {
+  "volumes": [
+   {
+    "source": "$P/b",
+    "target": "/a",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - ./a:/a\n      - ./b:/a\nvolumes:\n  data: {}\n"
+ },
+ "s slash": {
+  "volumes": [
+   {
+    "source": "$P/a",
+    "target": "/a",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - ./a/:/a/\nvolumes:\n  data: {}\n"
+ },
+ "s vol slash": {
+  "volumes": [
+   {
+    "source": "data",
+    "target": "/d",
+    "type": "volume"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - data:/d/\nvolumes:\n  data: {}\n"
+ },
+ "same target": {
+  "volumes": [
+   {
+    "source": "$P/b",
+    "target": "/a",
+    "type": "bind"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - ./a:/a\n      - type: bind\n        source: ./b\n        target: /a\nvolumes:\n  data: {}\n"
+ },
+ "tmpfs": {
+  "volumes": [
+   {
+    "target": "/t",
+    "type": "tmpfs"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: tmpfs\n        target: /t\n        tmpfs:\n          size: 1000\nvolumes:\n  data: {}\n"
+ },
+ "tmpfs src": {
+  "volumes": [
+   {
+    "source": "x",
+    "target": "/t",
+    "type": "tmpfs"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: tmpfs\n        source: x\n        target: /t\nvolumes:\n  data: {}\n"
+ },
+ "unknown key": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: bind\n        source: ./f\n        target: /f\n        bogus: 1\nvolumes:\n  data: {}\n"
+ },
+ "vol": {
+  "volumes": [
+   {
+    "source": "data",
+    "target": "/d",
+    "type": "volume"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: volume\n        source: data\n        target: /d\nvolumes:\n  data: {}\n"
+ },
+ "vol anon": {
+  "volumes": [
+   {
+    "target": "/d",
+    "type": "volume"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: volume\n        target: /d\nvolumes:\n  data: {}\n"
+ },
+ "vol nocopy": {
+  "volumes": [
+   {
+    "source": "data",
+    "target": "/d",
+    "type": "volume"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: volume\n        source: data\n        target: /d\n        volume:\n          nocopy: true\n          subpath: s\nvolumes:\n  data: {}\n"
+ },
+ "vol path": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: volume\n        source: ./x\n        target: /d\nvolumes:\n  data: {}\n"
+ },
+ "vol ro": {
+  "volumes": [
+   {
+    "read_only": true,
+    "source": "data",
+    "target": "/d",
+    "type": "volume"
+   }
+  ],
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: volume\n        source: data\n        target: /d\n        read_only: true\nvolumes:\n  data: {}\n"
+ },
+ "vol undeclared": {
+  "error": true,
+  "yaml": "x-b: &b\n  type: bind\n  source: ./al\n  target: /al\nservices:\n  a:\n    image: x\n    volumes:\n      - type: volume\n        source: nope\n        target: /d\nvolumes:\n  data: {}\n"
+ }
+}

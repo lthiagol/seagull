@@ -1,0 +1,87 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                                                    live · 18:41
+╭─ APPS 4 ─────────────────╮╭─ demo / blog / feature/x  preview ─────────────────────────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││                                                                                                                            │
+│    blog               2 ││  1 clash blocks the sync     not deployed yet     goes away in 23h                                                        │
+│     feature/x 23h left ││                                                                                                                            │
+│    shop                 ││                                                                                                                            │
+│   ▾  seashore           ││ preview of  blog @ feature/x                                 expires     Dec 19 17:41, 23h left  E changes it              │
+│    gitea                ││ commit      9c2e7a1                                          auto-sync   off                                               │
+│                          ││ runs as     blog-feature-x                                   app secret  not used                                          │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ CLASHES 1  found when it was made or last synced, s checks again                                                           │
+│                          ││         what           also used by  how to fix it                                                                         │
+│                          ││ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── │
+│                          ││ blocks  port 8080/tcp  blog          publish another host port                                                             │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ PENDING CHANGES 0                                                                                                          │
+│                          ││                                                                                                                            │
+│                          ││ none                                                                                                                       │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ CONTAINERS 0                                                                                                               │
+│                          ││                                                                                                                            │
+│                          ││ none                                                                                                                       │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ COMPOSE  compose file · rendered · v raw · / search                                                                        │
+│                          ││                                                                                                                            │
+│                          ││ compose unavailable: unknown app "blog-feature-x"                                                                          │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││                                                                                                                            │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀         ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀         ││                                                                                                                            │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀          ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀           ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▄          ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││                                                                                                                            │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││                                                                                                                            │
+│           ▀ ▀            ││                                                                                                                            │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                                                            │
+│         seagull          ││                                                                                                                            │
+╰─────────────── f status ─╯╰─────────────────────────────────────────────────────────────────────────────────── s sync  r refresh  E expiry  D discard ─╯
+╭─ ACTIVITY · blog-feature-x · 0 ──────────────────────────── newest first ─╮╭─ LOGS ────────────────────────────────────────────────────────────────────╮
+│ nothing happened to blog-feature-x yet                                    ││ no container to read from                                                 │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+╰───────────────────────────────────────────────────────────────────────────╯╰───────────────────────────────────────────────────────────────────────────╯
+                                          tab pane   d docker   esc overview   ^p palette   ? all keys   q quit                                           

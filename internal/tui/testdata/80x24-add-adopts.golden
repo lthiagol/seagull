@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ A╭─ Add app · checked ──────────────────────────────────────────────────╮───╮
+│  │                                                                      │   │
+│   │  name        ledger                                                  │   │
+│   │  repo        https://git.example/ledger.git                          │b… │
+│   │  ref         main                                                    │   │
+│   │  path        deploy                                                  │   │
+│   │  host        demo  ←/→ seashore                                      │   │
+│   │  secretEnv   LEDGER_TOKEN▏                                           │   │
+│   │                                                                      │── │
+│   │  ✓ cloned main at 9f2c4ab                                            │   │
+│   │  ✓ deploy: 2 services, web and db                                    │   │
+│   │  ✓ no clashes on demo                                                │   │
+│   │  · project ledger is already running on demo: adding adopts it       │   │
+│   │  · first diff: update web                                            │──╮│
+│   │                                                                      │  ││
+│   │  Saving adds it to config.yaml with auto-sync off. Nothing deploys   │  ││
+│   │  until you sync it.                                                  │──╯│
+╰───│                                                                      │s ─╯
+╭─ │                                                                      │l ─╮
+│ 18│  enter save   esc back to the form                                   │   │
+│ 18╰──────────────────────────────────────────────────────────────────────╯   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+      tab pane   ←/→ screen   d docker   ^p palette   ? all keys   q quit       

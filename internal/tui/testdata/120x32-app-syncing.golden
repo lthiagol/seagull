@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 3    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ⠋ working ──────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││   Detail    Diff 3    Compose    Activity    Log    Host                           │
+│   ⠋ blog               3 ││                                                                                          │
+│    shop                 ││ ⠋ syncing, 6s     s, r and a are off until it ends                                       │
+│   ▾  seashore           ││                                                                                          │
+│    gitea                ││ repo        ssh://git@git.example/ops/demo.git                                           │
+│                          ││ commit      4e1c0d2  on main                                                             │
+│                          ││ git every   30m                                                                          │
+│                          ││ last sync   03:41:00, 15h ago                                                            │
+│                          ││ checked     18:40                                                                        │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││ auto-sync   off  s applies the changes                                                   │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀         ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀▀         ││ PENDING CHANGES 3  live now → what git says                                              │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││           container   field           live now           in git                          │
+│       ▀▀▀▀▀▀▀▀▀          ││ ──────────────────────────────────────────────────────────────────────────────────────── │
+│       ▀▀▀▀▀▀▀▀           ││  create  cache       service         not running        redis:7                         │
+│       ▀▀▀▀▀▀▀▀▄          ││  update  blog-db-1   labels          —                  ~ tier                          │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││  update  blog-web-1  image           nginx:1.26-alpine  nginx:1.27-alpine               │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││                       command         sleep infinity     sh -c 'until pg_isready -h db;… │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││                       env             —                  + NEW_KEY · ~ FOO               │
+│           ▀ ▀            ││                       ports           80/tcp             127.0.0.1:8080->80/tcp          │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                       restart policy  —                  unless-stopped                  │
+│         seagull          ││                                                                                          │
+╰───── / filter  f status ─╯╰─────────────────────────────────────────────────────────────────────────────── j/k move ─╯
+╭─  EVENTS · all · 5 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+│ 03:41:00 sync    demo/blog    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                         tab pane   d docker   esc overview   ^p palette   ? all keys   q quit                          

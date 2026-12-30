@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ LOGS  demo / shop / shop-web-1 ───────────────────────────────────────────── following ─╮
+│   ▾  demo               ││   Detail    Diff    Compose    Activity    Log    Host    Container               │
+│    blog               2 ││                                                                                          │
+│    shop                 ││             o                               entrypoint  /docker-entrypoint.sh            │
+│   ▾  seashore           ││             shop-cache:/var/cache/nginx     exposes     80/tcp                           │
+│    gitea                ││ networks    shop_default, ingress           env names   PATH NGINX_VERSION NJS_VERSION   │
+│                          ││ command     /docker-entrypoint.sh nginx -g              NJS_RELEASE PKG_RELEASE          │
+│                          ││             daemon off;                                 DYNPKG_RELEASE                   │
+│                          ││                                                                                          │
+│                          ││ cpu         0.4%                            labels      org.opencontainers.image.source= │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││ memory      38.1 MiB  no limit                          https://github.com/nginxinc/dock │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀         ││                                                         er-nginx                         │
+│       ▀▀▀▀▀▀▀▀▀▀         ││                                                         org.opencontainers.image.version │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││                                                         =1.27.0                          │
+│       ▀▀▀▀▀▀▀▀▀          ││                                                         maintainer=NGINX Docker          │
+│       ▀▀▀▀▀▀▀▀           ││                                                         Maintainers                      │
+│       ▀▀▀▀▀▀▀▀▄          ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││ LOGS 5  last 200 · following                                                             │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││ 18:40:20   /docker-entrypoint.sh: Configuration complete; ready for start up             │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││ 18:40:21   [notice] 1#1: using the "epoll" event method                                  │
+│           ▀ ▀            ││ 18:40:22   [notice] 1#1: nginx/1.27.0                                                    │
+│        ▄▄▄▀ ▀▄▄▄▄        ││ 18:40:48 ┃ 2026/12/18 18:40:29 [error] upstream timed out (110: Connection timed out)    │
+│         seagull          ││ 18:40:58   10.0.0.5 - - "GET / HTTP/1.1" 200 615                                         │
+╰─────────────── f status ─╯╰────────────────────────────────────────────────────────── j/k scroll  L pause  / search ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                       tab pane   d docker   esc back to shop   ^p palette   ? all keys   q quit                        

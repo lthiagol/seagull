@@ -1,0 +1,9 @@
+/bin/
+/.cache/
+*.test
+seagull.yaml
+tui-draft.md
+tui-redesign.md
+tui-fixes.md
+/dist/
+PROGRESS.md

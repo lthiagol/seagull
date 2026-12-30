@@ -1,0 +1,2263 @@
+{
+ "aliasport": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "8080",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "x-p: &p '8080:80'\nservices:\n  a:\n    image: x\n    ports: [*p]\n"
+ },
+ "aliasport2": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "8080",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "x-p: &p {target: 80, published: '8080'}\nservices:\n  a:\n    image: x\n    ports: [*p]\n"
+ },
+ "aliasports": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "8080",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "x-p: &p ['8080:80']\nservices:\n  a:\n    image: x\n    ports: *p\n"
+ },
+ "cmd00": {
+  "service": {
+   "command": [
+    "echo",
+    "a b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo a\\\\ b\"\n"
+ },
+ "cmd01": {
+  "service": {
+   "command": [
+    "echo",
+    "a\"b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo \\\"a\\\\\\\"b\\\"\"\n"
+ },
+ "cmd02": {
+  "service": {
+   "command": [
+    "echo",
+    "a\\b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo 'a\\\\b'\"\n"
+ },
+ "cmd03": {
+  "service": {
+   "command": [
+    "echo",
+    "a\nb"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo \\\"a\\\\nb\\\"\"\n"
+ },
+ "cmd04": {
+  "service": {
+   "command": [
+    "echo",
+    "a\\b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo \\\"a\\\\\\\\b\\\"\"\n"
+ },
+ "cmd05": {
+  "service": {
+   "command": [
+    "echo",
+    "a\"b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo a\\\\\\\"b\"\n"
+ },
+ "cmd06": {
+  "service": {
+   "command": [
+    "echo",
+    "x",
+    "yzw"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo 'x' y'z'w\"\n"
+ },
+ "cmd07": {
+  "service": {
+   "command": [
+    "echo",
+    ""
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo \\\"\\\"\"\n"
+ },
+ "cmd08": {
+  "service": {
+   "command": [
+    "echo",
+    "a",
+    "b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo a\\tb\"\n"
+ },
+ "cmd09": {
+  "service": {
+   "command": [
+    "sh",
+    "-c",
+    "echo $HOME"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"sh -c \\\"echo $$HOME\\\"\"\n"
+ },
+ "cmd10": {
+  "service": {
+   "command": [
+    "echo",
+    "${A}"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo \\\"$${A}\\\"\"\n"
+ },
+ "cmd11": {
+  "service": {
+   "command": [
+    "echo",
+    "a",
+    "#",
+    "b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo a # b\"\n"
+ },
+ "cmd12": {
+  "service": {
+   "command": [
+    "echo",
+    "a#b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo a#b\"\n"
+ },
+ "cmd13": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo \\\"unterminated\"\n"
+ },
+ "cmd14": {
+  "service": {
+   "command": [
+    "lead",
+    "trail"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"  lead  trail  \"\n"
+ },
+ "cmd15": {
+  "service": {},
+  "yaml": "services:\n  a:\n    image: x\n    command: \"\"\n"
+ },
+ "cmd16": {
+  "service": {
+   "command": [
+    "a",
+    "b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a\\nb\"\n"
+ },
+ "cmd17": {
+  "service": {
+   "command": [
+    "a",
+    "b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a\\r\\nb\"\n"
+ },
+ "cmd18": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo a\\\\\"\n"
+ },
+ "cmd19": {
+  "service": {
+   "command": [
+    "echo",
+    "a"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"echo a ; b | c\"\n"
+ },
+ "cmdfold": {
+  "service": {
+   "command": [
+    "--foo",
+    "--baz"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: >\n      --foo\n      --baz\n"
+ },
+ "cmdlistempty": {
+  "service": {},
+  "yaml": "services:\n  a:\n    image: x\n    command: []\n"
+ },
+ "cmdlistnum": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    command: [sleep, 5, true, 1.10, 022]\n"
+ },
+ "cmdlit": {
+  "service": {
+   "command": [
+    "--foo",
+    "--baz"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: |\n      --foo\n      --baz\n"
+ },
+ "cmdlit2": {
+  "service": {
+   "command": [
+    "sh",
+    "-c",
+    "a\nb"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: |\n      sh -c 'a\n      b'\n"
+ },
+ "cmdnull": {
+  "service": {},
+  "yaml": "services:\n  a:\n    image: x\n    command:\n"
+ },
+ "cmdnum": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    command: 5\n"
+ },
+ "cmx00": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a && b\"\n"
+ },
+ "cmx01": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a & b\"\n"
+ },
+ "cmx02": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a > f\"\n"
+ },
+ "cmx03": {
+  "env": "A=1\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a (b)\"\n"
+ },
+ "cmx04": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a",
+    "`b`"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a `b`\"\n"
+ },
+ "cmx05": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a",
+    "$(b)"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a $$(b)\"\n"
+ },
+ "cmx06": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a",
+    "b;c"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a 'b;c'\"\n"
+ },
+ "cmx07": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a",
+    "b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a b;\"\n"
+ },
+ "cmx08": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a<b\"\n"
+ },
+ "cmx09": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a\u00a0b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a\\u00a0b\"\n"
+ },
+ "cmx10": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a",
+    "\nb"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a \\\\\\nb\"\n"
+ },
+ "cmx11": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a",
+    "",
+    "b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a '' b\"\n"
+ },
+ "cmx12": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a",
+    "b$c"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a \\\"b\\\\$$c\\\"\"\n"
+ },
+ "cmx13": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a",
+    "$c"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a \\\\$$c\"\n"
+ },
+ "cmx14": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "${A}",
+    "b"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"$${A} b\"\n"
+ },
+ "cmx15": {
+  "env": "A=1\n",
+  "service": {
+   "command": [
+    "a",
+    "it's"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    command: \"a \\\"it's\\\"\"\n"
+ },
+ "cname": {
+  "env": "A=va\n",
+  "service": {
+   "container_name": "vax"
+  },
+  "yaml": "services:\n  a:\n    image: x\n    container_name: ${A}x\n"
+ },
+ "dependsstr": {
+  "error": true,
+  "yaml": "services:\n  db: {image: x}\n  a:\n    image: x\n    depends_on: db\n"
+ },
+ "dot00": {
+  "env": "A=\"l1\nl2\"\nB=x\n",
+  "service": {
+   "environment": {
+    "R": "[l1\nl2]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot01": {
+  "env": "A='l1\nl2'\nB=x\n",
+  "service": {
+   "environment": {
+    "R": "[l1\nl2]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot02": {
+  "env": "A=\"a # b\" # c\n",
+  "service": {
+   "environment": {
+    "R": "[a # b]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot03": {
+  "env": "A=a#b\n",
+  "service": {
+   "environment": {
+    "R": "[a#b]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot04": {
+  "env": "A=a #b\n",
+  "service": {
+   "environment": {
+    "R": "[a]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot05": {
+  "env": "export A=1\n",
+  "service": {
+   "environment": {
+    "R": "[1]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot06": {
+  "env": "A = 1\n",
+  "service": {
+   "environment": {
+    "R": "[1]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot07": {
+  "env": "A: 1\n",
+  "service": {
+   "environment": {
+    "R": "[1]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot08": {
+  "env": "A=\"x\\ny\"\n",
+  "service": {
+   "environment": {
+    "R": "[x\ny]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot09": {
+  "env": "A='$B'\nB=1\n",
+  "service": {
+   "environment": {
+    "R": "[$B]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot10": {
+  "env": "B=1\nA=$B-${B}\n",
+  "service": {
+   "environment": {
+    "R": "[1-1]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot11": {
+  "env": "B=1\nA=${C:-d}\n",
+  "service": {
+   "environment": {
+    "R": "[d]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot12": {
+  "env": "A=\n",
+  "service": {
+   "environment": {
+    "R": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot13": {
+  "env": "A\n",
+  "service": {
+   "environment": {
+    "R": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot14": {
+  "env": "A=\"x\"y\n",
+  "service": {
+   "environment": {
+    "R": "[x]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot15": {
+  "env": "A=x\\ y\n",
+  "service": {
+   "environment": {
+    "R": "[x\\ y]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot16": {
+  "env": "A=a\"b\"\n",
+  "service": {
+   "environment": {
+    "R": "[a\"b\"]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot17": {
+  "env": "A='it'\"s\"\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot18": {
+  "env": "A=\"$$x\"\n",
+  "service": {
+   "environment": {
+    "R": "[$x]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot19": {
+  "env": "A=$$x\n",
+  "service": {
+   "environment": {
+    "R": "[$x]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot20": {
+  "env": "\ufeffA=1\n",
+  "service": {
+   "environment": {
+    "R": "[1]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot21": {
+  "env": "A=1\r\n",
+  "service": {
+   "environment": {
+    "R": "[1]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot22": {
+  "env": "A=\"a\\$b\"\n",
+  "service": {
+   "environment": {
+    "R": "[a$b]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot23": {
+  "env": "A='a\\'b'\n",
+  "service": {
+   "environment": {
+    "R": "[a'b]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot24": {
+  "env": "A=x\\ny\n",
+  "service": {
+   "environment": {
+    "R": "[x\\ny]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dot25": {
+  "env": "A=1\nA=2\n",
+  "service": {
+   "environment": {
+    "R": "[2]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n"
+ },
+ "dox00": {
+  "env": "A=${\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox01": {
+  "env": "A=${B\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox02": {
+  "env": "A=$1\n",
+  "service": {
+   "environment": {
+    "R": "[$1]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox03": {
+  "env": "A=${1B}\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox04": {
+  "env": "A=${B-x+y}\n",
+  "service": {
+   "environment": {
+    "R": "[x+y]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox05": {
+  "env": "A=${B?no}\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox06": {
+  "env": "A=${B:-$C}\nC=1\n",
+  "service": {
+   "environment": {
+    "R": "[]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox07": {
+  "env": "junk line\nA=1\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox08": {
+  "env": "=x\nA=1\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox09": {
+  "env": "A B=1\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox10": {
+  "env": "A=\"open\nB=1\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox11": {
+  "env": "A='open\nB=1\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox12": {
+  "env": "# c\n\n  A=1  \n",
+  "service": {
+   "environment": {
+    "R": "[1]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox13": {
+  "env": "A=\"a\\qb\"\n",
+  "service": {
+   "environment": {
+    "R": "[a\\qb]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox14": {
+  "env": "A=\"a\\tb\"\n",
+  "service": {
+   "environment": {
+    "R": "[a\tb]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox15": {
+  "env": "A= 'x' # c\n",
+  "service": {
+   "environment": {
+    "R": "[x]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox16": {
+  "env": "A='x' y\n",
+  "service": {
+   "environment": {
+    "R": "[x]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox17": {
+  "env": "A=x # c # d\n",
+  "service": {
+   "environment": {
+    "R": "[x]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox18": {
+  "env": "A.b=1\nA=2\n",
+  "service": {
+   "environment": {
+    "R": "[2]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox19": {
+  "env": "A-b=1\nA=2\n",
+  "service": {
+   "environment": {
+    "R": "[2]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox20": {
+  "env": "A=\"l1\n# no comment\nl3\"\nB=x\n",
+  "service": {
+   "environment": {
+    "R": "[l1\n# no comment\nl3]",
+    "S": "[x]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox21": {
+  "env": "A=\"a\\\nb\"\n",
+  "service": {
+   "environment": {
+    "R": "[a\\\nb]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox22": {
+  "env": "export A\nA=3\n",
+  "service": {
+   "environment": {
+    "R": "[3]",
+    "S": "[]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox23": {
+  "env": "A=\"${B}\"\nB=1\n",
+  "service": {
+   "environment": {
+    "R": "[]",
+    "S": "[1]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox24": {
+  "env": "B=1\nA='${B}'\n",
+  "service": {
+   "environment": {
+    "R": "[${B}]",
+    "S": "[1]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dox25": {
+  "env": "B=1\nA=\"\\${B}\"\n",
+  "service": {
+   "environment": {
+    "R": "[${B}]",
+    "S": "[1]"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"[${A}]\"\n      S: \"[${B}]\"\n"
+ },
+ "dupdep": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    networks: [default, default]\n"
+ },
+ "dupkey": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    image: y\n"
+ },
+ "env00": {
+  "service": {
+   "environment": {
+    "V": "18"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 022\n"
+ },
+ "env01": {
+  "service": {
+   "environment": {
+    "V": "1.1"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 1.10\n"
+ },
+ "env02": {
+  "service": {
+   "environment": {
+    "V": "16"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 0x10\n"
+ },
+ "env03": {
+  "service": {
+   "environment": {
+    "V": "1000"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 1e3\n"
+ },
+ "env04": {
+  "service": {
+   "environment": {
+    "V": "true"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: true\n"
+ },
+ "env05": {
+  "service": {
+   "environment": {
+    "V": "yes"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: yes\n"
+ },
+ "env06": {
+  "service": {},
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: ~\n"
+ },
+ "env07": {
+  "service": {},
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: null\n"
+ },
+ "env08": {
+  "service": {
+   "environment": {
+    "V": "2024-01-02 00:00:00 +0000 UTC"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 2024-01-02\n"
+ },
+ "env09": {
+  "service": {
+   "environment": {
+    "V": "1000"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 1_000\n"
+ },
+ "env10": {
+  "service": {
+   "environment": {
+    "V": "15"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 0o17\n"
+ },
+ "env11": {
+  "service": {
+   "environment": {
+    "V": "0.5"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: .5\n"
+ },
+ "env12": {
+  "service": {
+   "environment": {
+    "V": "1"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 1.0\n"
+ },
+ "env13": {
+  "service": {
+   "environment": {
+    "V": "-0"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: -0\n"
+ },
+ "env14": {
+  "service": {
+   "environment": {
+    "V": "true"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: TRUE\n"
+ },
+ "env15": {
+  "service": {
+   "environment": {
+    "V": "No"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: No\n"
+ },
+ "env16": {
+  "service": {
+   "environment": {
+    "V": "12345678901234567890"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 12345678901234567890\n"
+ },
+ "env17": {
+  "service": {
+   "environment": {
+    "V": "110"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 1.10e2\n"
+ },
+ "env18": {
+  "service": {
+   "environment": {
+    "V": "022"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: \"022\"\n"
+ },
+ "env19": {
+  "service": {
+   "environment": {
+    "V": "1000000"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 1000000\n"
+ },
+ "env20": {
+  "service": {
+   "environment": {
+    "V": "1e+21"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 1e21\n"
+ },
+ "env21": {
+  "service": {
+   "environment": {
+    "V": "0.1"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 0.1\n"
+ },
+ "env22": {
+  "service": {
+   "environment": {
+    "V": "5"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: +5\n"
+ },
+ "env23": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: .inf\n"
+ },
+ "envbare": {
+  "env": "A=va\n",
+  "service": {
+   "environment": {
+    "A": "va"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment: [A, NOPE]\n"
+ },
+ "envdup": {
+  "service": {
+   "environment": {
+    "K": "b"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment: [K=a, K=b]\n"
+ },
+ "envl00": {
+  "service": {
+   "environment": {
+    "V": "022"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=022\n"
+ },
+ "envl01": {
+  "service": {
+   "environment": {
+    "V": "1.10"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=1.10\n"
+ },
+ "envl02": {
+  "service": {
+   "environment": {
+    "V": "0x10"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=0x10\n"
+ },
+ "envl03": {
+  "service": {
+   "environment": {
+    "V": "1e3"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=1e3\n"
+ },
+ "envl04": {
+  "service": {
+   "environment": {
+    "V": "true"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=true\n"
+ },
+ "envl05": {
+  "service": {
+   "environment": {
+    "V": "yes"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=yes\n"
+ },
+ "envl06": {
+  "service": {
+   "environment": {
+    "V": "~"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=~\n"
+ },
+ "envl07": {
+  "service": {
+   "environment": {
+    "V": "null"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=null\n"
+ },
+ "envl08": {
+  "service": {
+   "environment": {
+    "V": "2024-01-02"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=2024-01-02\n"
+ },
+ "envl09": {
+  "service": {
+   "environment": {
+    "V": "1_000"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=1_000\n"
+ },
+ "envl10": {
+  "service": {
+   "environment": {
+    "V": "0o17"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=0o17\n"
+ },
+ "envl11": {
+  "service": {
+   "environment": {
+    "V": ".5"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=.5\n"
+ },
+ "envl12": {
+  "service": {
+   "environment": {
+    "V": "1.0"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=1.0\n"
+ },
+ "envl13": {
+  "service": {
+   "environment": {
+    "V": "-0"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=-0\n"
+ },
+ "envl14": {
+  "service": {
+   "environment": {
+    "V": "TRUE"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=TRUE\n"
+ },
+ "envl15": {
+  "service": {
+   "environment": {
+    "V": "No"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=No\n"
+ },
+ "envl16": {
+  "service": {
+   "environment": {
+    "V": "12345678901234567890"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=12345678901234567890\n"
+ },
+ "envl17": {
+  "service": {
+   "environment": {
+    "V": "1.10e2"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=1.10e2\n"
+ },
+ "envl18": {
+  "service": {
+   "environment": {
+    "V": "022"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=022\n"
+ },
+ "envl19": {
+  "service": {
+   "environment": {
+    "V": "1000000"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=1000000\n"
+ },
+ "envl20": {
+  "service": {
+   "environment": {
+    "V": "1e21"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=1e21\n"
+ },
+ "envl21": {
+  "service": {
+   "environment": {
+    "V": "0.1"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=0.1\n"
+ },
+ "envl22": {
+  "service": {
+   "environment": {
+    "V": "+5"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=+5\n"
+ },
+ "envl23": {
+  "service": {
+   "environment": {
+    "V": ".inf"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      - V=.inf\n"
+ },
+ "envnull": {
+  "env": "A=va\n",
+  "service": {
+   "environment": {
+    "A": "va"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      A:\n      NOPE:\n"
+ },
+ "envordr": {
+  "env": "K=e\n",
+  "service": {
+   "environment": {
+    "K": "e"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment: [K=a, K]\n"
+ },
+ "envordr2": {
+  "env": "K=e\n",
+  "service": {
+   "environment": {
+    "K": "a"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment: [K, K=a]\n"
+ },
+ "envordr3": {
+  "service": {},
+  "yaml": "services:\n  a:\n    image: x\n    environment: [K=a, K]\n"
+ },
+ "epfold": {
+  "service": {
+   "entrypoint": [
+    "/bin/sh",
+    "-c"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    entrypoint: >\n      /bin/sh\n      -c\n"
+ },
+ "epstr": {
+  "service": {
+   "entrypoint": [
+    "/bin/sh",
+    "-c",
+    "x y"
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    entrypoint: /bin/sh -c 'x y'\n"
+ },
+ "extrans": {
+  "service": {
+   "networks": [
+    "n"
+   ]
+  },
+  "yaml": "networks:\n  n: {external: true, name: real}\nservices:\n  a:\n    image: x\n    networks: [n]\n"
+ },
+ "int00": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "a+b"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V-a+b}\"\n"
+ },
+ "int01": {
+  "env": "A=va\nE=\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V?a-b}\"\n"
+ },
+ "int02": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "a:-b"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V-a:-b}\"\n"
+ },
+ "int03": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "a?b"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V:-a?b}\"\n"
+ },
+ "int04": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "a:?b"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V:-a:?b}\"\n"
+ },
+ "int05": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "va"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${A-${B:-x}}\"\n"
+ },
+ "int06": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "va"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${A:-${B-x}}\"\n"
+ },
+ "int07": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "va"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${A-b:-c}\"\n"
+ },
+ "int08": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "x-y"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${A:+x-y}\"\n"
+ },
+ "int09": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "x:-y"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${A+x:-y}\"\n"
+ },
+ "int10": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": ""
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V:+x-y}\"\n"
+ },
+ "int11": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "d"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${E:-d}\"\n"
+ },
+ "int12": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": ""
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${E-d}\"\n"
+ },
+ "int13": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": ""
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${E:+d}\"\n"
+ },
+ "int14": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "d"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${E+d}\"\n"
+ },
+ "int15": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "va"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V:-${W:-${A}}}\"\n"
+ },
+ "int16": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "va"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"$A$B\"\n"
+ },
+ "int17": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "$A"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"$$A\"\n"
+ },
+ "int18": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "vab"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${A}b\"\n"
+ },
+ "int19": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "$1"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"$1\"\n"
+ },
+ "int20": {
+  "env": "A=va\nE=\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${\"\n"
+ },
+ "int21": {
+  "env": "A=va\nE=\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${}\"\n"
+ },
+ "int22": {
+  "env": "A=va\nE=\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${1A}\"\n"
+ },
+ "int23": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "va-b"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"$A-b\"\n"
+ },
+ "int24": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "a$"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"a$\"\n"
+ },
+ "int25": {
+  "env": "A=va\nE=\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${A b}\"\n"
+ },
+ "int26": {
+  "env": "A=va\nE=\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${A\"\n"
+ },
+ "int27": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": ""
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V:-}\"\n"
+ },
+ "int28": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "va"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${A:?m-n}\"\n"
+ },
+ "int29": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "}"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V-}}\"\n"
+ },
+ "int30": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "{}"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V:-{}}\"\n"
+ },
+ "int31": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "$"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"$\"\n"
+ },
+ "int32": {
+  "env": "A=va\nE=\n",
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${A.b}\"\n"
+ },
+ "int33": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "$-x"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"$-x\"\n"
+ },
+ "int34": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "${A}"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"$${A}\"\n"
+ },
+ "int35": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "$x"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V:-$$x}\"\n"
+ },
+ "int36": {
+  "env": "A=va\nE=\n",
+  "service": {
+   "environment": {
+    "R": "ab}"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      R: \"${V:-a}b}\"\n"
+ },
+ "lab00": {
+  "service": {
+   "labels": {
+    "V": "18"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 022\n"
+ },
+ "lab01": {
+  "service": {
+   "labels": {
+    "V": "1.1"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 1.10\n"
+ },
+ "lab02": {
+  "service": {
+   "labels": {
+    "V": "16"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 0x10\n"
+ },
+ "lab03": {
+  "service": {
+   "labels": {
+    "V": "1000"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 1e3\n"
+ },
+ "lab04": {
+  "service": {
+   "labels": {
+    "V": "true"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: true\n"
+ },
+ "lab05": {
+  "service": {
+   "labels": {
+    "V": "yes"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: yes\n"
+ },
+ "lab06": {
+  "service": {
+   "labels": {
+    "V": ""
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: ~\n"
+ },
+ "lab07": {
+  "service": {
+   "labels": {
+    "V": ""
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: null\n"
+ },
+ "lab08": {
+  "service": {
+   "labels": {
+    "V": "2024-01-02 00:00:00 +0000 UTC"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 2024-01-02\n"
+ },
+ "lab09": {
+  "service": {
+   "labels": {
+    "V": "1000"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 1_000\n"
+ },
+ "lab10": {
+  "service": {
+   "labels": {
+    "V": "15"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 0o17\n"
+ },
+ "lab11": {
+  "service": {
+   "labels": {
+    "V": "0.5"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: .5\n"
+ },
+ "lab12": {
+  "service": {
+   "labels": {
+    "V": "1"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 1.0\n"
+ },
+ "lab13": {
+  "service": {
+   "labels": {
+    "V": "-0"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: -0\n"
+ },
+ "lab14": {
+  "service": {
+   "labels": {
+    "V": "true"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: TRUE\n"
+ },
+ "lab15": {
+  "service": {
+   "labels": {
+    "V": "No"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: No\n"
+ },
+ "lab16": {
+  "service": {
+   "labels": {
+    "V": "12345678901234567890"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 12345678901234567890\n"
+ },
+ "lab17": {
+  "service": {
+   "labels": {
+    "V": "110"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 1.10e2\n"
+ },
+ "lab18": {
+  "service": {
+   "labels": {
+    "V": "022"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: \"022\"\n"
+ },
+ "lab19": {
+  "service": {
+   "labels": {
+    "V": "1000000"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 1000000\n"
+ },
+ "lab20": {
+  "service": {
+   "labels": {
+    "V": "1e+21"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 1e21\n"
+ },
+ "lab21": {
+  "service": {
+   "labels": {
+    "V": "0.1"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: 0.1\n"
+ },
+ "lab22": {
+  "service": {
+   "labels": {
+    "V": "5"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: +5\n"
+ },
+ "lab23": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      V: .inf\n"
+ },
+ "labb0": {
+  "service": {
+   "labels": {
+    "foo": ""
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels: [\"foo\"]\n"
+ },
+ "labb1": {
+  "service": {
+   "labels": {
+    "foo": ""
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels: [\"foo=\"]\n"
+ },
+ "labb2": {
+  "service": {
+   "labels": {
+    "foo": "x"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels: [\"foo=x\"]\n"
+ },
+ "labdup": {
+  "service": {
+   "labels": {
+    "foo": "x"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels: [foo, foo=x]\n"
+ },
+ "labdup2": {
+  "service": {
+   "labels": {
+    "foo": ""
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels: [foo=x, foo]\n"
+ },
+ "labnull": {
+  "service": {
+   "labels": {
+    "foo": ""
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    labels:\n      foo:\n"
+ },
+ "merge": {
+  "service": {
+   "depends_on": [
+    "c",
+    "db"
+   ]
+  },
+  "yaml": "x-d: &d\n  db: {condition: service_started}\nservices:\n  db: {image: x}\n  c: {image: x}\n  a:\n    image: x\n    depends_on:\n      <<: *d\n      c: {condition: service_started}\n"
+ },
+ "mergeenv": {
+  "service": {
+   "environment": {
+    "A": "1",
+    "B": "3"
+   }
+  },
+  "yaml": "x-e: &e {A: '1', B: '2'}\nservices:\n  a:\n    image: x\n    environment:\n      <<: *e\n      B: '3'\n"
+ },
+ "mergenet": {
+  "service": {
+   "networks": [
+    "n1",
+    "n2"
+   ]
+  },
+  "yaml": "x-n: &n\n  n1: {}\nnetworks: {n1: {}, n2: {}}\nservices:\n  a:\n    image: x\n    networks:\n      <<: *n\n      n2: {}\n"
+ },
+ "mergesvc": {
+  "service": {
+   "restart": "always"
+  },
+  "yaml": "x-s: &s {image: y, restart: always}\nservices:\n  a:\n    <<: *s\n    image: x\n"
+ },
+ "port00": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "8000-8010",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"8000-8010:80/\"]\n"
+ },
+ "port01": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"80/\"]\n"
+ },
+ "port02": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "udp",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"80/UDP\"]\n"
+ },
+ "port03": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "8000-8001",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"8000-8001:80\"]\n"
+ },
+ "port04": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "8000",
+     "target": 80
+    },
+    {
+     "protocol": "tcp",
+     "published": "8001",
+     "target": 81
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"8000-8001:80-81\"]\n"
+ },
+ "port05": {
+  "service": {
+   "ports": [
+    {
+     "host_ip": "127.0.0.1",
+     "protocol": "tcp",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"127.0.0.1::80\"]\n"
+ },
+ "port06": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "0",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"0:80\"]\n"
+ },
+ "port07": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "sctp",
+     "published": "8080",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"8080:80/sctp\"]\n"
+ },
+ "port08": {
+  "service": {
+   "ports": [
+    {
+     "host_ip": "::1",
+     "protocol": "tcp",
+     "published": "8080",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"[::1]:8080:80\"]\n"
+ },
+ "port09": {
+  "service": {
+   "ports": [
+    {
+     "host_ip": "::1",
+     "protocol": "tcp",
+     "published": "8080",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"::1:8080:80\"]\n"
+ },
+ "port10": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"8000-8002:80-81\"]\n"
+ },
+ "port11": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "target": 80
+    },
+    {
+     "protocol": "tcp",
+     "target": 81
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"80-81\"]\n"
+ },
+ "port12": {
+  "service": {
+   "ports": [
+    {
+     "host_ip": "0.0.0.0",
+     "protocol": "tcp",
+     "published": "80",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"0.0.0.0:80:80\"]\n"
+ },
+ "port13": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"65536:80\"]\n"
+ },
+ "port14": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"0\"]\n"
+ },
+ "port15": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\":80\"]\n"
+ },
+ "port16": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"80:\"]\n"
+ },
+ "port17": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"127.0.0.1:80\"]\n"
+ },
+ "port18": {
+  "error": true,
+  "yaml": "services:\n  a:\n    image: x\n    ports: [\"8080:80-81\"]\n"
+ },
+ "portdup": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "80",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: ['80:80','80:80']\n"
+ },
+ "portint": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "target": 80
+    },
+    {
+     "protocol": "tcp",
+     "target": 443
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [80, 443]\n"
+ },
+ "portlong": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "UDP",
+     "published": "8080",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [{target: 80, published: 8080, protocol: UDP}]\n"
+ },
+ "portlongr": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "8080-8081",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: [{target: 80, published: '8080-8081'}]\n"
+ },
+ "portmix": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "80",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: ['80:80', {target: 80, published: '80'}]\n"
+ },
+ "portrng": {
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "8000",
+     "target": 80
+    },
+    {
+     "protocol": "tcp",
+     "published": "8001",
+     "target": 81
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: ['8000-8001:80-81', '8000:80']\n"
+ },
+ "restartno": {
+  "service": {
+   "restart": "no"
+  },
+  "yaml": "services:\n  a:\n    image: x\n    restart: no\n"
+ },
+ "restarton": {
+  "service": {
+   "restart": "on-failure:3"
+  },
+  "yaml": "services:\n  a:\n    image: x\n    restart: on-failure:3\n"
+ },
+ "restartq": {
+  "service": {
+   "restart": "no"
+  },
+  "yaml": "services:\n  a:\n    image: x\n    restart: 'no'\n"
+ },
+ "typ0": {
+  "env": "N=022\nT=true\nZ=\n",
+  "service": {
+   "environment": {
+    "V": "022"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: ${N}\n"
+ },
+ "typ1": {
+  "env": "N=022\nT=true\nZ=\n",
+  "service": {
+   "environment": {
+    "V": "0220"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: ${N}0\n"
+ },
+ "typ2": {
+  "env": "N=022\nT=true\nZ=\n",
+  "service": {
+   "environment": {
+    "V": "022"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: \"${N}\"\n"
+ },
+ "typ3": {
+  "env": "N=022\nT=true\nZ=\n",
+  "service": {
+   "environment": {
+    "V": "0022"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: 0${N}\n"
+ },
+ "typ4": {
+  "env": "N=022\nT=true\nZ=\n",
+  "service": {
+   "environment": {
+    "V": "true"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: ${T}\n"
+ },
+ "typ5": {
+  "env": "N=022\nT=true\nZ=\n",
+  "service": {
+   "environment": {
+    "V": ""
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: ${Z}\n"
+ },
+ "typ6": {
+  "env": "N=022\nT=true\nZ=\n",
+  "service": {
+   "environment": {
+    "V": "022"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: !!str 022\n"
+ },
+ "typ7": {
+  "env": "N=022\nT=true\nZ=\n",
+  "service": {
+   "environment": {
+    "V": "22"
+   }
+  },
+  "yaml": "services:\n  a:\n    image: x\n    environment:\n      V: !!int '22'\n"
+ },
+ "vartypport": {
+  "env": "P=8080\n",
+  "service": {
+   "ports": [
+    {
+     "protocol": "tcp",
+     "published": "8080",
+     "target": 80
+    }
+   ]
+  },
+  "yaml": "services:\n  a:\n    image: x\n    ports: ['${P}:80']\n"
+ },
+ "vol": {
+  "service": {},
+  "yaml": "services:\n  a:\n    image: x\n    volumes: ['./a:/b', '/c', '/d:/e:ro,Z', '~/x:/y']\n"
+ }
+}

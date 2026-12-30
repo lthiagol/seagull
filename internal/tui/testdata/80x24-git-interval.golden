@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ────────────────────────────────────╮
+│   ▾  demo               ││   Detail                                   │
+│   blog               2 ││                                                  │
+│    shop                 ││  2 changes to apply     missing                 │
+│   ▾  seashore           ││                                                  │
+│   ╭─ Git interval · demo ────────────────────────────────────────────────╮   │
+│   │                                                                      │   │
+│   │  all apps    30m▏                                                    │   │
+│   │  blog        (uses all apps)                                         │   │
+│   │                                                                      │   │
+│   │  How often seagull fetches from git. Containers are checked every    │   │
+│   │  30 seconds. s syncs an app now.                                     │── │
+│   │                                                                      │r… │
+│   │                                                                      │r… │
+│   │  tab next   enter save   esc cancel                                  │   │
+│   ╰──────────────────────────────────────────────────────────────────────╯   │
+│         seagull          ││ none                                             │
+╰─── enter open  / filter ─╯╰─────────────────── s sync  r refresh  a actions ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys    

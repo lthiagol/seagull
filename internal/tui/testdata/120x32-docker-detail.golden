@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ ops-agent-1 · demo ─────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││ owner       compose ops                                                                  │
+│    blog               2 ││ state       running  3h                                                                  │
+│    shop                 ││ health      no healthcheck                                                               │
+│   ▾  seashore           ││ image       redis:7  c3d2e1f0a9b8                                                        │
+│    gitea                ││ ports       —                                                                            │
+│                          ││ volumes     —                                                                            │
+│                          ││ networks    ops_default                                                                  │
+│                          ││                                                                                          │
+│                          ││ cpu 0.8%     memory 7.0 MiB  no limit     pids 6     net ↓ 41.0 KiB  ↑ 8.9 KiB           │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││ block r 0 B  w 4.0 MiB                                                                   │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀         ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀▀         ││ LOGS 3  following                                                                        │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││ 18:39:30   Server initialized                                                            │
+│       ▀▀▀▀▀▀▀▀▀          ││ 18:39:45 ┃ WARNING Memory overcommit must be enabled! Without it, a background save may… │
+│       ▀▀▀▀▀▀▀▀           ││ 18:40:40   DB saved on disk                                                              │
+│       ▀▀▀▀▀▀▀▀▄          ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││                                                                                          │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││                                                                                          │
+│           ▀ ▀            ││                                                                                          │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                          │
+│         seagull          ││                                                                                          │
+╰──────────────────────────╯╰────────────────────────────────────────────────── ←/→ kind  f filter  / search  L pause ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                            tab pane   d apps   esc back   ^p palette   ? all keys   q quit                             

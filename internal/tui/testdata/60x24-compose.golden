@@ -1,0 +1,24 @@
+  seagull     blog                                        
+╭─ demo / blog ────────────────────────────────────────────╮
+│   Detail    Diff 2    Compose    Activity    Log  › │
+│                                                          │
+│ COMPOSE  blog/docker-compose.yml · rendered · ▌ marks w… │
+│                                                          │
+│   1   name: blog                                         │
+│   2   services:                                          │
+│   3 ▌   web:                                             │
+│   4 ▌     image: nginx:1.27-alpine                       │
+│   5 ▌     command: ["sh", "-c", "exec nginx -g 'daemon … │
+│   6 ▌     environment:                                   │
+│   7         FOO: bar                                     │
+│   8         NEW_KEY: "1"                                 │
+│   9         DB_PASSWORD: '***'                           │
+│  10 ▌     ports:                                         │
+│  11         - 127.0.0.1:8080:80                          │
+│  12 ▌     restart: unless-stopped                        │
+│  13 ▌   db:                                              │
+│  14       image: postgres:16 # pinned                    │
+│  15 ▌     labels:                                        │
+│  16         tier: data                                   │
+╰─────────── j/k move  v raw  / search  s sync  r refresh ─╯
+    tab pane   e events   esc back   ^p run   ? all keys    

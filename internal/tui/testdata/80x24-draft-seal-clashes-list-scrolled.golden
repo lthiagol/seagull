@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ A╭─ Seal ledger · 6 clashes block it ───────────────────────────────────╮───╮
+│   │                                                                      │   │
+│   │  ✗ port 8080/tcp is also published by app shop: publish another      │   │
+│   │    host port                                                         │   │
+│   │  ✗ container_name "shop-web" is also used by app shop on host demo:  │   │
+│  │    rename the container                                              │   │
+│   │  ✗ port 8443/tcp is also published by app shop: publish another      │   │
+│   │    host port                                                         │   │
+│   │  ✗ bind source /srv/shop/data is also mounted by app shop: bind a    │   │
+│   │    folder of its own outside the checkout, or mount it read-only     │   │
+│   │    (:ro)                                                             │   │
+│   │  ✗ traefik host shop.example.net is also routed by app shop: change  │   │
+│   │    the host name                                                     │ed │
+│   │  ✗ external volume cache is also used by app blog: give the draft    │   │
+│   │    its own volume                                                    │   │
+│   │  · external network proxy is also used by app blog: shared on        │   │
+│   │    purpose, not blocked                                              │   │
+╰───│                                                                      │h ─╯
+╭─ │  Rename what one marked ✗ names, or the seal is refused.             │l ─╮
+│ 18│                                                                      │   │
+│ 18│  enter back   esc back                                               │   │
+╰───╰──────────────────────────────────────────────────────────────────────╯───╯
+   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys    

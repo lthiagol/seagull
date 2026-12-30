@@ -1,0 +1,9 @@
+.git
+.gitea
+.cache
+bin
+dist
+**/*_test.go
+**/*.md
+**/.env*
+/seagull.yaml

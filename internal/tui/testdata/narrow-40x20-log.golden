@@ -1,0 +1,20 @@
+  seagull     shop                    
+╭─ de… / shop ·  shop-w… ─ following ─╮
+│ ‹   Activity    Log    Host       │
+│                                      │
+│ 18:40:20   /docker-entrypoint.sh: C… │
+│ 18:40:21   [notice] 1#1: using the … │
+│ 18:40:22   [notice] 1#1: nginx/1.27… │
+│ 18:40:48 ┃ 2026/12/18 18:40:29 [err… │
+│ 18:40:58   10.0.0.5 - - "GET / HTTP… │
+│                                      │
+│                                      │
+│                                      │
+│                                      │
+│                                      │
+│                                      │
+│                                      │
+│                                      │
+│                                      │
+╰───────── L pause  s sync  r refresh ─╯
+     esc back   ^p run   ? all keys     

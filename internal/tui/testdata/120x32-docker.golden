@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Docker · 2 hosts ─────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││  Containers 8    Images 5    Volumes 3    Networks 3                                     │
+│    blog               2 ││                                                                                          │
+│    shop                 ││ host      container             owner           state    health     image                │
+│   ▾  seashore           ││ ──────────────────────────────────────────────────────────────────────────────────────── │
+│    gitea                ││ demo      blog-db-1             blog            exited   —          postgres:16          │
+│                          ││           blog-feature-x-web-1  blog-feature-x  running  —          nginx:1.27-alpine    │
+│                          ││           blog-web-1            blog            running  unhealthy  nginx:1.27-alpine    │
+│                          ││           cache-tmp             —               exited   —          redis:7              │
+│                          ││           ledger-web-1          ledger          running  —          nginx:1.28           │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││           ops-agent-1           compose ops     running  —          redis:7              │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀         ││           shop-web-1            shop            running  healthy    nginx:1.27-alpine    │
+│       ▀▀▀▀▀▀▀▀▀▀         ││ seashore  gitea                 gitea           running  —          gitea/gitea:1.22     │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││                                                                                          │
+│       ▀▀▀▀▀▀▀▀▀          ││ NOT USED BY ANY CONTAINER 3  images, volumes and networks · seagull never removes these… │
+│       ▀▀▀▀▀▀▀▀           ││ host  kind     name                     size     project  age                            │
+│       ▀▀▀▀▀▀▀▀▄          ││ ──────────────────────────────────────────────────────────────────────────────────────── │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││ demo  image    <untagged> 7e2f0a9c1b3d  8.6 MiB  —        90d                            │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││       volume   old-cache                4.0 KiB  —        31d                            │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││       network  old_net                  —        old      31d                            │
+│           ▀ ▀            ││                                                                                          │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                          │
+│         seagull          ││                                                                                          │
+╰──────────────────────────╯╰───────────────────────────────────── j/k move  enter open  ←/→ kind  f filter  / search ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                                  tab pane   d apps   ^p palette   ? all keys   q quit                                  

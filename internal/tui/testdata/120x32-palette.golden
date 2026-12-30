@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS ╭─ Go to or run ───────────────────────────────────────────────────────────────────────────────────────╮───────╮
+│   ▾  │                                                                                                      │       │
+│   bl│  › gi▏                                                                                               │       │
+│    sh│                                                                                                      │       │
+│   ▾  │  GO TO                                                                                               │       │
+│    gi│    gitea                             seashore · synced                                             │       │
+│       │                                                                                                      │       │
+│       │  SEAGULL                                                                                             │       │
+│       │    · Git interval                      demo: 30m                                               i     │       │
+│       │    · Git credentials                                                                           C     │       │
+│    ▀▄ │    · Go to the Overview                                                                        0     │       │
+│     ▀▀│                                                                                                      │────── │
+│       │                                                                                                      │       │
+│  ▄▀▀▀▀│                                                                                                      │       │
+│       │                                                                                                      │       │
+│       │                                                                                                      │       │
+│       │                                                                                                      │       │
+│       │                                                                                                      │       │
+│       │                                                                                                      │       │
+│       │                                                                                                      │       │
+│       │                                                                                                      │       │
+│       │                                                                                                      │       │
+│       │                                                                                                      │       │
+╰─── ent│                                                                                                      │tions ─╯
+╭─  EVE│                                                                                                      │ tail ─╮
+│ 18:38:│                                                                                                      │       │
+│ 18:39:│                                                                                                      │       │
+│ 18:40:│                                                                                                      │       │
+│ 18:41:│  ↑/↓ move   enter run   esc close                                                                    │       │
+╰───────╰──────────────────────────────────────────────────────────────────────────────────────────────────────╯───────╯
+                   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys   q quit                   

@@ -1,0 +1,6 @@
+#!/bin/sh
+# One attach connection: ssh's stdin and stdout to seagull's socket, like
+# `seagull dial-stdio`.
+sock=/run/seagull/seagull.sock
+[ -S "$sock" ] || { echo "no socket at $sock: is the seagull container running?" >&2; exit 1; }
+exec socat - "UNIX-CONNECT:$sock"

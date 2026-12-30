@@ -1,0 +1,24 @@
+  seagull     blog                                        
+╭─ demo / blog ────────────────────────────────────────────╮
+│   Detail    Diff 2    Compose    Activity    Log  › │
+│                                                          │
+│  2 changes to apply     missing                         │
+│                                                          │
+│ git every   30m                                          │
+│ checked     18:40                                        │
+│ auto-sync   on                                           │
+│                                                          │
+│ PENDING CHANGES 2  live now → what git says              │
+│          container field   live now    in git            │
+│ ──────────────────────────────────────────────────────── │
+│  create web       service not running a new service     │
+│  create db        service not running a new service     │
+│                                                          │
+│ CONTAINERS 0                                             │
+│ none                                                     │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+╰─────────────────────────── s sync  r refresh  a actions ─╯
+    tab pane   e events   esc back   ^p run   ? all keys    

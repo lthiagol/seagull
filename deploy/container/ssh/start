@@ -1,0 +1,16 @@
+#!/bin/sh
+# Writes the keys sshd reads, then runs it. The host key is kept in the /keys
+# volume, so clients see the same one after an upgrade.
+set -eu
+umask 077
+public-keys >/etc/ssh/authorized_keys
+chmod 0644 /etc/ssh/authorized_keys
+if [ ! -s /keys/host_key ]; then
+	rm -f /keys/new /keys/new.pub
+	ssh-keygen -q -t ed25519 -N '' -C seagull-ssh -f /keys/new
+	mv /keys/new /keys/host_key
+	rm -f /keys/new.pub
+fi
+cp /keys/host_key /etc/ssh/host_key
+echo "host key: $(ssh-keygen -lf /etc/ssh/host_key)"
+exec /usr/sbin/sshd -D -e

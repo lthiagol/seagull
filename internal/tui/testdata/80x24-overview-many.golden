@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    lakeside ● 5  ›      live · 18:41
+╭─ APPS 15 ────────────────╮╭─  Overview ─────────────────────────────────────╮
+│   ▾ lakeside·ssh ●       ││                                                  │
+│     ▾  demo             ││ NEEDS ATTENTION 12                               │
+│      ledger-1           ││  seashore      host          unreachable for 9… │
+│      ledger-2         3 ││  ledger-4      lakeside/de…  sync failed at 16… │
+│      ledger-3          ││  ledger-6      lakeside/de…  degraded · web is… │
+│      ledger-4       err ││  ledger-2      lakeside/de…  3 changes to appl… │
+│      ledger-5          ││  ledger-11     lakeside/ed…  1 change to apply… │
+│      ledger-6           ││  ledger-8      lakeside/ed…  1 change waits fo… │
+│     ▾  edge             ││  ledger-7      lakeside/ed…  paused · P resume… │
+│      ledger-7          ││  ledger-12     lakeside/ed…  1 warning · bind … │
+│      ledger-8         1 ││  lakeside/de…  host          2 orphaned resour… │
+│     ⠋ ledger-9           ││  lakeside/ed…  host          1 orphaned resour… │
+│      ledger-10          ││  orphans                     orphan scan incom… │
+│      ledger-11        1 ││  apps                        1 app not reconci… │
+│      ledger-12         ││                                                  │
+│   ▾  seashore ○ !       ││                                                  │
+╰───── / filter  f status ─╯╰──────────────── j/k move  enter open  o orphans ─╯
+╭─  EVENTS · all · 3 ────────────────────────────────────────────────── tail ─╮
+│ 18:31:00 check   seashore/ledger-14     Synced    no changes                 │
+│ 18:40:00 sync    lakeside/demo/ledger-4 Error     compose up: exit status 1  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+      tab pane   ←/→ screen   d docker   ^p palette   ? all keys   q quit       

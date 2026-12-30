@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ────────────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││   Detail    Diff 2    Compose    Activity    Log    Host                           │
+│   blog               2 ││                                                                                          │
+│    shop              ╭─ Seal blog-draft · 6 clashes block it ───────────────────────────────╮                       │
+│    DRAFTS 1          │                                                                      │                       │
+│   ▾  seashore        │  ✗ port 8080/tcp is also published by app shop: publish another      │                       │
+│    gitea             │    host port                                                         │                       │
+│                       │  ✗ container_name "shop-web" is also used by app shop on host demo:  │                       │
+│                       │    rename the container                                              │                       │
+│                       │  ✗ port 8443/tcp is also published by app shop: publish another      │                       │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀     │    host port                                                         │                       │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀      │  ✗ bind source /srv/shop/data is also mounted by app shop: bind a    │────────────────────── │
+│       ▀▀▀▀▀▀▀▀▀▀      │    folder of its own outside the checkout, or mount it read-only     │                       │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄      │    (:ro)                                                             │                       │
+│       ▀▀▀▀▀▀▀▀▀       │  ✗ traefik host shop.example.net is also routed by app shop: change  │                       │
+│       ▀▀▀▀▀▀▀▀        │    the host name                                                     │                       │
+│       ▀▀▀▀▀▀▀▀▄       │  ✗ external volume cache is also used by app blog: give the draft    │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀│    its own volume                                                    │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ │  · external network proxy is also used by app blog: shared on        │                       │
+│        ▀▀▀▀▀▀▀▀▀▀▀    │    purpose, not blocked                                              │──────────────────────╮│
+│           ▀ ▀         │                                                                      │t · create            ││
+│        ▄▄▄▀ ▀▄▄▄▄     │  Rename what one marked ✗ names, or the seal is refused.             │draft created from b… ││
+│         seagull       │                                                                      │──────────────────────╯│
+╰─── enter open  / filte│                                                                      │ r refresh  a actions ─╯
+╭─  EVENTS · all · 4 ──│  enter close                                                         │──────────────── tail ─╮
+│ 18:38:00 check   demo/╰──────────────────────────────────────────────────────────────────────╯                       │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys   q quit                   

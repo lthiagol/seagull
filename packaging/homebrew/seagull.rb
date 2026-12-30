@@ -1,0 +1,18 @@
+class Seagull < Formula
+  desc "GitOps for docker hosts, in your terminal"
+  homepage "https://github.com/lthiagol/seagull"
+  url "@URL@"
+  sha256 "@SHA256@"
+  license "MIT"
+
+  depends_on "go" => :build
+
+  def install
+    ENV["CGO_ENABLED"] = "0"
+    system "go", "build", *std_go_args(ldflags: "-s -w -X main.version=v#{version}"), "./cmd/seagull"
+  end
+
+  test do
+    assert_match "v#{version}", shell_output("#{bin}/seagull version")
+  end
+end

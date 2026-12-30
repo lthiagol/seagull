@@ -1,0 +1,20 @@
+  seagull     blog                    
+╭─ demo / blog ────────────────────────╮
+│   Detail    Diff 2    Compose  ›  │
+│                                      │
+│  2 changes to apply     missing     │
+│                                      │
+│ git every   30m                      │
+│ checked     18:40                    │
+│ auto-sync   on                       │
+│                                      │
+│ PENDING CHANGES 2  live now → what … │
+│          contain… field   liv… in g… │
+│ ──────────────────────────────────── │
+│  create web      service not… a ne… │
+│  create db       service not… a ne… │
+│                                      │
+│ CONTAINERS 0                         │
+│ none                                 │
+╰─────── s sync  r refresh  a actions ─╯
+     esc back   ^p run   ? all keys     

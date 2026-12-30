@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / shop ·  shop-web-1 ───────── following ─╮
+│   ▾  demo               ││               Log                          │
+│    blog               2 ││                                                  │
+│    shop                 ││ 18:40:20   /docker-entrypoint.sh: Configuration… │
+│   ▾  seashore           ││ 18:40:21   [notice] 1#1: using the "epoll" even… │
+│    gitea                ││ 18:40:22   [notice] 1#1: nginx/1.27.0            │
+│                          ││ 18:40:48 ┃ 2026/12/18 18:40:29 [error] upstream… │
+│                          ││ 18:40:58   10.0.0.5 - - "GET / HTTP/1.1" 200 615 │
+│                          ││                                                  │
+│                          ││                                                  │
+│                          ││                                                  │
+│        ▀▄▀▀▀▄▀           ││                                                  │
+│       ▄▄▀▀▀▀▀▀           ││                                                  │
+│         ▀▀▀▀▀▄           ││                                                  │
+│         ▀▀▀▀▀▀▀▀▀        ││                                                  │
+│          ▄▀ ▀▄▄          ││                                                  │
+│         seagull          ││                                                  │
+╰───── / filter  f status ─╯╰─────────────────── s sync  r refresh  a actions ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰─────────────────────────────────────────────────────── j/k move  enter open ─╯
+             tab pane   d docker   ^p palette   ? all keys   q quit             

@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Docker · 2 hosts ─────────────────────────────╮
+│   ▾  demo               ││  Containers 8   Images 5   Volumes 3  ›          │
+│    blog               2 ││                                                  │
+│    shop                 ││ host      container             state            │
+│   ▾  seashore           ││ ──────────────────────────────────────────────── │
+│    gitea                ││ demo      blog-db-1             exited           │
+│                          ││           blog-feature-x-web-1  running          │
+│                          ││           blog-web-1            running          │
+│                          ││           cache-tmp             exited           │
+│                          ││           ledger-web-1          running          │
+│                          ││           ops-agent-1           running          │
+│        ▀▄▀▀▀▄▀           ││           shop-web-1            running          │
+│       ▄▄▀▀▀▀▀▀           ││ seashore  gitea                 running          │
+│         ▀▀▀▀▀▄           ││                                                  │
+│         ▀▀▀▀▀▀▀▀▀        ││ NOT USED BY ANY CONTAINER 3  images, volumes an… │
+│          ▄▀ ▀▄▄          ││ host  kind     name                     size     │
+│         seagull          ││ ──────────────────────────────────────────────── │
+╰──────────────────────────╯╰─────── j/k move  enter open  ←/→ kind  f filter ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+              tab pane   d apps   ^p palette   ? all keys   q quit              

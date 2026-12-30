@@ -1,0 +1,20 @@
+  seagull     blog                    
+╭─ APPS 3 ─────────────────────────────╮
+│   ▾  demo                           │
+│ ╭─ Git interval · demo ────────────╮ │
+│ │                                  │ │
+│ │  all apps    30m▏                │ │
+│ │  blog        (uses all apps)     │ │
+│ │                                  │ │
+│ │  How often seagull fetches from  │ │
+│ │  git. Containers are checked     │ │
+│ │  every 30 seconds. s syncs an    │ │
+│ │  app now.                        │ │
+│ │                                  │ │
+│ │                                  │ │
+│ │  enter save   esc cancel         │ │
+│ ╰──────────────────────────────────╯ │
+│                                      │
+│                                      │
+╰───── enter open  / filter  f status ─╯
+   esc overview   ^p run   ? all keys   

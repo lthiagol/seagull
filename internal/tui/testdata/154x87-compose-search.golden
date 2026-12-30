@@ -1,0 +1,87 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                                                    live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ──────────────────────────────────────────────────────────────────────────────────────────── /ima▏ 2 matches ─╮
+│   ▾  demo               ││                                                                                                                            │
+│    blog               2 ││  2 changes to apply     missing                                                                                           │
+│    shop                 ││                                                                                                                            │
+│   ▾  seashore           ││                                                                                                                            │
+│    gitea                ││ git every   30m                                              checked     18:40                                             │
+│                          ││                                                              auto-sync   on                                                │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ PENDING CHANGES 2  live now → what git says                                                                                │
+│                          ││           container  field    live now     in git                                                                          │
+│                          ││ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── │
+│                          ││  create  web        service  not running  a new service                                                                   │
+│                          ││  create  db         service  not running  a new service                                                                   │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ CONTAINERS 0                                                                                                               │
+│                          ││                                                                                                                            │
+│                          ││ none                                                                                                                       │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││ COMPOSE  /ima▏ 2 matches  blog/docker-compose.yml · rendered · ▌ marks what the sync changes · v raw · / search            │
+│                          ││                                                                                                                            │
+│                          ││   1   name: blog                                                                                                           │
+│                          ││   2   services:                                                                                                            │
+│                          ││   3 ▌   web:                                                                                                               │
+│                          ││   4 ▌     image: nginx:1.27-alpine                                                                                         │
+│                          ││   5 ▌     command: ["sh", "-c", "exec nginx -g 'daemon off;'"]                                                             │
+│                          ││   6 ▌     environment:                                                                                                     │
+│                          ││   7         FOO: bar                                                                                                       │
+│                          ││   8         NEW_KEY: "1"                                                                                                   │
+│                          ││   9         DB_PASSWORD: '***'                                                                                             │
+│                          ││  10 ▌     ports:                                                                                                           │
+│                          ││  11         - 127.0.0.1:8080:80                                                                                            │
+│                          ││  12 ▌     restart: unless-stopped                                                                                          │
+│                          ││  13 ▌   db:                                                                                                                │
+│                          ││  14       image: postgres:16 # pinned                                                                                      │
+│                          ││  15 ▌     labels:                                                                                                          │
+│                          ││  16         tier: data                                                                                                     │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│                          ││                                                                                                                            │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││                                                                                                                            │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀         ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀         ││                                                                                                                            │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀          ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀           ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▄          ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││                                                                                                                            │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││                                                                                                                            │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││                                                                                                                            │
+│           ▀ ▀            ││                                                                                                                            │
+│        ▄▄▄▀ ▀▄▄▄▄        ││                                                                                                                            │
+│         seagull          ││                                                                                                                            │
+╰──────────────────────────╯╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ ACTIVITY · blog · 3 ────────────────────────────────────── newest first ─╮╭─ LOGS ────────────────────────────────────────────────────────────────────╮
+│ time      action   result       took  what                                ││ no container to read from                                                 │
+│ ───────────────────────────────────────────────────────────────────────── ││                                                                           │
+│ 18:40:00  check    OutOfSync   500ms  2 pending change(s)                 ││                                                                           │
+│ 18:39:00  check    OutOfSync   450ms  2 pending change(s)                 ││                                                                           │
+│ 18:38:00  check    OutOfSync   400ms  2 pending change(s)                 ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+│                                                                           ││                                                                           │
+╰───────────────────────────────────────────────────────────────────────────╯╰───────────────────────────────────────────────────────────────────────────╯
+                                                           enter keep the search   esc clear it                                                           

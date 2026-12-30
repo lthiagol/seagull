@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Overview ─────────────────────────────────────╮
+│  ▾  demo               ││                                                  │
+│    blog               2 ││ NEEDS ATTENTION 1                                │
+│   ╭─ Add app ────────────────────────────────────────────────────────────╮b… │
+│   │                                                                      │   │
+│   │  name        ledger                                                  │   │
+│   │  repo        https://git.example/ledger.git                          │   │
+│   │  ref         main                                                    │   │
+│   │  path        deploy                                                  │── │
+│   │  host        demo  ←/→ seashore                                      │   │
+│   │  secretEnv   LEDGER_TOKEN▏                                           │   │
+│   │                                                                      │   │
+│   │  enter checks it first: clone, the compose file at path, clashes,    │   │
+│   │  first diff. Nothing is saved or deployed yet.                       │   │
+│   │                                                                      │   │
+│   │                                                                      │   │
+│   │  tab next field   enter check   esc cancel                           │   │
+╰───╰──────────────────────────────────────────────────────────────────────╯s ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+      tab pane   ←/→ screen   d docker   ^p palette   ? all keys   q quit       

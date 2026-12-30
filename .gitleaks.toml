@@ -1,0 +1,14 @@
+# Only the made-up credentials of these tests are allowed.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "made-up credentials in tests"
+paths = [
+  '''cmd/seagull/cred_test\.go$''',
+  '''internal/app/(checkouts|credentials|publish_cred)_test\.go$''',
+  '''internal/server/server_test\.go$''',
+  '''internal/source/(cred|forget)_test\.go$''',
+  '''internal/sync/redact_test\.go$''',
+  '''internal/tui/(composemask|draftpage)_test\.go$''',
+]

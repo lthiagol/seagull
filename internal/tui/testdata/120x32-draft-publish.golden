@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / ledger  draft ───────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││   Detail    Diff    Compose    Activity    Log    Host                             │
+│    blog               2 ││                                                                                          │
+│    shop                 ││  2 files changed since the last seal      healthy                                      │
+│    DRAFTS 1             ││                                                                                          │
+│   ledger         draft ││ folder      /srv/seagull/drafts/ledger                                                   │
+│   ▾  seashore           ││ published   never                                                                        │
+│    gitea                ││ last seal   Dec 18 16:41, "first cut"                                                    │
+│                       ╭─ Publish ledger to a repo ───────────────────────────────────────────╮                       │
+│                       │                                                                      │                       │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀     │  repo        ▏                                                       │                       │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀      │  branch      main                                                    │                       │
+│       ▀▀▀▀▀▀▀▀▀▀      │  folder                                                              │                       │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄      │  history     full  ←/→ one commit                                    │                       │
+│       ▀▀▀▀▀▀▀▀▀       │  message                                                             │                       │
+│       ▀▀▀▀▀▀▀▀        │                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀▄       │  Pushes the sealed history only; unsealed edits stay out. Never      │                       │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀│  forces: a branch with other history is refused.                     │────────────────────── │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ │                                                                      │                       │
+│        ▀▀▀▀▀▀▀▀▀▀▀    │                                                                      │                       │
+│           ▀ ▀         │  tab next field   enter review   esc cancel                          │                       │
+│        ▄▄▄▀ ▀▄▄▄▄     ╰──────────────────────────────────────────────────────────────────────╯                       │
+│         seagull          ││ when          seal     message                                                           │
+╰─── enter open  / filter ─╯╰───────────────── e edit  S seal  s sync  R roll back  B publish  A auto-sync  D discard ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys   q quit                   

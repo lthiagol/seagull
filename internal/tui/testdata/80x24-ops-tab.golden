@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo  ›              live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Operations ───────────────────────────────────╮
+│   ▾  demo               ││                     Ops                   │
+│    blog                 ││                                                  │
+│    shop                 ││ time     op      app      result    message      │
+│   ▾  seashore           ││ ──────────────────────────────────────────────── │
+│    gitea                ││ 18:41:00 sync    blog      OK       Synced / Mi… │
+│                          ││                                                  │
+│                          ││                                                  │
+│                          ││                                                  │
+│                          ││                                                  │
+│                          ││                                                  │
+│        ▀▄▀▀▀▄▀           ││                                                  │
+│       ▄▄▀▀▀▀▀▀           ││                                                  │
+│         ▀▀▀▀▀▄           ││                                                  │
+│         ▀▀▀▀▀▀▀▀▀        ││                                                  │
+│          ▄▀ ▀▄▄          ││                                                  │
+│         seagull          ││                                                  │
+╰───── / filter  f status ─╯╰───────────────────────────────────── enter open ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+       tab pane   d docker   esc back   ^p palette   ? all keys   q quit        

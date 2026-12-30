@@ -1,0 +1,24 @@
+  seagull    Apps   Docker     Overview    demo 2  ›            live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / shop ────────────────────────────────────╮
+│   ▾  demo               ││   Detail                                   │
+│    blog               2 ││                                                  │
+│    shop                 ││  synced      healthy     1/1 running           │
+│   ▾  seashore           ││                                                  │
+│    gitea                ││ git every   30m                                  │
+│                          ││ last sync   18:41:00, 0s ago                     │
+│                          ││ checked     18:41                                │
+│                          ││ auto-sync   on                                   │
+│                          ││                                                  │
+│                          ││ PENDING CHANGES 0                                │
+│        ▀▄▀▀▀▄▀           ││  What runs is what git says                     │
+│       ▄▄▀▀▀▀▀▀           ││                                                  │
+│         ▀▀▀▀▀▄           ││ CONTAINERS 1                                     │
+│         ▀▀▀▀▀▀▀▀▀        ││ container   image              state    health   │
+│          ▄▀ ▀▄▄          ││ ──────────────────────────────────────────────── │
+│         seagull          ││ shop-web-1  nginx:1.27-alpine  running  healthy  │
+╰───── / filter  f status ─╯╰──────── enter open container  s sync  r refresh ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────── tail ─╮
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                  │
+│ 18:41:00 sync    demo/shop    Synced    no changes                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+     tab pane   d docker   esc overview   ^p palette   ? all keys   q quit      

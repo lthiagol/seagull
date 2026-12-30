@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 3    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─ demo / blog ────────────────────────────────────────────────────────────────────────────╮
+│   ▾  demo               ││   Detail    Diff 3    Compose    Activity    Log    Host                           │
+│   blog               3 ││                                                                                          │
+│    shop                 ││ PENDING CHANGES 3                                                                        │
+│   ▾  seashore           ││                                                                                          │
+│    gitea                ││  create 1                                                                               │
+│                          ││     cache                         service not running                                    │
+│                          ││                                                                                          │
+│                          ││  update 2                                                                               │
+│                          ││     blog-db-1                                                                            │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀        ││       FIELD   CURRENT                             → DESIRED                              │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀         ││       labels  ~ tier                                                                     │
+│       ▀▀▀▀▀▀▀▀▀▀         ││     blog-web-1                                                                           │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄         ││       FIELD           CURRENT                         → DESIRED                          │
+│       ▀▀▀▀▀▀▀▀▀          ││       image           nginx:1.26-alpine               → nginx:1.27-alpine                │
+│       ▀▀▀▀▀▀▀▀           ││       command         sleep infinity                  → sh -c 'until pg_isready -h db;   │
+│       ▀▀▀▀▀▀▀▀▄          ││                                                         do sleep 1; done; exec nginx -g  │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀  ││                                                         daemon off;'                     │
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀    ││       env             + NEW_KEY                                                          │
+│        ▀▀▀▀▀▀▀▀▀▀▀       ││                       ~ FOO                                                              │
+│           ▀ ▀            ││       ports           80/tcp                          → 127.0.0.1:8080->80/tcp           │
+│        ▄▄▄▀ ▀▄▄▄▄        ││       restart policy  —                               → unless-stopped                   │
+│         seagull          ││                                                                                          │
+╰─── enter open  / filter ─╯╰─────────────────────────────────────────────────────────── s sync  r refresh  a actions ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                   tab pane   ←/→ screen   d docker   esc overview   ^p palette   ? all keys   q quit                   

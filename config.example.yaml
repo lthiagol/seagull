@@ -1,0 +1,71 @@
+# seagull configuration.
+#
+# theme: TUI color flavor — macchiato (default), latte, frappe, mocha, dracula
+theme: macchiato
+# icons: nerd (default; needs a Nerd Font) or unicode (plain fallback)
+icons: nerd
+# tui.serious: plain toast texts instead of the mascot's MINE!/SQUAWK! (or -serious)
+tui:
+  serious: false
+
+# hosts: docker endpoints the controller can deploy to.
+#   docker: any value valid for DOCKER_HOST —
+#     empty                      -> ambient DOCKER_HOST, else the local socket (docker contexts are not followed)
+#     unix:///run/user/1001/docker.sock -> rootless daemon
+#     ssh://deploy@seashore      -> remote host over SSH (key auth for the user
+#                                   running seagull; known_hosts filled in advance)
+#     tcp://10.0.0.5:2375        -> remote daemon over TCP
+#
+# apps: one entry per compose project. See docs/patterns.md for the
+# conventions (one repo per app, pinned tags, secrets as .env, state outside
+# the repo, bind data under /srv/seagull). Start new apps with autoSync: false and review the diff first.
+
+hosts:
+  - name: seashore
+    docker: ssh://deploy@seashore
+  - name: lakeside
+    docker: ssh://deploy@lakeside
+  - name: local
+    docker: ""
+
+# interval: how often git is fetched, for every app; an app may set its own.
+interval: 30m
+
+apps:
+  - name: gitea
+    repo: https://git.example.com/stacks/gitea.git
+    ref: main
+    path: docker-compose.yml       # compose file inside the repo
+    host: seashore
+    autoSync: false                # diff-only until you trust it
+    # interval: 5m                 # git interval of this app only
+    secretEnv: /etc/seagull/secrets/gitea.env   # copied next to the compose file as .env (mode 600)
+
+# notify: push notifications. Off unless the ntfy block is present.
+# Drift detected (once per drift), sync failed or degraded, and drift healed
+# by a sync. Titles carry the gull's mood; tui.serious makes them plain.
+# notify:
+#   ntfy:
+#     server: https://ntfy.example.com     # https://, or http:// for localhost only
+#     topic: seagull
+#     token_file: /etc/seagull/ntfy.token  # optional; bearer token, mode 0600 (never in this file)
+#     events: [drift, failed, healed, update]  # optional; default all four
+
+# updates: image update check, report only. Once a day (plus up to 10% jitter)
+# it asks Docker Hub about the services' images: a newer patch of a pinned
+# tag (1.27.1 -> 1.27.3), or a moved floating tag (latest). Other registries
+# are skipped. Nothing is pulled or changed. The TUI shows it (U checks now),
+# `serve` answers POST /v1/updates/check, and ntfy gets one "update" message.
+# updates:
+#   enabled: true        # default true
+#   interval: 24h        # default 24h, at least 1h
+#   jitter: 0.1          # default 0.1: up to this fraction of the interval extra per run (0 to 0.5)
+#   allow_major: false   # also report a newer major version
+
+# drafts: stacks not in a repo yet (seagull draft, the TUI's n). Each draft's
+# working folder lives under dir and is owned by seagull; its seals are kept
+# in the state dir. Read at start: a change needs a restart.
+# drafts:
+#   dir: /srv/seagull/drafts  # default: DataDir()/drafts (/srv/seagull/drafts under systemd)
+#   group: seagull-drafts     # optional: folders become group-writable (setgid) for this group,
+#                              # which must own dir too: sudo chgrp seagull-drafts /srv/seagull/drafts

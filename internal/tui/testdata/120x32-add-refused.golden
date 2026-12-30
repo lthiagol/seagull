@@ -1,0 +1,32 @@
+  seagull    Apps   Docker     Overview    demo·mem 2    seashore·ssh                                  live · 18:41
+╭─ APPS 3 ─────────────────╮╭─  Overview ─────────────────────────────────────────────────────────────────────────────╮
+│  ▾  demo               ││                                                                                          │
+│    blog               2 ││ NEEDS ATTENTION 1                                                                        │
+│    shop                 ││  blog  demo  2 changes to apply ·  create web  service not running · 1 more            │
+│   ▾  seashore           ││                                                                                          │
+│    gitea                ││                                                                                          │
+│                       ╭─ Add app · 2 things to fix ──────────────────────────────────────────╮                       │
+│                       │                                                                      │                       │
+│                       │  name        ledger                                                  │────────────────────── │
+│                       │  repo        https://git.example/ledger.git                          │p                     │
+│    ▀▄ ▄▄▀▀▀▀▄▄ ▄▀     │  ref         main                                                    │                       │
+│     ▀▀▀▀▀▀▀▀▀▀▀▀      │  path        deploy                                                  │                       │
+│       ▀▀▀▀▀▀▀▀▀▀      │  host        demo  ←/→ seashore                                      │                       │
+│  ▄▀▀▀▀▀▀▀▀▀▀▀▀▀▄      │  secretEnv   LEDGER_TOKEN▏                                           │                       │
+│       ▀▀▀▀▀▀▀▀▀       │                                                                      │                       │
+│       ▀▀▀▀▀▀▀▀        │  ✓ cloned main at 9f2c4ab                                            │──────────────────────╮│
+│       ▀▀▀▀▀▀▀▀▄       │  ✓ deploy: 2 services, web and db                                    │edger · check         ││
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀│  ✗ port 8080 is published by shop-web-1 on demo                      │)                     ││
+│       ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ │  ✗ container name shop-db-1 is taken on demo                         │──────────────────────╯│
+│        ▀▀▀▀▀▀▀▀▀▀▀    │                                                                      │──────────────────────╮│
+│           ▀ ▀         │                                                                      │check                 ││
+│        ▄▄▄▀ ▀▄▄▄▄     │  tab next field   enter check again   esc cancel                     │ger: ok               ││
+│         seagull       ╰──────────────────────────────────────────────────────────────────────╯──────────────────────╯│
+╰─── enter open  / filter ─╯╰────────────────────────────────────────────────────────────────────────────── o orphans ─╯
+╭─  EVENTS · all · 4 ────────────────────────────────────────────────────────────────────────────────────────── tail ─╮
+│ 18:38:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:39:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:40:00 check   demo/blog    OutOfSync 2 pending change(s)                                                          │
+│ 18:41:00 sync    demo/shop    Synced    no changes                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                          tab pane   ←/→ screen   d docker   ^p palette   ? all keys   q quit                           
